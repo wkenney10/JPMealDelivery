@@ -3,7 +3,11 @@
  "source": "scraped",
  "platform": "clover",
  "sourceUrl": "https://www.clover.com/online-ordering/bluenileboston",
- "fetchedAt": "2026-11-26T22:22:44.201Z",
+ "fetchedAt": "2026-11-28T20:56:41.801Z",
+ "dinnerAvailable": true,
+ "closedDays": [
+  1
+ ],
  "categories": [
   {
    "name": "Beverage List",
