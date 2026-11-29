@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "menuapp",
  "sourceUrl": "https://order.lifealive.com/venue/?id=1691&order-type=6",
- "fetchedAt": "2026-11-28T21:03:38.545Z",
+ "fetchedAt": "2026-11-29T21:25:57.838Z",
  "categories": [
   {
    "name": "New & Seasonal",
@@ -73,12 +73,6 @@
      "name": "Greek Yogurt Parfait",
      "description": "Greek yogurt layered with strawberries, blueberries, house granola and housemade strawberry syrup. Contains milk. GF, NF, SF",
      "price": 895
-    },
-    {
-     "id": "4e368464-07ed-489d-9a7e-e6d79ee2b4d3",
-     "name": "Organic Fruit Cup",
-     "description": "Fresh-cut strawberries, watermelon, pineapple and blueberries. VG, GF, DF, NF, SF.",
-     "price": 795
     },
     {
      "id": "0555121e-5d82-4c28-aab6-ee0b12ef0112",
@@ -914,17 +908,6 @@
      "name": "Strawberries & Cream Power Chia",
      "description": "Gluten-free oats with strawberries, coconut yogurt, banana, chia, hemp seeds, vanilla, coconut flakes & housemade strawberry syrup. Contains coconut. VG, DF, GF, SF",
      "price": 725
-    }
-   ]
-  },
-  {
-   "name": "Housemade Signature Sauce",
-   "items": [
-    {
-     "id": "ab3b7c86-32bc-4a78-bed2-a477f0e3b8f7",
-     "name": "Ginger Tamari Gluten Free 8oz",
-     "description": "Fresh ginger, tamari, garlic, lemon, olive oil & spices. Contains allium and soy. VF, GF, DF, NF",
-     "price": 1200
     }
    ]
   }

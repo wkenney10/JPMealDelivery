@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "doordash",
  "sourceUrl": "https://bbqchicken.order.online/business/82085/store/bb-q-chicken-jamaica-plain-ma-30177017?pickup=true",
- "fetchedAt": "2026-11-02T22:20:24.896Z",
+ "fetchedAt": "2026-11-29T21:20:03.592Z",
  "categories": [
   {
    "name": "Value Meal",
@@ -245,16 +245,6 @@
     {
      "id": "37148502096",
      "name": "Vitamin Water Power-C [Bottle]",
-     "price": 350
-    },
-    {
-     "id": "37148502097",
-     "name": "Vitamin Water Essential [Bottle]",
-     "price": 350
-    },
-    {
-     "id": "37148502098",
-     "name": "Vitamin Water Focus [Bottle]",
      "price": 350
     },
     {
