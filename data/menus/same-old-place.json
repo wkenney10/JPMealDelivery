@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "slice",
  "sourceUrl": "https://slicelife.com/restaurants/ma/jamaica-plain/02130/same-old-place/menu",
- "fetchedAt": "2026-11-24T23:02:37.439Z",
+ "fetchedAt": "2026-12-01T03:52:52.556Z",
  "dinnerAvailable": true,
  "categories": [
   {
@@ -939,11 +939,6 @@
      "price": 1699
     },
     {
-     "id": "slice-1000289445",
-     "name": "Turkey Club Sandwich",
-     "price": 1699
-    },
-    {
      "id": "slice-1000289447",
      "name": "Tuna Club Sandwich",
      "price": 1699
@@ -1466,36 +1461,6 @@
      ]
     },
     {
-     "id": "slice-1000290056",
-     "name": "Sliced Turkey Sub",
-     "price": 1099,
-     "optionGroups": [
-      {
-       "id": "slice-1000290056-size",
-       "name": "Size",
-       "min": 1,
-       "max": 1,
-       "options": [
-        {
-         "id": "slice-type-1000427371",
-         "name": "Small 6''",
-         "price": 0
-        },
-        {
-         "id": "slice-type-1000427372",
-         "name": "Medium 9''",
-         "price": 300
-        },
-        {
-         "id": "slice-type-1000427373",
-         "name": "Large 15''",
-         "price": 600
-        }
-       ]
-      }
-     ]
-    },
-    {
      "id": "slice-1000290102",
      "name": "Tuna Sub",
      "price": 1099,
@@ -1874,11 +1839,6 @@
     {
      "id": "slice-1000290636",
      "name": "Hawaiian Wrap",
-     "price": 1299
-    },
-    {
-     "id": "slice-1000290640",
-     "name": "Supreme Turkey Wrap",
      "price": 1299
     },
     {
