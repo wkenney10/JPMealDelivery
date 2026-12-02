@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "slice",
  "sourceUrl": "https://slicelife.com/restaurants/ma/jamaica-plain/02130/the-real-deal/menu",
- "fetchedAt": "2026-12-01T03:52:52.080Z",
+ "fetchedAt": "2026-12-02T11:49:26.820Z",
  "dinnerAvailable": true,
  "categories": [
   {
@@ -183,6 +183,53 @@
      "name": "Cheese Pizza (18\")",
      "description": "Homemade thin crust. red sauce and mozzarella.",
      "price": 2159
+    }
+   ]
+  },
+  {
+   "name": "Pizzas",
+   "items": [
+    {
+     "id": "slice-29341814",
+     "name": "The Real Deal",
+     "description": "Pepperoni, bacon, prosciutto, hamburg, sausage.",
+     "price": 2915
+    },
+    {
+     "id": "slice-29341815",
+     "name": "Margherita",
+     "description": "Vegetarian. Fresh mozzarella, roasted tomatoes, fresh basil, EVOO.",
+     "price": 2430
+    },
+    {
+     "id": "slice-29341816",
+     "name": "Pulled Pork",
+     "description": "Slow roasted pulled pork, caramelized onions, roasted tomato, BBQ sauce, mozzarella.",
+     "price": 2591
+    },
+    {
+     "id": "slice-29341817",
+     "name": "Buffalo Chicken Pizza",
+     "description": "Our buffalo chicken, bleu cheese dressing, mozzarella.",
+     "price": 2699
+    },
+    {
+     "id": "slice-29341818",
+     "name": "Classico",
+     "description": "Vegetarian. Breaded eggplant, ricotta, roasted red peppers, baby arugula, mozzarella.",
+     "price": 2591
+    },
+    {
+     "id": "slice-29341819",
+     "name": "Chicken Ranch Pizza",
+     "description": "Chicken cutlet, bacon, tomato, ranch dressing, mozzarella, chopped parsley.",
+     "price": 2699
+    },
+    {
+     "id": "slice-29341820",
+     "name": "Al Fresco",
+     "description": "Sausage, ricotta, roasted red peppers, mozzarella, red sauce.",
+     "price": 2591
     }
    ]
   },
@@ -471,6 +518,53 @@
    ]
   },
   {
+   "name": "Panini",
+   "items": [
+    {
+     "id": "slice-29341821",
+     "name": "Uncle Jr",
+     "description": "Pan fried chicken cutlet, fresh mozzarella, baby arugula, tomato, sriracha mayo.",
+     "price": 1566
+    },
+    {
+     "id": "slice-29341822",
+     "name": "The Enforcer",
+     "description": "Smoked turkey, cheddar cheese, bacon, tomato, and kick 'n bayou sauce.",
+     "price": 1619
+    },
+    {
+     "id": "slice-29341823",
+     "name": "The Cuban",
+     "description": "Slow roasted pulled pork, sliced ham, dill pickles, swiss cheese, and mustard.",
+     "price": 1458
+    },
+    {
+     "id": "slice-29341824",
+     "name": "Fig 'n Pig",
+     "description": "Shaved prosciutto, bleu cheese spread, fig preserves, baby arugula.",
+     "price": 1566
+    },
+    {
+     "id": "slice-29341825",
+     "name": "Carmela",
+     "description": "Vegetarian. Breaded eggplant, sharp provolone, baby arugula, roasted red peppers, pesto mayo.",
+     "price": 1458
+    },
+    {
+     "id": "slice-29341826",
+     "name": "Panino Tuscano",
+     "description": "Sopressata, salami, capicola, mortadella & provolone, fresh mozzarella, pesto, arugula, tomato, pickled red onions, hots pressed on ciabatta",
+     "price": 1619
+    },
+    {
+     "id": "slice-29341827",
+     "name": "Fig 'n Turkey",
+     "description": "Slice turkey, bacon, fig preserves, and cheddar cheese pressed on herb foccacia.",
+     "price": 1566
+    }
+   ]
+  },
+  {
    "name": "Gluten-Free Sandwiches",
    "items": [
     {
@@ -567,6 +661,53 @@
      "name": "Gluten Free Green Monster",
      "description": "Choice of burger, cheddar cheese, bacon, avocado, lettuce, and tomato on a gluten-free roll with fries.",
      "price": 1511
+    }
+   ]
+  },
+  {
+   "name": "Gluten-Free Pizzas",
+   "items": [
+    {
+     "id": "slice-29341828",
+     "name": "Gluten Free Vegan Pizza",
+     "description": "Vegetarian. Gluten-free crust, red sauce, roasted mushrooms, roasted red onions, arugula.",
+     "price": 1619
+    },
+    {
+     "id": "slice-29341829",
+     "name": "Gluten Free BBQ Pulled Pork",
+     "description": "Gluten-free crust, slow roasted pulled pork, BBQ sauce, caramelized onions, roasted tomatoes, mozzarella.",
+     "price": 1727
+    },
+    {
+     "id": "slice-29341830",
+     "name": "Gluten Free Margherita",
+     "description": "Vegetarian. Gluten-free crust, fresh mozzarella, roasted tomatoes, fresh basil, olive oil, Romano cheese.",
+     "price": 1727
+    },
+    {
+     "id": "slice-29341831",
+     "name": "Gluten Free Cheese Pizza",
+     "description": "Vegetarian. Gluten-free crust, red sauce, mozzarella.",
+     "price": 1619
+    },
+    {
+     "id": "slice-29341832",
+     "name": "Gluten Free Real Deal \"Meat Lovers\"",
+     "description": "Gluten-free crust, red sauce, pepperoni, bacon, hamburg, prosciutto, sausage, mozzarella.",
+     "price": 1943
+    },
+    {
+     "id": "slice-29341833",
+     "name": "Gluten Free Al Fresco",
+     "description": "Gluten-free crust red sauce, Italian sausage, roasted red peppers, ricotta cheese, mozzarella.",
+     "price": 1835
+    },
+    {
+     "id": "slice-29341834",
+     "name": "Gluten Free Hawaiian",
+     "description": "Gluten-free crust, red sauce, ham, fresh pineapple, mozzarella.",
+     "price": 1727
     }
    ]
   },
