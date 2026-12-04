@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "toast",
  "sourceUrl": "https://order.toasttab.com/online/toninojp",
- "fetchedAt": "2026-10-05T22:44:55.873Z",
+ "fetchedAt": "2026-12-04T21:39:48.983Z",
  "categories": [
   {
    "name": "Take-Out",
@@ -11,23 +11,25 @@
     {
      "id": "45f36ed5-d182-413d-9a5e-c6cb8d44acad",
      "name": "Whole Tomato Pie",
-     "description": "Philly-style Tomato Pie. Pecorino Romano, Basil, EVOO, Flaky Salt. Can be made vegan upon request.",
+     "description": "Philly-style Tomato Pie. San Marzano tomato sauce, Pecorino Romano, basil, EVOO, flaky salt. Can be made vegan upon request.",
      "price": 2400
     },
     {
      "id": "23f809f5-56fe-408c-b04e-6cbc08ff1222",
      "name": "Whole Margherita Pizza",
+     "description": "Tomato Pie, smothered in Stracciatella cheese from Lioni in NY",
      "price": 2800
     },
     {
      "id": "ff68de21-dedd-4178-8c60-93c5d8fd25df",
      "name": "Whole Pepperoni + Hot Honey Pizza",
-     "description": "8 Slices of Pepperoni + Hot Honey Pizza.",
+     "description": "San Marzano Tomato Sauce, topped with Fresh Mozzarella Cheese and Sliced Pepperoni. Finished with Basil.",
      "price": 2800
     },
     {
      "id": "b6686575-198e-4b43-b34c-a46cf62f9e12",
      "name": "Whole Eggplant + Ricotta Pizza",
+     "description": "San Marzano tomatos, roasted garlic, whipped ricotta, EVOO, lemon zest",
      "price": 2500
     },
     {
@@ -39,19 +41,19 @@
     {
      "id": "4b0814ea-fbe8-4c18-819b-68f5d4af676b",
      "name": "Mortadella",
-     "description": "thinly shaved mortadella, pecorino, house-pickles *mortadella contains pistachios that cannot be removed",
+     "description": "Thinly shaved mortadella, pecorino, house-pickles *mortadella contains pistachios that cannot be removed",
      "price": 2000
     },
     {
      "id": "4299771d-8ed1-4bb7-97a7-67c85adcfdcf",
      "name": "Pizza Bianca",
-     "description": "Our house baked bread. Dips are additional.",
+     "description": "Our house baked bread. Click to add dips!",
      "price": 600
     },
     {
      "id": "77b3de34-5a91-4383-8756-627a65daa073",
      "name": "Tiramisu",
-     "description": "mascarpone, house made lady fingers, amaro, cocoa",
+     "description": "Mascarpone, house-made lady fingers, amaro, cocoa",
      "price": 1600
     }
    ]

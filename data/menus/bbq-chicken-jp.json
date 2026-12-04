@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "doordash",
  "sourceUrl": "https://bbqchicken.order.online/business/82085/store/bb-q-chicken-jamaica-plain-ma-30177017?pickup=true",
- "fetchedAt": "2026-11-29T21:20:03.592Z",
+ "fetchedAt": "2026-12-04T21:30:35.278Z",
  "categories": [
   {
    "name": "Value Meal",
@@ -160,12 +160,6 @@
      "id": "37148502080",
      "name": "Corn Cheese",
      "price": 1000
-    },
-    {
-     "id": "39780407423",
-     "name": "Coleslaw",
-     "description": "A sweet and crunchy side of shredded cabbage mixed with a creamy dressing.",
-     "price": 400
     },
     {
      "id": "37148502081",

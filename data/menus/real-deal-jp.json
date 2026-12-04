@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "slice",
  "sourceUrl": "https://slicelife.com/restaurants/ma/jamaica-plain/02130/the-real-deal/menu",
- "fetchedAt": "2026-12-02T11:49:26.820Z",
+ "fetchedAt": "2026-12-04T21:30:27.554Z",
  "dinnerAvailable": true,
  "categories": [
   {
@@ -190,43 +190,43 @@
    "name": "Pizzas",
    "items": [
     {
-     "id": "slice-29341814",
+     "id": "slice-29434781",
      "name": "The Real Deal",
      "description": "Pepperoni, bacon, prosciutto, hamburg, sausage.",
      "price": 2915
     },
     {
-     "id": "slice-29341815",
+     "id": "slice-29434782",
      "name": "Margherita",
      "description": "Vegetarian. Fresh mozzarella, roasted tomatoes, fresh basil, EVOO.",
      "price": 2430
     },
     {
-     "id": "slice-29341816",
+     "id": "slice-29434783",
      "name": "Pulled Pork",
      "description": "Slow roasted pulled pork, caramelized onions, roasted tomato, BBQ sauce, mozzarella.",
      "price": 2591
     },
     {
-     "id": "slice-29341817",
+     "id": "slice-29434784",
      "name": "Buffalo Chicken Pizza",
      "description": "Our buffalo chicken, bleu cheese dressing, mozzarella.",
      "price": 2699
     },
     {
-     "id": "slice-29341818",
+     "id": "slice-29434785",
      "name": "Classico",
      "description": "Vegetarian. Breaded eggplant, ricotta, roasted red peppers, baby arugula, mozzarella.",
      "price": 2591
     },
     {
-     "id": "slice-29341819",
+     "id": "slice-29434786",
      "name": "Chicken Ranch Pizza",
      "description": "Chicken cutlet, bacon, tomato, ranch dressing, mozzarella, chopped parsley.",
      "price": 2699
     },
     {
-     "id": "slice-29341820",
+     "id": "slice-29434787",
      "name": "Al Fresco",
      "description": "Sausage, ricotta, roasted red peppers, mozzarella, red sauce.",
      "price": 2591

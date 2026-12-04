@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "menuapp",
  "sourceUrl": "https://order.lifealive.com/venue/?id=1691&order-type=6",
- "fetchedAt": "2026-12-03T16:01:11.609Z",
+ "fetchedAt": "2026-12-04T21:36:53.390Z",
  "categories": [
   {
    "name": "New & Seasonal",
@@ -73,6 +73,12 @@
      "name": "Greek Yogurt Parfait",
      "description": "Greek yogurt layered with strawberries, blueberries, house granola and housemade strawberry syrup. Contains milk. GF, NF, SF",
      "price": 895
+    },
+    {
+     "id": "4e368464-07ed-489d-9a7e-e6d79ee2b4d3",
+     "name": "Organic Fruit Cup",
+     "description": "Fresh-cut strawberries, watermelon, pineapple and blueberries. VG, GF, DF, NF, SF.",
+     "price": 795
     },
     {
      "id": "0555121e-5d82-4c28-aab6-ee0b12ef0112",
@@ -750,7 +756,7 @@
     {
      "id": "e5b4c322-8a6c-4147-ae6d-f720fa455a67",
      "name": "Go Green Cold Pressed Juice",
-     "description": "Cucumber, celery, lemon, green apple, aloe. VG, DF, GF, NF, SF",
+     "description": "Cucumber, celery, lemon, green apple, spinach. VG, DF, GF, NF, SF",
      "price": 950
     },
     {

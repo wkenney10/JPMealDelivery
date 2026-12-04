@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "doordash",
  "sourceUrl": "https://order.online/business/marios-12648169",
- "fetchedAt": "2026-11-28T21:03:54.998Z",
+ "fetchedAt": "2026-12-04T21:37:10.618Z",
  "categories": [
   {
    "name": "CREATE YOUR OWN PIZZA",
@@ -129,6 +129,7 @@
     {
      "id": "44245593091",
      "name": "Sicillian Pizza - One Size",
+     "description": "Thick-crust Sicilian pizza featuring mushrooms, onions, green peppers, black olives, broccoli, and fresh tomatoes.",
      "price": 2800
     },
     {
