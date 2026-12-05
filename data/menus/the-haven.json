@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "toast",
  "sourceUrl": "https://order.toasttab.com/online/the-haven-jp",
- "fetchedAt": "2026-11-25T22:42:30.180Z",
+ "fetchedAt": "2026-12-05T21:26:15.216Z",
  "categories": [
   {
    "name": "MAINS",
@@ -125,178 +125,87 @@
    ]
   },
   {
-   "name": "APPS",
+   "name": "Lunch Late Night Food",
    "items": [
     {
-     "id": "279f4086-7bdf-4ad7-9f77-2c67d5649000",
-     "name": "Scotch Egg D",
+     "id": "8056fba5-179b-482e-8c93-6da341cfcbb4",
+     "name": "Scotch Egg b",
      "description": "Sausage-wrapped hard boiled egg, breaded and deep fried. Served w/ a small salad and mustard.",
-     "price": 1325
-    },
-    {
-     "id": "fc12bbec-45e4-4069-a6e2-de441dcb92c4",
-     "name": "Haddie Croquettes",
-     "description": "Smoked Haddock croquettes w/ cherry chili aoili",
-     "price": 1325
-    },
-    {
-     "id": "86d1c846-3171-4776-8f87-48e6aa9417e6",
-     "name": "House Salad",
-     "description": "Mixed leaves, cucumber, tomato w/vinaigrette (vegetarian)",
-     "price": 1500
-    },
-    {
-     "id": "48fac2d1-af8b-4891-8eb1-a6090512c12e",
-     "name": "Beet Salad",
-     "price": 1600
-    },
-    {
-     "id": "3150c5ad-c084-426a-b31a-36852f92ebfc",
-     "name": "Beet Salad No Cheese",
-     "price": 1600
-    },
-    {
-     "id": "b25fc3ce-1ba2-45c6-904d-0f1bc962e33d",
-     "name": "Wild Boar Sausage Roll",
      "price": 1300
     },
     {
-     "id": "42e1a431-ac6e-4134-a174-20a25a1e6c26",
-     "name": "WINGS- Buffalo",
-     "price": 1400
+     "id": "7e019681-e227-4084-9f29-38dec5d695bb",
+     "name": "Cheese Bridies. b",
+     "price": 1300
     },
     {
-     "id": "0575e42b-318c-4a3c-baa4-88064417da77",
-     "name": "WINGS",
-     "price": 1400
+     "id": "c6afb0ef-dcbb-4002-a98b-4fcd7ec281ea",
+     "name": "Lamb Bridies. b",
+     "price": 1300
     },
     {
-     "id": "382ff581-6330-4baa-aee6-f0b6e83a70b3",
-     "name": "Mac and Cheese",
-     "description": "Classic Mac and Cheese made to order. (vegetarian)",
-     "price": 1600
-    },
-    {
-     "id": "e4cdb4b2-4c6a-4fd8-8583-b9217932937a",
-     "name": "Mac and Cheese WITH BACON",
-     "price": 1825
+     "id": "0257deab-d018-485e-b3a8-6663019a6242",
+     "name": "Chix WINGS w/Buffalo",
+     "price": 1300
     },
     {
      "id": "c914f5bf-03b2-44a1-a5fc-a1aabf3be2ac",
      "name": "Haven Hot Dog w/ skinny fries",
-     "price": 1625
+     "price": 1600
     },
     {
-     "id": "7f2d18d7-d34a-45af-8421-5031beab8ea6",
-     "name": "Cheese Bridie",
-     "description": "Cheese, caramelized onion, and potato filling. (vegetarian)",
+     "id": "0575e42b-318c-4a3c-baa4-88064417da77",
+     "name": "WINGS",
      "price": 1300
     },
     {
-     "id": "9b9832b0-7fa3-4715-9402-8d4e88ab1e6d",
-     "name": "Lamb Bridie",
-     "price": 1300
-    }
-   ]
-  },
-  {
-   "name": "MAINS",
-   "items": [
-    {
-     "id": "4a3ee0c5-922f-46e9-b6de-2f06f5394897",
-     "name": "Haven Burger. 2GO",
-     "description": "Grilled 8oz beef chuck, Huntsman cheese, bacon-onion marmalade, house pickle sauce, lettuce, farm tomato, and thick hand cut chips.",
-     "price": 2325
+     "id": "41b6ff7e-9682-4afb-badd-58fdc790504c",
+     "name": "Cheese Plate L",
+     "description": "Three cheese, w/oatcakes, assorted accompaniments (branston pickle, house pickles)",
+     "price": 2000
     },
     {
-     "id": "cded7500-1249-4cf1-a975-bcb88f5f60c0",
-     "name": "VEGETABLE CURRY",
-     "description": "Butternut squash, chickpea, carrot, onion, green beans, squash delicata",
-     "price": 2425
+     "id": "3e5ae118-66f1-4bc9-8e47-ae09258e59d0",
+     "name": "Seafood Plate L",
+     "description": "Cured salmon, shrimp, smoked salmon and haddock spread w/ oatcakes",
+     "price": 2000
     },
     {
-     "id": "90da0a56-685f-4530-a900-eb7842f25123",
-     "name": "Chicken Pie",
-     "description": "Chicken with cream filling topped with crusty pastry.",
-     "price": 1900
+     "id": "3244b7c8-869a-46a1-9dab-6431d5290a17",
+     "name": "Sheperds Pie",
+     "price": 2400
     },
     {
-     "id": "57ceb15d-65d8-4300-94b4-d01ce825d3d8",
-     "name": "Haven Burger NO CHEESE",
-     "description": "The Burger as you know it but with NO CHEESE. We do not offer any other modifications",
-     "price": 2225
-    },
-    {
-     "id": "18f74c4d-a37e-444a-95fd-204f62281884",
-     "name": "Veggie Burger. 2GO",
-     "price": 2025
-    }
-   ]
-  },
-  {
-   "name": "PIZZA",
-   "items": [
-    {
-     "id": "c01a2e40-1b53-4dac-a3ed-d3f55cdec3d8",
-     "name": "Pepperoni PIZZA",
-     "description": "Cup and char pepperoni, mozz-provolone blend, tomato sauce",
-     "price": 2025
-    },
-    {
-     "id": "7a2523b5-b7f2-4e59-b24c-4b804407f3f8",
-     "name": "Sausage and Pepper PIZZA",
-     "description": "Sausage and pepperoni pizza, onion, tomato sauce",
-     "price": 2125
-    },
-    {
-     "id": "ee28cbf7-aded-4e64-a75c-a6db6fea0a31",
-     "name": "Lamb PIZZA",
-     "description": "garlic paste, ricotta, cheddar-moz, potato, cherry tomato, arugula",
-     "price": 2275
-    },
-    {
-     "id": "078bd2fa-124d-46da-a9a7-3b7abd23172a",
-     "name": "5-Cheese Garlic PIZZA",
-     "description": "A decadent five cheese pizza, roasted garlic, mozzarella, ricotta, Stilton, cheddar and Pecorino.",
-     "price": 2225
-    },
-    {
-     "id": "7e0b81b8-c052-4507-a3ce-5eaefa8c611a",
-     "name": "Buffalo Chicken PIZZA",
-     "price": 2125
-    },
-    {
-     "id": "f39974b8-0904-4275-b407-31a7ce10d23c",
-     "name": "Broccolini PIZZA",
-     "price": 2200
-    },
-    {
-     "id": "164ad521-bdc6-4248-87b2-3c874b8760e7",
-     "name": "VEGAN PIZZA",
-     "description": "A vegan pizza lovingly crafted for your healthy pleasure.",
-     "price": 2300
-    },
-    {
-     "id": "54e106a6-ab86-4428-b975-d378d0f6ba55",
-     "name": "Plain Cheese PIZZA",
-     "price": 1825
-    }
-   ]
-  },
-  {
-   "name": "Dessert",
-   "items": [
-    {
-     "id": "e2fd0a10-a42a-4b4e-897f-3f9480958ea5",
-     "name": "Deep Fried Mars Bar",
+     "id": "2c2a4e15-ebd7-4c34-ac21-4eaa9ab1f657",
+     "name": "Deep Fried Mars Bar (Brunch)",
      "description": "The infamous Scottish dessert invented in Stonehaven at The Haven Chip bar.",
-     "price": 1025
+     "price": 1000
     },
     {
-     "id": "d8e91bb2-fdfa-4bd3-b6a3-9dbd8a8e1977",
-     "name": "Sticky Toffee Pudding",
-     "description": "House made rich date cake w/ a toffee sauce and ice cream",
-     "price": 1225
+     "id": "7b2f59d3-187a-49aa-bda6-610b41f6e9ee",
+     "name": "Cullen Skink .b",
+     "description": "Smoked Haddock, potato and leek soup - the original chowder from Scotland!",
+     "price": 1300
+    },
+    {
+     "id": "318669be-6693-4cf8-9d89-aa571b7c8a1c",
+     "name": "Chicken Wings Plain",
+     "price": 1300
+    },
+    {
+     "id": "fb91d03f-8444-42e9-9ee6-38992028c077",
+     "name": "House Olives",
+     "price": 700
+    },
+    {
+     "id": "74126f80-c7d0-4218-8479-2a76f29f60dc",
+     "name": "Pickled Veggies",
+     "price": 800
+    },
+    {
+     "id": "2e54ea89-f15c-42a0-a038-41f8a914ada9",
+     "name": "Oatcakes",
+     "price": 600
     }
    ]
   }

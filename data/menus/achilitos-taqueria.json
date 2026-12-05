@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "square",
  "sourceUrl": "https://www.achilitos.com/s/order?location=LDMMH2FDVBG7V",
- "fetchedAt": "2026-12-04T21:30:25.525Z",
+ "fetchedAt": "2026-12-05T21:18:22.895Z",
  "categories": [
   {
    "name": "Bowls",
@@ -18576,57 +18576,6 @@
      "price": 400,
      "optionGroups": [
       {
-       "id": "HSJNG7YCOAP5CUEQJKNKD2NL:WHXJS3TWFLOMAH2JDGSV76O2",
-       "name": "Serve Together or Separate",
-       "min": 0,
-       "max": 1,
-       "options": [
-        {
-         "id": "V4UFNHPPIV4DE4SZUQPMHI3M",
-         "name": "Together/juntas",
-         "price": 0
-        },
-        {
-         "id": "XZGYNX5R7UGYMTAGHOQDBGPA",
-         "name": "Seperately/Separadas",
-         "price": 0
-        }
-       ]
-      },
-      {
-       "id": "HSJNG7YCOAP5CUEQJKNKD2NL:KHTWYBFKS62ULHQFBHRL3GYS",
-       "name": "Add Taco Tortilla",
-       "min": 1,
-       "max": 1,
-       "options": [
-        {
-         "id": "XQQ4K2727TIGQMKJKCUFKZWI",
-         "name": "Corn Tortilla Steamed (V,GFI,Halal)",
-         "price": 0
-        },
-        {
-         "id": "5OFJDU4K4KAF6WN24PT6C4A3",
-         "name": "Corn Tortilla Flat Top",
-         "price": 0
-        },
-        {
-         "id": "KQVETH6JWIEKL7C22BDD6WJE",
-         "name": "Yellow Corn Tortilla",
-         "price": 0
-        },
-        {
-         "id": "LEVB3VVGWLLMQAV5L5N4WJI2",
-         "name": "Four Tortilla",
-         "price": 0
-        },
-        {
-         "id": "O7RVYND2DKILWJZQ4NMNM5YV",
-         "name": "Hard Taco (GFI)",
-         "price": 0
-        }
-       ]
-      },
-      {
        "id": "HSJNG7YCOAP5CUEQJKNKD2NL:CD3SREBGSYFQNGYGKMYXHGHL",
        "name": "Add Taco Filling",
        "min": 1,
@@ -18695,6 +18644,57 @@
         {
          "id": "MOL34RBDNMAB5WUX3SAUSKCM",
          "name": "Refried Pinto Bean (V, GFI)",
+         "price": 0
+        }
+       ]
+      },
+      {
+       "id": "HSJNG7YCOAP5CUEQJKNKD2NL:WHXJS3TWFLOMAH2JDGSV76O2",
+       "name": "Serve Together or Separate",
+       "min": 0,
+       "max": 1,
+       "options": [
+        {
+         "id": "V4UFNHPPIV4DE4SZUQPMHI3M",
+         "name": "Together/juntas",
+         "price": 0
+        },
+        {
+         "id": "XZGYNX5R7UGYMTAGHOQDBGPA",
+         "name": "Seperately/Separadas",
+         "price": 0
+        }
+       ]
+      },
+      {
+       "id": "HSJNG7YCOAP5CUEQJKNKD2NL:KHTWYBFKS62ULHQFBHRL3GYS",
+       "name": "Add Taco Tortilla",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "XQQ4K2727TIGQMKJKCUFKZWI",
+         "name": "Corn Tortilla Steamed (V,GFI,Halal)",
+         "price": 0
+        },
+        {
+         "id": "5OFJDU4K4KAF6WN24PT6C4A3",
+         "name": "Corn Tortilla Flat Top",
+         "price": 0
+        },
+        {
+         "id": "KQVETH6JWIEKL7C22BDD6WJE",
+         "name": "Yellow Corn Tortilla",
+         "price": 0
+        },
+        {
+         "id": "LEVB3VVGWLLMQAV5L5N4WJI2",
+         "name": "Four Tortilla",
+         "price": 0
+        },
+        {
+         "id": "O7RVYND2DKILWJZQ4NMNM5YV",
+         "name": "Hard Taco (GFI)",
          "price": 0
         }
        ]

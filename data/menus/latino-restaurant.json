@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "toast",
  "sourceUrl": "https://order.toasttab.com/online/latino-restaurant-302-centre-st",
- "fetchedAt": "2026-12-03T16:00:08.794Z",
+ "fetchedAt": "2026-12-05T21:23:36.079Z",
  "categories": [
   {
    "name": "Desayuno/ Breakfast",
@@ -317,7 +317,7 @@
     {
      "id": "4c7d3727-e47d-4cf5-9b0f-4819b4dca976",
      "name": "Rabo Guisado Extra/ Extra Oxtails Stew",
-     "price": 1500
+     "price": 1700
     },
     {
      "id": "7ac7e855-803b-49ae-8cec-fb4599f85e04",
@@ -924,51 +924,55 @@
    ]
   },
   {
-   "name": "Jueves/ Thursday",
+   "name": "Sabado/ Saturday",
    "items": [
     {
-     "id": "c096668f-e2bf-45ac-9ad7-0c30549ecb68",
+     "id": "572cc9ba-08b6-4123-aa3f-1b371253d928",
      "name": "Pollo Guisado/ Chicken Stew",
      "description": "Servido: Arroz Blanco, Habichuelas (Rojas, Negras o Gandules) o Moro. Served: White Rice, Beans (Red Beans, Black Beans or Pigeon Peas) or Mixed Rice & Beans.",
      "price": 1200
     },
     {
-     "id": "33589c47-b99c-437a-96a5-d5bd703ada96",
+     "id": "82b374f1-1af0-4382-bd26-fa0417fcfb4a",
      "name": "Pollo Horneado/ Baked Chicken",
      "description": "Servido: Arroz Blanco, Habichuelas (Rojas, Negras o Gandules) o Moro. Served: White Rice, Beans (Red Beans, Black Beans or Pigeon Peas) or Mixed Rice & Beans.",
      "price": 1200
     },
     {
-     "id": "07e7dba6-551c-4268-a3da-1ea5028b542a",
+     "id": "f963b109-4cc5-413f-9ba5-3656fd528589",
      "name": "Res Guisada/ Beef Stew",
      "description": "Servido: Arroz Blanco, Habichuelas (Rojas, Negras o Gandules) o Moro. Served: White Rice, Beans (Red Beans, Black Beans or Pigeon Peas) or Mixed Rice & Beans.",
      "price": 1200
     },
     {
-     "id": "b4504124-324a-49ee-99b8-77034a1792ea",
-     "name": "Rabo De Vaca Guisado/ Oxtail Stew",
-     "description": "Servido: Arroz Blanco, Habichuelas (Rojas, Negras o Gandules) o Moro. Served: White Rice, Beans (Red Beans, Black Beans or Pigeon Peas) or Mixed Rice & Beans.",
-     "price": 1700
-    },
-    {
-     "id": "1d61dede-08e1-4bbd-a3f7-5809bf32b23f",
-     "name": "Pernil Guisado/ Pork Stew",
+     "id": "67e4e0a0-3f61-4563-833a-e4beeffe5eb1",
+     "name": "Cerdo Guisado/ Pork Stew",
      "description": "Servido: Arroz Blanco, Habichuelas (Rojas, Negras o Gandules) o Moro. Served: White Rice, Beans (Red Beans, Black Beans or Pigeon Peas) or Mixed Rice & Beans.",
      "price": 1200
     },
     {
-     "id": "83b57e0f-ac26-4487-aefc-9d3e71f72465",
+     "id": "35eb4b46-9140-4328-99d4-321dc3dc25b6",
      "name": "Bacalao Guisado/ Cod Fish Stew",
      "description": "Servido: Arroz Blanco, Habichuelas (Rojas, Negras o Gandules) o Moro. Served: White Rice, Beans (Red Beans, Black Beans or Pigeon Peas) or Mixed Rice & Beans.",
      "price": 1200
     },
     {
-     "id": "3a527d0c-f827-4703-a9cb-d257fb98e9b0",
+     "id": "6242fce5-db7f-46c0-b5dd-612606a49634",
      "name": "Pollo BBQ/ BBQ Chicken",
      "price": 1200
     },
     {
-     "id": "62857bec-51f5-43b2-8628-b10b7c0c64bd",
+     "id": "566a072f-530e-4420-ae8c-331163835d1b",
+     "name": "Albóndigas Guisadas/ Meatballs Stew",
+     "price": 1200
+    },
+    {
+     "id": "bdf93437-e262-4d3e-aeda-25df1664f05a",
+     "name": "Orejitas De Cerdo Guisadas/ Stew Pig Ears",
+     "price": 1200
+    },
+    {
+     "id": "c23a3bf3-a3ca-421d-9955-c23ca6e79bd5",
      "name": "Spaghetti & Meatballs/ Spaghetti & Albondigas",
      "price": 1500
     }
@@ -984,12 +988,18 @@
      "price": 1500
     },
     {
-     "id": "6e0e5f77-fe1e-415d-a2cd-c891d0351d17",
-     "name": "Sopa de pollo/ Chicken Soup",
+     "id": "279f5c4f-da45-4d95-9372-388074132d94",
+     "name": "Sopa de Pollo/ Chicken Soup",
      "price": 1500
     },
     {
-     "id": "9c2ea8d0-d35d-41ac-94c9-6df80553d49d",
+     "id": "cd7473b5-9452-4648-80e6-1b1de57267be",
+     "name": "Sopa de Mondongo/ Beef Tripe Soup",
+     "description": "Sopa de Mondongo; Pansa de Res Cocida en Caldo de Tomate con Cilantro & Apio. Servida con Una Porcion de Arroz Blanco. Beef Tripe Soup; Cow's Belly Cooked in a Delicious Tomato Broth with Cilantro and Celery. Served with a Portion of White Rice.",
+     "price": 1500
+    },
+    {
+     "id": "90dd1496-f32e-4557-9868-7f87ca196788",
      "name": "Sopa de Mondongo/ Beef Tripe Soup",
      "description": "Sopa de Mondongo; Pansa de Res Cocida en Caldo de Tomate con Cilantro & Apio. Servida con Una Porcion de Arroz Blanco. Beef Tripe Soup; Cow's Belly Cooked in a Delicious Tomato Broth with Cilantro and Celery. Served with a Portion of White Rice.",
      "price": 1500
@@ -1032,17 +1042,28 @@
    ]
   },
   {
-   "name": "Jueves/ Thursday",
+   "name": "Sabado/ Saturday",
    "items": [
     {
-     "id": "a72e3b6c-aa15-4abd-81bd-5664f8675fc4",
+     "id": "e0e1d375-95c3-490d-9c2d-bc75f2fc7e5e",
      "name": "Pollo BBQ/ BBQ Chicken",
      "price": 1200
     },
     {
-     "id": "10fadbfa-ed1c-4350-bce6-3f33fc879487",
+     "id": "5ece4448-d8c1-45ea-8f10-35ed13fc7b9e",
      "name": "Spaghetti & Meatballs/ Spaghetti & Albondigas",
      "price": 1500
+    }
+   ]
+  },
+  {
+   "name": "Sopa del Dia",
+   "items": [
+    {
+     "id": "7d01362b-fef9-48a5-be33-44e008eea265",
+     "name": "Sopa de Mondongo/ Beef Tripe Soup",
+     "description": "Sopa de Mondongo; Pansa de Res Cocida en Caldo de Tomate con Cilantro & Apio. Servida con Una Porcion de Arroz Blanco. Beef Tripe Soup; Cow's Belly Cooked in a Delicious Tomato Broth with Cilantro and Celery. Served with a Portion of White Rice.",
+     "price": 1200
     }
    ]
   }
