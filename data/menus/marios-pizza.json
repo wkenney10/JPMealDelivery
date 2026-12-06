@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "doordash",
  "sourceUrl": "https://order.online/business/marios-12648169",
- "fetchedAt": "2026-12-05T21:24:56.858Z",
+ "fetchedAt": "2026-12-06T21:25:12.036Z",
  "categories": [
   {
    "name": "CREATE YOUR OWN PIZZA",
@@ -13,6 +13,12 @@
      "name": "Cauliflower Gluten Free 12\"",
      "description": "Cauliflower Gluten Free crust - One 12inch size only",
      "price": 1800
+    },
+    {
+     "id": "11610478157",
+     "name": "Gluten Free 12\"",
+     "description": "Gluten Free crust - One 12inch size only",
+     "price": 1500
     },
     {
      "id": "11610478156",
@@ -125,6 +131,18 @@
      "name": "Sicillian Pizza - One Size",
      "description": "Thick-crust Sicilian pizza featuring mushrooms, onions, green peppers, black olives, broccoli, and fresh tomatoes.",
      "price": 2800
+    },
+    {
+     "id": "12192003357",
+     "name": "Vegan Cheese Pizza - Large",
+     "description": "Red Sauce, Vegan Mozzarella",
+     "price": 2400
+    },
+    {
+     "id": "12191988197",
+     "name": "Vegan Cheese Pizza - Small",
+     "description": "Red Sauce , Vegan Mozzarella",
+     "price": 1800
     },
     {
      "id": "11610486077",
