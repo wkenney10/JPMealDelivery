@@ -3,71 +3,41 @@
  "source": "scraped",
  "platform": "slice",
  "sourceUrl": "https://slicelife.com/restaurants/ma/jamaica-plain/02130/the-real-deal/menu",
- "fetchedAt": "2026-12-04T21:30:27.554Z",
+ "fetchedAt": "2026-12-08T03:00:19.145Z",
  "dinnerAvailable": true,
  "categories": [
   {
    "name": "Seasonal Menu",
    "items": [
     {
-     "id": "slice-27427542",
-     "name": "Autumn Salad",
-     "description": "sage roasted butternut squash, dried cranberries, goat cheese, spiced toasted pumpkin seeds over mixed greens with Apple cider vinaigrette",
-     "price": 1619
-    },
-    {
-     "id": "slice-27427543",
-     "name": "Loaded Sweet Tater Tots",
-     "description": "sweet potato tots, chopped pumpkin spice bacon, goat cheese crumbles, scallions & drizzled with sweet and spicy bourbon glaze",
-     "price": 1458
-    },
-    {
-     "id": "slice-26520297",
+     "id": "slice-29562872",
      "name": "\"The Viral Cheese Steak\"",
      "description": "10 oz. of lean shaved steak, Cooper sharp American, caramelized onions on a seeded sub roll",
      "price": 1998
     },
     {
-     "id": "slice-27427544",
+     "id": "slice-29562873",
      "name": "Chicken Salad Club",
      "description": "butter grilled cranberry bread, chicken salad, pumpkin spice bacon w/ lettuce & tomato",
      "price": 1619
     },
     {
-     "id": "slice-27427545",
-     "name": "Thanksgiving Cubano",
-     "description": "roasted turkey, black forest ham, Swiss cheese, stuffing, cranberry onion mustard pressed on a ciabatta",
-     "price": 1727
-    },
-    {
-     "id": "slice-26520298",
+     "id": "slice-29562875",
      "name": "Vodka Parm",
      "description": "crispy fried chicken cutlet, provolone, creamy vodka sauce, pesto and Grana Padano cheese on a seeded sub roll",
      "price": 1835
     },
     {
-     "id": "slice-27427546",
+     "id": "slice-29562876",
      "name": "Bourbon Chicken Sandwich",
      "description": "buttermilk fried chicken breast, onion jack cheese, bourbon glaze, pumpkin spice bacon, coleslaw on a \"flip grilled\" brioche roll",
      "price": 1619
-    },
-    {
-     "id": "slice-27427547",
-     "name": "Harvest Grilled Cheese",
-     "description": "caramelized onion jack cheese, sage roasted butternut squash, cranberry onion mustard, arugula on grilled cranberry bread",
-     "price": 1511
     }
    ]
   },
   {
    "name": "Starters",
    "items": [
-    {
-     "id": "slice-29076002",
-     "name": "Mozzarella Sticks",
-     "description": "Served with house marinara.",
-     "price": 1187
-    },
     {
      "id": "slice-29076003",
      "name": "Boneless Buffalo Wings",
@@ -190,43 +160,43 @@
    "name": "Pizzas",
    "items": [
     {
-     "id": "slice-29434781",
+     "id": "slice-29562878",
      "name": "The Real Deal",
      "description": "Pepperoni, bacon, prosciutto, hamburg, sausage.",
      "price": 2915
     },
     {
-     "id": "slice-29434782",
+     "id": "slice-29562879",
      "name": "Margherita",
      "description": "Vegetarian. Fresh mozzarella, roasted tomatoes, fresh basil, EVOO.",
      "price": 2430
     },
     {
-     "id": "slice-29434783",
+     "id": "slice-29562880",
      "name": "Pulled Pork",
      "description": "Slow roasted pulled pork, caramelized onions, roasted tomato, BBQ sauce, mozzarella.",
      "price": 2591
     },
     {
-     "id": "slice-29434784",
+     "id": "slice-29562881",
      "name": "Buffalo Chicken Pizza",
      "description": "Our buffalo chicken, bleu cheese dressing, mozzarella.",
      "price": 2699
     },
     {
-     "id": "slice-29434785",
+     "id": "slice-29562882",
      "name": "Classico",
      "description": "Vegetarian. Breaded eggplant, ricotta, roasted red peppers, baby arugula, mozzarella.",
      "price": 2591
     },
     {
-     "id": "slice-29434786",
+     "id": "slice-29562883",
      "name": "Chicken Ranch Pizza",
      "description": "Chicken cutlet, bacon, tomato, ranch dressing, mozzarella, chopped parsley.",
      "price": 2699
     },
     {
-     "id": "slice-29434787",
+     "id": "slice-29562884",
      "name": "Al Fresco",
      "description": "Sausage, ricotta, roasted red peppers, mozzarella, red sauce.",
      "price": 2591
@@ -521,43 +491,43 @@
    "name": "Panini",
    "items": [
     {
-     "id": "slice-29341821",
+     "id": "slice-29562885",
      "name": "Uncle Jr",
      "description": "Pan fried chicken cutlet, fresh mozzarella, baby arugula, tomato, sriracha mayo.",
      "price": 1566
     },
     {
-     "id": "slice-29341822",
+     "id": "slice-29562886",
      "name": "The Enforcer",
      "description": "Smoked turkey, cheddar cheese, bacon, tomato, and kick 'n bayou sauce.",
      "price": 1619
     },
     {
-     "id": "slice-29341823",
+     "id": "slice-29562887",
      "name": "The Cuban",
      "description": "Slow roasted pulled pork, sliced ham, dill pickles, swiss cheese, and mustard.",
      "price": 1458
     },
     {
-     "id": "slice-29341824",
+     "id": "slice-29562888",
      "name": "Fig 'n Pig",
      "description": "Shaved prosciutto, bleu cheese spread, fig preserves, baby arugula.",
      "price": 1566
     },
     {
-     "id": "slice-29341825",
+     "id": "slice-29562889",
      "name": "Carmela",
      "description": "Vegetarian. Breaded eggplant, sharp provolone, baby arugula, roasted red peppers, pesto mayo.",
      "price": 1458
     },
     {
-     "id": "slice-29341826",
+     "id": "slice-29562890",
      "name": "Panino Tuscano",
      "description": "Sopressata, salami, capicola, mortadella & provolone, fresh mozzarella, pesto, arugula, tomato, pickled red onions, hots pressed on ciabatta",
      "price": 1619
     },
     {
-     "id": "slice-29341827",
+     "id": "slice-29562891",
      "name": "Fig 'n Turkey",
      "description": "Slice turkey, bacon, fig preserves, and cheddar cheese pressed on herb foccacia.",
      "price": 1566
@@ -568,61 +538,61 @@
    "name": "Gluten-Free Sandwiches",
    "items": [
     {
-     "id": "slice-27406162",
+     "id": "slice-29562892",
      "name": "Gluten Free Fig 'n Pig Panini",
      "description": "Shaved prosciutto, fig preserves, bleu cheese, and mascarpone spread, arugula pressed on a gluten-free roll.",
      "price": 1566
     },
     {
-     "id": "slice-27406163",
+     "id": "slice-29562893",
      "name": "Gluten Free Enforcer Panini",
      "description": "Smoked turkey, cheddar cheese, bacon, tomato, and kick 'n bayou sauce pressed on a gluten-free roll.",
      "price": 1674
     },
     {
-     "id": "slice-27406164",
+     "id": "slice-29562894",
      "name": "Gluten Free Pesto Chicken Sandwich",
      "description": "Marinated grilled chicken, shaved prosciutto, provolone cheese, arugula, tomato, and pesto mayo on a gluten-free roll.",
      "price": 1674
     },
     {
-     "id": "slice-27406165",
+     "id": "slice-29562895",
      "name": "Gluten Free Ultimate BLT",
      "description": "Thick-cut applewood bacon, lettuce, tomato, and garlic aioli on a grilled gluten-free roll.",
      "price": 1566
     },
     {
-     "id": "slice-27406166",
+     "id": "slice-29562896",
      "name": "Gluten Free Darth Vader",
      "description": "Black pastrami, grilled onions, American cheese, and Dijon mustard on a gluten-free roll.",
      "price": 1727
     },
     {
-     "id": "slice-27406169",
+     "id": "slice-29562897",
      "name": "Gluten Free Leo the Lion",
      "description": "Chicken salad, bacon, lettuce, and tomato on a gluten-free roll.",
      "price": 1511
     },
     {
-     "id": "slice-27406170",
+     "id": "slice-29562898",
      "name": "Gluten Free Sammy the Bull",
      "description": "Cracked pepper turkey, Muenster cheese, bacon, avocado, lettuce, and tomato on a gluten-free roll.",
      "price": 1782
     },
     {
-     "id": "slice-27406171",
+     "id": "slice-29562899",
      "name": "Gluten Free Top Shelf Italian",
      "description": "Choice Italian meats including sopressata, dry hot capicola, Genoa salami, mortadella, and sharp provolone with lettuce, tomato, pickled red onions, hots, seasoned oil on a gluten-free roll.",
      "price": 1727
     },
     {
-     "id": "slice-27406172",
+     "id": "slice-29562900",
      "name": "Gluten Free Sicilian",
      "description": "Vegetarian. Sliced tomato, fresh mozzarella, olive oil, balsamic glaze, and fresh basil on a gluten-free roll.",
      "price": 1458
     },
     {
-     "id": "slice-27406173",
+     "id": "slice-29562901",
      "name": "Gluten Free Cuban Panini",
      "description": "Slow roasted pulled pork, sliced ham, swiss cheese, pickles, and mustard pressed on a gluten-free roll.",
      "price": 1511
@@ -668,43 +638,43 @@
    "name": "Gluten-Free Pizzas",
    "items": [
     {
-     "id": "slice-29341828",
+     "id": "slice-29562902",
      "name": "Gluten Free Vegan Pizza",
      "description": "Vegetarian. Gluten-free crust, red sauce, roasted mushrooms, roasted red onions, arugula.",
      "price": 1619
     },
     {
-     "id": "slice-29341829",
+     "id": "slice-29562903",
      "name": "Gluten Free BBQ Pulled Pork",
      "description": "Gluten-free crust, slow roasted pulled pork, BBQ sauce, caramelized onions, roasted tomatoes, mozzarella.",
      "price": 1727
     },
     {
-     "id": "slice-29341830",
+     "id": "slice-29562904",
      "name": "Gluten Free Margherita",
      "description": "Vegetarian. Gluten-free crust, fresh mozzarella, roasted tomatoes, fresh basil, olive oil, Romano cheese.",
      "price": 1727
     },
     {
-     "id": "slice-29341831",
+     "id": "slice-29562905",
      "name": "Gluten Free Cheese Pizza",
      "description": "Vegetarian. Gluten-free crust, red sauce, mozzarella.",
      "price": 1619
     },
     {
-     "id": "slice-29341832",
+     "id": "slice-29562906",
      "name": "Gluten Free Real Deal \"Meat Lovers\"",
      "description": "Gluten-free crust, red sauce, pepperoni, bacon, hamburg, prosciutto, sausage, mozzarella.",
      "price": 1943
     },
     {
-     "id": "slice-29341833",
+     "id": "slice-29562907",
      "name": "Gluten Free Al Fresco",
      "description": "Gluten-free crust red sauce, Italian sausage, roasted red peppers, ricotta cheese, mozzarella.",
      "price": 1835
     },
     {
-     "id": "slice-29341834",
+     "id": "slice-29562908",
      "name": "Gluten Free Hawaiian",
      "description": "Gluten-free crust, red sauce, ham, fresh pineapple, mozzarella.",
      "price": 1727
