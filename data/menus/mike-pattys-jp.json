@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "slice",
  "sourceUrl": "https://slicelife.com/restaurants/ma/jamaica-plain/02130/mike-patty-s-jamaica-plain/menu",
- "fetchedAt": "2026-11-24T23:02:36.844Z",
+ "fetchedAt": "2026-12-09T00:07:02.166Z",
  "dinnerAvailable": false,
  "categories": [
   {
@@ -12,37 +12,37 @@
     {
      "id": "slice-16200702",
      "name": "Fancy",
-     "description": "Vital Farms pasture-raised fried eggs, bacon, cheddar cheese, avocado, red onions and house-mayo on our toasted Flourhouse multigrain",
+     "description": "Vital Farms fried eggs, bacon, cheddar, avocado, red onion and house mayo on toasted house-made multigrain",
      "price": 1596
     },
     {
      "id": "slice-23270303",
      "name": "BLT",
-     "description": "bacon, lettuce, tomato and house mayo on our toasted Flourhouse sourdough bread",
+     "description": "Bacon, lettuce, tomato, and house mayo on our griddled house-made sourdough bread",
      "price": 1596
     },
     {
      "id": "slice-16200703",
      "name": "Breakfast Grilled Crack",
-     "description": "Vital Farms pasture-raised fried egg, extra bacon, American, cheddar, swiss, and gruyere on our buttered Flourhouse sourdough",
+     "description": "Vital Farms fried eggs, extra bacon, American, cheddar, Monterey and Gruyère on buttered house-made sourdough",
      "price": 1663
     },
     {
      "id": "slice-16200709",
      "name": "Classic",
-     "description": "Vital Farms pasture-raised fried egg and American cheese on our Flourhouse english muffin.",
+     "description": "Vital Farms fried egg and American cheese on our house-made English muffin",
      "price": 864
     },
     {
      "id": "slice-16200704",
      "name": "Carolina Caviar",
-     "description": "Vital Farms pasture-raised fried egg, sausage and pimento cheese on our Flourhouse English muffin.",
+     "description": "Vital Farms fried egg, sausage and pimento cheese on our house-made English muffin",
      "price": 1263
     },
     {
      "id": "slice-16200705",
      "name": "Mission Breakfast Burrito",
-     "description": "Vital Farms pasture-raised scrambled eggs, american, jack, cheddar, golden hash brown, avocado, roasted poblano, salsa verde, salsa roja and crema on a supersized flour tortilla",
+     "description": "Vital Farms scrambled eggs, sharp cheddar, hash brown, avocado, pico de gallo, salsas and crema in a supersized flour tortilla",
      "price": 1862
     },
     {
@@ -54,7 +54,7 @@
     {
      "id": "slice-23270393",
      "name": "Patz Turkey",
-     "description": "8 ounces of piled high roasted turkey, lettuce, honey mustard, house mayo, on toasted Flourhouse multigrain",
+     "description": "Roasted turkey piled high with lettuce, honey mustard and house mayo on our toasted house-made multigrain",
      "price": 2394
     },
     {
@@ -66,7 +66,7 @@
     {
      "id": "slice-23270441",
      "name": "McLustin",
-     "description": "Vital Farms pasture-raised fried egg, bacon, American cheese, golden hash brown and sriracha ketchup on our Flourhouse english muffin",
+     "description": "Vital Farms pasture-raised fried egg, bacon, American cheese, golden hash brown and sriracha ketchup on our Flourhouse English muffin.",
      "price": 1330
     },
     {
@@ -78,7 +78,7 @@
     {
      "id": "slice-23270840",
      "name": "Grilled Cheese",
-     "description": "Griddled Flourhouse Sourdough bread with American, and a shredded mix of Cheddar, Monterey & gruyere cheese",
+     "description": "American, cheddar, Monterey and Gruyère on griddled house-made sourdough",
      "price": 1197
     }
    ]
@@ -100,13 +100,11 @@
     {
      "id": "slice-23274278",
      "name": "Side Sriracha Ketchup",
-     "description": "2 oz side Sriracha Ketchup sauce",
      "price": 133
     },
     {
      "id": "slice-16200708",
      "name": "English Muffin solo",
-     "description": "Single flourhouse English muffin.",
      "price": 266
     },
     {
@@ -117,12 +115,13 @@
     {
      "id": "slice-23781263",
      "name": "Chocolate Chunk Cookie",
+     "description": "Local milled flour, butter, Vital Farms eggs, brown sugar, dark and milk chocolate, sea salt",
      "price": 532
     },
     {
      "id": "slice-23781454",
      "name": "Blueberry Muffin",
-     "description": "local milled flour, vermont butter, maine blueberries baked with a blueberry sugar crumble topping",
+     "description": "Local milled flour, butter, Maine blueberries, sugar crumble topping",
      "price": 532
     }
    ]
@@ -262,7 +261,6 @@
     {
      "id": "slice-16200711",
      "name": "Homemade English Muffins-4 Pack",
-     "description": "4 pack of homemade english muffins. Ingredients: flour, water olive oil, sugar, salt and cornmeal",
      "price": 865
     },
     {

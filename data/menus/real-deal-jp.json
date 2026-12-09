@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "slice",
  "sourceUrl": "https://slicelife.com/restaurants/ma/jamaica-plain/02130/the-real-deal/menu",
- "fetchedAt": "2026-12-08T03:00:19.145Z",
+ "fetchedAt": "2026-12-09T00:07:02.459Z",
  "dinnerAvailable": true,
  "categories": [
   {
@@ -38,6 +38,12 @@
   {
    "name": "Starters",
    "items": [
+    {
+     "id": "slice-29076002",
+     "name": "Mozzarella Sticks",
+     "description": "Served with house marinara.",
+     "price": 1187
+    },
     {
      "id": "slice-29076003",
      "name": "Boneless Buffalo Wings",

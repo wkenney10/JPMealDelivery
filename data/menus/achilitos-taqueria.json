@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "square",
  "sourceUrl": "https://www.achilitos.com/s/order?location=LDMMH2FDVBG7V",
- "fetchedAt": "2026-12-08T03:00:17.704Z",
+ "fetchedAt": "2026-12-09T00:07:00.676Z",
  "categories": [
   {
    "name": "Bowls",
@@ -22782,6 +22782,11 @@
      "name": "Guacamole 75-80 ppl",
      "description": "Freshly made guacamole, serves 75 to 80 people. Does not include chips, plates or spoons.",
      "price": 18000
+    },
+    {
+     "id": "X2CVUASGVEQELFLN7RRTQNC3",
+     "name": "Grill Steak 8-10",
+     "price": 12000
     }
    ]
   },
