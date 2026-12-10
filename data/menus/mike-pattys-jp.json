@@ -3,29 +3,23 @@
  "source": "scraped",
  "platform": "slice",
  "sourceUrl": "https://slicelife.com/restaurants/ma/jamaica-plain/02130/mike-patty-s-jamaica-plain/menu",
- "fetchedAt": "2026-12-09T00:07:02.166Z",
+ "fetchedAt": "2026-12-10T04:10:29.601Z",
  "dinnerAvailable": false,
  "categories": [
   {
    "name": "Sandwiches",
    "items": [
     {
-     "id": "slice-16200702",
-     "name": "Fancy",
-     "description": "Vital Farms fried eggs, bacon, cheddar, avocado, red onion and house mayo on toasted house-made multigrain",
-     "price": 1596
-    },
-    {
-     "id": "slice-23270303",
-     "name": "BLT",
-     "description": "Bacon, lettuce, tomato, and house mayo on our griddled house-made sourdough bread",
-     "price": 1596
-    },
-    {
      "id": "slice-16200703",
      "name": "Breakfast Grilled Crack",
      "description": "Vital Farms fried eggs, extra bacon, American, cheddar, Monterey and Gruyère on buttered house-made sourdough",
      "price": 1663
+    },
+    {
+     "id": "slice-16200704",
+     "name": "Carolina Caviar",
+     "description": "Vital Farms fried egg, sausage and pimento cheese on our house-made English muffin",
+     "price": 1263
     },
     {
      "id": "slice-16200709",
@@ -34,10 +28,10 @@
      "price": 864
     },
     {
-     "id": "slice-16200704",
-     "name": "Carolina Caviar",
-     "description": "Vital Farms fried egg, sausage and pimento cheese on our house-made English muffin",
-     "price": 1263
+     "id": "slice-16200702",
+     "name": "Fancy",
+     "description": "Vital Farms fried eggs, bacon, cheddar, avocado, red onion and house mayo on toasted house-made multigrain",
+     "price": 1596
     },
     {
      "id": "slice-16200705",
@@ -52,6 +46,18 @@
      "price": 1995
     },
     {
+     "id": "slice-17668377",
+     "name": "Vegan Classic",
+     "description": "all-vegan egg, cheese, and English muffin ingredients",
+     "price": 1396
+    },
+    {
+     "id": "slice-23270441",
+     "name": "McLustin",
+     "description": "Vital Farms pasture-raised fried egg, bacon, American cheese, golden hash brown and sriracha ketchup on our Flourhouse English muffin.",
+     "price": 1330
+    },
+    {
      "id": "slice-23270393",
      "name": "Patz Turkey",
      "description": "Roasted turkey piled high with lettuce, honey mustard and house mayo on our toasted house-made multigrain",
@@ -64,16 +70,10 @@
      "price": 1663
     },
     {
-     "id": "slice-23270441",
-     "name": "McLustin",
-     "description": "Vital Farms pasture-raised fried egg, bacon, American cheese, golden hash brown and sriracha ketchup on our Flourhouse English muffin.",
-     "price": 1330
-    },
-    {
-     "id": "slice-17668377",
-     "name": "Vegan Classic",
-     "description": "all-vegan egg, cheese, and English muffin ingredients",
-     "price": 1396
+     "id": "slice-23270303",
+     "name": "BLT",
+     "description": "Bacon, lettuce, tomato, and house mayo on our griddled house-made sourdough bread",
+     "price": 1596
     },
     {
      "id": "slice-23270840",
@@ -127,7 +127,27 @@
    ]
   },
   {
-   "name": "Drinks",
+   "name": "Specialty Coffees",
+   "items": [
+    {
+     "id": "slice-29642639",
+     "name": "Salted Caramel",
+     "price": 700
+    },
+    {
+     "id": "slice-29642640",
+     "name": "Boston Cream Pie",
+     "price": 700
+    },
+    {
+     "id": "slice-29642641",
+     "name": "Basic Spice",
+     "price": 725
+    }
+   ]
+  },
+  {
+   "name": "Drip & Cold Brew",
    "items": [
     {
      "id": "slice-23274284",
@@ -151,9 +171,25 @@
      "price": 466
     },
     {
-     "id": "slice-16200716",
-     "name": "Hot Tea",
-     "price": 399
+     "id": "slice-16200718",
+     "name": "Cold Brew",
+     "price": 665
+    },
+    {
+     "id": "slice-23781881",
+     "name": "Maple Cream Cold Brew",
+     "description": "12oz",
+     "price": 665
+    }
+   ]
+  },
+  {
+   "name": "Drinks",
+   "items": [
+    {
+     "id": "slice-16200720",
+     "name": "Orange Juice",
+     "price": 598
     },
     {
      "id": "slice-16200723",
@@ -161,23 +197,15 @@
      "price": 598
     },
     {
-     "id": "slice-16200722",
-     "name": "San Pellegrino Orange",
-     "price": 466
+     "id": "slice-26646702",
+     "name": "Grape Apple Juice",
+     "description": "Red Jacket Grape Apple Juice",
+     "price": 532
     },
     {
-     "id": "slice-16200715",
-     "name": "San Pellegrino Lemon",
-     "price": 466
-    },
-    {
-     "id": "slice-16200720",
-     "name": "Orange Juice",
-     "price": 598
-    },
-    {
-     "id": "slice-16200718",
-     "name": "Cold Brew",
+     "id": "slice-23781683",
+     "name": "Chocolate Milk",
+     "description": "Our Family Farms Chocolate Milk",
      "price": 665
     },
     {
@@ -187,9 +215,9 @@
      "price": 665
     },
     {
-     "id": "slice-23781683",
-     "name": "Chocolate Milk",
-     "description": "Our Family Farms Chocolate Milk",
+     "id": "slice-26646703",
+     "name": "Coffee Milk",
+     "description": "Our Family Farms Coffee Milk",
      "price": 665
     },
     {
@@ -208,10 +236,20 @@
      "price": 399
     },
     {
-     "id": "slice-23781881",
-     "name": "Maple Cream Cold Brew",
-     "description": "12oz",
-     "price": 665
+     "id": "slice-16200715",
+     "name": "San Pellegrino Lemon",
+     "price": 466
+    },
+    {
+     "id": "slice-16200722",
+     "name": "San Pellegrino Orange",
+     "price": 466
+    },
+    {
+     "id": "slice-26646704",
+     "name": "Root Beer",
+     "description": "Katalyst Root Beer",
+     "price": 465
     },
     {
      "id": "slice-26646701",
@@ -220,22 +258,9 @@
      "price": 399
     },
     {
-     "id": "slice-26646702",
-     "name": "Grape Apple Juice",
-     "description": "Red Jacket Grape Apple Juice",
-     "price": 532
-    },
-    {
-     "id": "slice-26646703",
-     "name": "Coffee Milk",
-     "description": "Our Family Farms Coffee Milk",
-     "price": 665
-    },
-    {
-     "id": "slice-26646704",
-     "name": "Root Beer",
-     "description": "Katalyst Root Beer",
-     "price": 465
+     "id": "slice-16200716",
+     "name": "Hot Tea",
+     "price": 399
     }
    ]
   },

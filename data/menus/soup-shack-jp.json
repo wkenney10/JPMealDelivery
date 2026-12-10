@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "chownow",
  "sourceUrl": "https://ordering.chownow.com/order/12742/locations",
- "fetchedAt": "2026-11-26T22:30:29.654Z",
+ "fetchedAt": "2026-12-10T04:18:16.594Z",
  "categories": [
   {
    "name": "Appetizers",
@@ -413,12 +413,6 @@
      "name": "Tofu Katsu Curry Rice Bowl",
      "description": "Lightly battered-fried tofu with carrot, potato, onion, cabbage and scallion in spicy curry sauce. Served over Japanese rice.",
      "price": 1795
-    },
-    {
-     "id": "27164202_29069026",
-     "name": "Crispy CH Yellow Curry Rice Bowl",
-     "description": "Crispy Chicken Yellow curry with coconut milk, pineapple, onions, tomatoes, and carrots. Served over Japanese steamed rice.",
-     "price": 1895
     },
     {
      "id": "27164203_29069027",
