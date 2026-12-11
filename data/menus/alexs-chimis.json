@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "chownow",
  "sourceUrl": "https://order.chownow.com/order/23612/locations/34573",
- "fetchedAt": "2026-11-26T22:22:44.205Z",
+ "fetchedAt": "2026-12-11T06:37:13.401Z",
  "categories": [
   {
    "name": "*Postres y Picaderas | Desserts & Appetizers",
@@ -430,12 +430,12 @@
     {
      "id": "TOAST+04e918b3-cb66-40b5-8668-a978f9095f35",
      "name": "Carnitas | Fried Pork | Small",
-     "price": 7299
+     "price": 8000
     },
     {
      "id": "TOAST+2cb57b8f-02b9-4eb2-b68d-ad852be161dc",
      "name": "Chicharron | Fried Pork | Small",
-     "price": 7299
+     "price": 8000
     },
     {
      "id": "TOAST+ccfede2a-b131-4504-aa07-b0a6a4933d81",
@@ -490,12 +490,12 @@
     {
      "id": "TOAST+783ca661-c3e1-4159-86fc-fa4b3dccf4f4",
      "name": "Carnitas | Fried Pork | Large",
-     "price": 11699
+     "price": 14000
     },
     {
      "id": "TOAST+77e03650-1402-4f75-b82c-a57203649b7e",
      "name": "Chicharron | Fried Pork | Large",
-     "price": 11699
+     "price": 14000
     },
     {
      "id": "TOAST+de3ffe33-cf7c-480a-bb5f-55654f6ef0b2",

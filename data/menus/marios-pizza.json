@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "doordash",
  "sourceUrl": "https://order.online/business/marios-12648169",
- "fetchedAt": "2026-12-10T04:17:41.341Z",
+ "fetchedAt": "2026-12-11T06:44:54.711Z",
  "categories": [
   {
    "name": "CREATE YOUR OWN PIZZA",
@@ -126,6 +126,12 @@
   {
    "name": "VEGETARIAN PIZZAS",
    "items": [
+    {
+     "id": "44245593091",
+     "name": "Sicillian Pizza - One Size",
+     "description": "Thick-crust Sicilian pizza featuring mushrooms, onions, green peppers, black olives, broccoli, and fresh tomatoes.",
+     "price": 2800
+    },
     {
      "id": "12192003357",
      "name": "Vegan Cheese Pizza - Large",
