@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "slice",
  "sourceUrl": "https://slicelife.com/restaurants/ma/jamaica-plain/02130/the-real-deal/menu",
- "fetchedAt": "2026-12-09T00:07:02.459Z",
+ "fetchedAt": "2026-12-12T06:34:24.719Z",
  "dinnerAvailable": true,
  "categories": [
   {
@@ -16,10 +16,22 @@
      "price": 1998
     },
     {
+     "id": "slice-29761153",
+     "name": "Kale & Brussels Salad",
+     "description": "baby kale, shaved brussels, sliced pear, dried cranberries, toasted lemon panko bread crumbs, Grana Padano cheese w/ apple cider vinaigrette",
+     "price": 1619
+    },
+    {
      "id": "slice-29562873",
      "name": "Chicken Salad Club",
      "description": "butter grilled cranberry bread, chicken salad, pumpkin spice bacon w/ lettuce & tomato",
      "price": 1619
+    },
+    {
+     "id": "slice-29761154",
+     "name": "Grilled Cheese & Tomato Soup",
+     "description": "butter grilled Scali bread with Fontina cheese served with a cup of creamy tomato bisque",
+     "price": 1511
     },
     {
      "id": "slice-29562875",
@@ -28,10 +40,22 @@
      "price": 1835
     },
     {
-     "id": "slice-29562876",
-     "name": "Bourbon Chicken Sandwich",
-     "description": "buttermilk fried chicken breast, onion jack cheese, bourbon glaze, pumpkin spice bacon, coleslaw on a \"flip grilled\" brioche roll",
+     "id": "slice-29761155",
+     "name": "Fire Chicken Sandwich",
+     "description": "fried chicken breast, roasted \"Long Hot\" peppers, cherry pepper mayo, hot honey, pepper jack cheese on flip grilled brioche",
      "price": 1619
+    },
+    {
+     "id": "slice-29761156",
+     "name": "Roni Hot Cheesesteak",
+     "description": "Shaved steak, pepperoni, roasted \"long hot\" peppers, Cooper American cheese, garlic aioli on our seeded sub roll",
+     "price": 2051
+    },
+    {
+     "id": "slice-29761157",
+     "name": "Chopped Sausage",
+     "description": "seared & chopped ground sausage, house pepper & onion relish, Fontina cheese, garlic aioli on our seeded sub roll",
+     "price": 1511
     }
    ]
   },

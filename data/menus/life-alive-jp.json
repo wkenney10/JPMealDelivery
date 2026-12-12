@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "menuapp",
  "sourceUrl": "https://order.lifealive.com/venue/?id=1691&order-type=6",
- "fetchedAt": "2026-12-10T04:17:25.229Z",
+ "fetchedAt": "2026-12-12T06:40:58.835Z",
  "categories": [
   {
    "name": "New & Seasonal",
@@ -938,6 +938,12 @@
      "id": "deb25850-a96a-402c-ad27-9c6b66d4e148",
      "name": "Box Water",
      "price": 350
+    },
+    {
+     "id": "8354f642-2a42-4c5d-bcc8-d4428b9fb489",
+     "name": "BlissBerry Kombucha",
+     "description": "Ripe blueberries with a kiss of ginger. VG, DF, GF, NF, SF",
+     "price": 499
     },
     {
      "id": "4b68bc93-15a6-41e7-8cd6-06e85fd2b58a",
