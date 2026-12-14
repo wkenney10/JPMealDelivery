@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "menuapp",
  "sourceUrl": "https://order.lifealive.com/venue/?id=1691&order-type=6",
- "fetchedAt": "2026-12-13T05:20:53.656Z",
+ "fetchedAt": "2026-12-14T04:32:54.015Z",
  "categories": [
   {
    "name": "New & Seasonal",
@@ -550,6 +550,12 @@
      "name": "Tropical Sunrise",
      "description": "Mango, pineapple, cold-pressed turmeric, strawberry, dates, watermelon juice. VG, DF, GF, NF, SF",
      "price": 965
+    },
+    {
+     "id": "9c588c2e-7ef3-4a68-a4f3-4ba449456a90",
+     "name": "Sunrise Surge",
+     "description": "An endurance-boosting blend of mango, pineapple, strawberry, carrots, dates and watermelon with hydrating coconut water and a beet ginger swirl. Contains coconut. VG, DF, GF, SF",
+     "price": 1025
     }
    ]
   },

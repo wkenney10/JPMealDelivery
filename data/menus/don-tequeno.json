@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "clover",
  "sourceUrl": "https://don-tequeno-y-dona-arepa-boston.cloveronline.com/menu/all",
- "fetchedAt": "2026-12-08T03:00:18.372Z",
+ "fetchedAt": "2026-12-14T04:25:58.534Z",
  "dinnerAvailable": true,
  "categories": [
   {
@@ -10971,11 +10971,6 @@
     {
      "id": "RQSYFMEB1HKN0",
      "name": "3 Leches",
-     "price": 600
-    },
-    {
-     "id": "VG6767DEGBZ7Y",
-     "name": "Flan (Quesillo)",
      "price": 600
     },
     {
