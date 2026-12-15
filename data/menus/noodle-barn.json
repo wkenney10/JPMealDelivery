@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "doordash",
  "sourceUrl": "https://order.online/store/-2464/",
- "fetchedAt": "2026-12-10T04:17:56.627Z",
+ "fetchedAt": "2026-12-15T10:58:19.707Z",
  "categories": [
   {
    "name": "Appetizers",
@@ -343,6 +343,47 @@
    ]
   },
   {
+   "name": "Fried Rice-Dinner",
+   "items": [
+    {
+     "id": "110186753",
+     "name": "Thai Fried Rice",
+     "description": "Fried rice with chicken, egg, onion, broccoli, tomato, scallion, and carrot.",
+     "price": 1800
+    },
+    {
+     "id": "110186750",
+     "name": "Basil Fried Rice",
+     "description": "Spicy. Spicy fried rice in chili and garlic sauce with ground chicken, basil, onions, scallion, carrot and bell peppers.",
+     "price": 1800
+    },
+    {
+     "id": "110186752",
+     "name": "Spicy Kimchi Fried Rice",
+     "description": "Spicy. Fried rice with chicken, Korean kimchi, egg, onions, carrot, bell pepper and scallions.",
+     "price": 1900
+    },
+    {
+     "id": "110186748",
+     "name": "Vietnamese Fried Rice",
+     "description": "Fried rice with chicken, shrimp, string bean, egg, onion, carrot, and scallion.",
+     "price": 1900
+    },
+    {
+     "id": "110186751",
+     "name": "Mango Fried Rice",
+     "description": "Fried rice with chicken, shrimp, egg, mango chunks, onions, bell peppers, curry powder, scallion, cashew nuts, and carrot.",
+     "price": 2000
+    },
+    {
+     "id": "110186749",
+     "name": "Crispy Chicken Fried Rice",
+     "description": "Fried rice with egg, onions, scallion, and carrot topped with crispy chicken served with sweet chili sauce.",
+     "price": 2000
+    }
+   ]
+  },
+  {
    "name": "Bun (Vermicelli)",
    "items": [
     {
@@ -386,76 +427,6 @@
      "name": "Bun Shrimp",
      "description": "New.",
      "price": 1900
-    }
-   ]
-  },
-  {
-   "name": "Fried Rice-Dinner",
-   "items": [
-    {
-     "id": "110186753",
-     "name": "Thai Fried Rice",
-     "description": "Fried rice with chicken, egg, onion, broccoli, tomato, scallion, and carrot.",
-     "price": 1800
-    },
-    {
-     "id": "110186750",
-     "name": "Basil Fried Rice",
-     "description": "Spicy. Spicy fried rice in chili and garlic sauce with ground chicken, basil, onions, scallion, carrot and bell peppers.",
-     "price": 1800
-    },
-    {
-     "id": "110186752",
-     "name": "Spicy Kimchi Fried Rice",
-     "description": "Spicy. Fried rice with chicken, Korean kimchi, egg, onions, carrot, bell pepper and scallions.",
-     "price": 1900
-    },
-    {
-     "id": "110186748",
-     "name": "Vietnamese Fried Rice",
-     "description": "Fried rice with chicken, shrimp, string bean, egg, onion, carrot, and scallion.",
-     "price": 1900
-    },
-    {
-     "id": "110186751",
-     "name": "Mango Fried Rice",
-     "description": "Fried rice with chicken, shrimp, egg, mango chunks, onions, bell peppers, curry powder, scallion, cashew nuts, and carrot.",
-     "price": 2000
-    },
-    {
-     "id": "110186749",
-     "name": "Crispy Chicken Fried Rice",
-     "description": "Fried rice with egg, onions, scallion, and carrot topped with crispy chicken served with sweet chili sauce.",
-     "price": 2000
-    }
-   ]
-  },
-  {
-   "name": "Banh Hoi (Rice Paper Wrapped)",
-   "items": [
-    {
-     "id": "110186786",
-     "name": "Banh Hoi Pork",
-     "description": "Delicate vermicelli bundles with grilled pork, garnished with crushed peanuts and green onions, served with fresh herbs, cucumber, and tomato slices.",
-     "price": 2000
-    },
-    {
-     "id": "110186785",
-     "name": "Banh Hoi Chicken",
-     "description": "Rice paper wraps filled with grilled chicken, vermicelli, lettuce, mint, and pickled carrots, served with a dipping sauce.",
-     "price": 2000
-    },
-    {
-     "id": "110186784",
-     "name": "Banh Hoi Beef",
-     "description": "Thinly sliced beef wrapped in rice paper, typically includes fresh herbs and a side of dipping sauce.",
-     "price": 2200
-    },
-    {
-     "id": "110186783",
-     "name": "Banh Hoi Shrimp",
-     "description": "Shrimp wrapped in delicate rice paper, typically includes fresh vegetables and served with a traditional dipping sauce.",
-     "price": 2200
     }
    ]
   },
@@ -543,6 +514,17 @@
    ]
   },
   {
+   "name": "Bahn Mi Thit Nuong (Vietnamese Sandwich)",
+   "items": [
+    {
+     "id": "110186865",
+     "name": "Bahn Mi",
+     "description": "French bread stuffed with cucumber, pickled carrot, sliced jalapeño, pate, mayonnaise and cilantro with a choice of chicken, pork, tofu or beef.",
+     "price": 1400
+    }
+   ]
+  },
+  {
    "name": "Curry Pot-Dinner",
    "items": [
     {
@@ -568,17 +550,6 @@
      "name": "Massaman Curry",
      "description": "Gluten-free. Bell pepper, carrot, onion, potato and peanut.",
      "price": 2000
-    }
-   ]
-  },
-  {
-   "name": "Bahn Mi Thit Nuong (Vietnamese Sandwich)",
-   "items": [
-    {
-     "id": "110186865",
-     "name": "Bahn Mi",
-     "description": "French bread stuffed with cucumber, pickled carrot, sliced jalapeño, pate, mayonnaise and cilantro with a choice of chicken, pork, tofu or beef.",
-     "price": 1400
     }
    ]
   },
@@ -673,6 +644,35 @@
      "name": "Garlic Pepper Salmon (New)",
      "description": "Pan seared salmon fillet with garlic pepper served with mixed vegetables and chili lime juice sauce.",
      "price": 2500
+    }
+   ]
+  },
+  {
+   "name": "Banh Hoi (Rice Paper Wrapped)",
+   "items": [
+    {
+     "id": "110186786",
+     "name": "Banh Hoi Pork",
+     "description": "Delicate vermicelli bundles with grilled pork, garnished with crushed peanuts and green onions, served with fresh herbs, cucumber, and tomato slices.",
+     "price": 2000
+    },
+    {
+     "id": "110186785",
+     "name": "Banh Hoi Chicken",
+     "description": "Rice paper wraps filled with grilled chicken, vermicelli, lettuce, mint, and pickled carrots, served with a dipping sauce.",
+     "price": 2000
+    },
+    {
+     "id": "110186784",
+     "name": "Banh Hoi Beef",
+     "description": "Thinly sliced beef wrapped in rice paper, typically includes fresh herbs and a side of dipping sauce.",
+     "price": 2200
+    },
+    {
+     "id": "110186783",
+     "name": "Banh Hoi Shrimp",
+     "description": "Shrimp wrapped in delicate rice paper, typically includes fresh vegetables and served with a traditional dipping sauce.",
+     "price": 2200
     }
    ]
   },
