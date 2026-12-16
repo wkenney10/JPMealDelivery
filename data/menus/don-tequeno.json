@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "clover",
  "sourceUrl": "https://don-tequeno-y-dona-arepa-boston.cloveronline.com/menu/all",
- "fetchedAt": "2026-12-14T04:25:58.534Z",
+ "fetchedAt": "2026-12-16T06:34:49.566Z",
  "dinnerAvailable": true,
  "categories": [
   {
@@ -10907,11 +10907,6 @@
      "id": "X0TXE6SAQMZER",
      "name": "Fanta Grape Can",
      "price": 250
-    },
-    {
-     "id": "EAVHJ4989GFET",
-     "name": "Frescolita can 12 OZ",
-     "price": 300
     }
    ]
   },
@@ -10971,6 +10966,11 @@
     {
      "id": "RQSYFMEB1HKN0",
      "name": "3 Leches",
+     "price": 600
+    },
+    {
+     "id": "VG6767DEGBZ7Y",
+     "name": "Flan (Quesillo)",
      "price": 600
     },
     {
