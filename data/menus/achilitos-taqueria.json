@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "square",
  "sourceUrl": "https://www.achilitos.com/s/order?location=LDMMH2FDVBG7V",
- "fetchedAt": "2026-12-16T06:34:48.911Z",
+ "fetchedAt": "2026-12-17T18:27:38.046Z",
  "categories": [
   {
    "name": "Bowls",
@@ -211,29 +211,37 @@
        ]
       },
       {
+       "id": "2VGF23PU7PF3C24RS2JYXNFZ:CLHTQHQ4WR2MO5ULQ7DVZZOQ",
+       "name": "Gluten Sensitive Bowl?",
+       "min": 0,
+       "max": 1,
+       "options": [
+        {
+         "id": "PTTJIBSBG7GIMC6CXRX2QO7G",
+         "name": "Yes, Gluten Sensative",
+         "price": 0
+        }
+       ]
+      },
+      {
        "id": "2VGF23PU7PF3C24RS2JYXNFZ:QXHPPWX7PPK4JYZQ3JVE2F35",
        "name": "Add Rice",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -243,17 +251,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -266,22 +274,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -291,42 +299,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -471,7 +479,7 @@
        "id": "2VGF23PU7PF3C24RS2JYXNFZ:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -496,11 +504,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -730,29 +733,37 @@
        ]
       },
       {
+       "id": "52Y2ZROZEBDG7IW6J26QMLVD:CLHTQHQ4WR2MO5ULQ7DVZZOQ",
+       "name": "Gluten Sensitive Bowl?",
+       "min": 0,
+       "max": 1,
+       "options": [
+        {
+         "id": "PTTJIBSBG7GIMC6CXRX2QO7G",
+         "name": "Yes, Gluten Sensative",
+         "price": 0
+        }
+       ]
+      },
+      {
        "id": "52Y2ZROZEBDG7IW6J26QMLVD:QXHPPWX7PPK4JYZQ3JVE2F35",
        "name": "Add Rice",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -762,17 +773,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -785,22 +796,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -810,42 +821,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -985,7 +996,7 @@
        "id": "52Y2ZROZEBDG7IW6J26QMLVD:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -1010,11 +1021,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -1048,29 +1054,37 @@
      "price": 850,
      "optionGroups": [
       {
+       "id": "54DIODWY2R5UKVL5TZMNOI2P:CLHTQHQ4WR2MO5ULQ7DVZZOQ",
+       "name": "Gluten Sensitive Bowl?",
+       "min": 0,
+       "max": 1,
+       "options": [
+        {
+         "id": "PTTJIBSBG7GIMC6CXRX2QO7G",
+         "name": "Yes, Gluten Sensative",
+         "price": 0
+        }
+       ]
+      },
+      {
        "id": "54DIODWY2R5UKVL5TZMNOI2P:QXHPPWX7PPK4JYZQ3JVE2F35",
        "name": "Add Rice",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -1080,17 +1094,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -1103,22 +1117,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -1128,42 +1142,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -1338,7 +1352,7 @@
        "id": "54DIODWY2R5UKVL5TZMNOI2P:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -1363,11 +1377,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -1603,23 +1612,18 @@
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -1629,17 +1633,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -1652,22 +1656,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -1677,42 +1681,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -1867,7 +1871,7 @@
        "id": "D737MDC3I6RPBELPIBFWT3OK:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -1892,11 +1896,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -2126,29 +2125,37 @@
        ]
       },
       {
+       "id": "H4IYGMEXUPZ6X2XJRMXXPIX5:CLHTQHQ4WR2MO5ULQ7DVZZOQ",
+       "name": "Gluten Sensitive Bowl?",
+       "min": 0,
+       "max": 1,
+       "options": [
+        {
+         "id": "PTTJIBSBG7GIMC6CXRX2QO7G",
+         "name": "Yes, Gluten Sensative",
+         "price": 0
+        }
+       ]
+      },
+      {
        "id": "H4IYGMEXUPZ6X2XJRMXXPIX5:QXHPPWX7PPK4JYZQ3JVE2F35",
        "name": "Add Rice",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -2158,17 +2165,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -2181,22 +2188,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -2206,42 +2213,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -2416,7 +2423,7 @@
        "id": "H4IYGMEXUPZ6X2XJRMXXPIX5:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -2441,11 +2448,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -2675,29 +2677,37 @@
        ]
       },
       {
+       "id": "LPXBEPNPOHJA4NV3WJP3FCST:CLHTQHQ4WR2MO5ULQ7DVZZOQ",
+       "name": "Gluten Sensitive Bowl?",
+       "min": 0,
+       "max": 1,
+       "options": [
+        {
+         "id": "PTTJIBSBG7GIMC6CXRX2QO7G",
+         "name": "Yes, Gluten Sensative",
+         "price": 0
+        }
+       ]
+      },
+      {
        "id": "LPXBEPNPOHJA4NV3WJP3FCST:QXHPPWX7PPK4JYZQ3JVE2F35",
        "name": "Add Rice",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -2707,17 +2717,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -2730,22 +2740,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -2755,42 +2765,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -2950,7 +2960,7 @@
        "id": "LPXBEPNPOHJA4NV3WJP3FCST:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -2975,11 +2985,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -3209,29 +3214,37 @@
        ]
       },
       {
+       "id": "PYBFRORO6UR3R53RJNFYDQEY:CLHTQHQ4WR2MO5ULQ7DVZZOQ",
+       "name": "Gluten Sensitive Bowl?",
+       "min": 0,
+       "max": 1,
+       "options": [
+        {
+         "id": "PTTJIBSBG7GIMC6CXRX2QO7G",
+         "name": "Yes, Gluten Sensative",
+         "price": 0
+        }
+       ]
+      },
+      {
        "id": "PYBFRORO6UR3R53RJNFYDQEY:QXHPPWX7PPK4JYZQ3JVE2F35",
        "name": "Add Rice",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -3241,17 +3254,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -3264,22 +3277,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -3289,42 +3302,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -3484,7 +3497,7 @@
        "id": "PYBFRORO6UR3R53RJNFYDQEY:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -3509,11 +3522,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -3546,6 +3554,19 @@
      "description": "Grilled peppers and onions, cilantro rice, black beans, guacamole, cheese, pico de gallo, lettuce, salsa verde. Add PROTEIN to any Bowl. Please select all toppings you want included, we will only add if selected.",
      "price": 1150,
      "optionGroups": [
+      {
+       "id": "QG5CS3X3OZT3FOAIBRDUTIS3:CLHTQHQ4WR2MO5ULQ7DVZZOQ",
+       "name": "Gluten Sensitive Bowl?",
+       "min": 0,
+       "max": 1,
+       "options": [
+        {
+         "id": "PTTJIBSBG7GIMC6CXRX2QO7G",
+         "name": "Yes, Gluten Sensative",
+         "price": 0
+        }
+       ]
+      },
       {
        "id": "QG5CS3X3OZT3FOAIBRDUTIS3:B424P7BA4MU74T6EQLGUVQA3",
        "name": "Add protein",
@@ -3749,23 +3770,18 @@
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -3775,17 +3791,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -3798,22 +3814,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -3823,42 +3839,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -4018,7 +4034,7 @@
        "id": "QG5CS3X3OZT3FOAIBRDUTIS3:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -4043,11 +4059,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -4277,29 +4288,37 @@
        ]
       },
       {
+       "id": "WZTL5L4D2SPSNQVHWTXHXAG2:CLHTQHQ4WR2MO5ULQ7DVZZOQ",
+       "name": "Gluten Sensitive Bowl?",
+       "min": 0,
+       "max": 1,
+       "options": [
+        {
+         "id": "PTTJIBSBG7GIMC6CXRX2QO7G",
+         "name": "Yes, Gluten Sensative",
+         "price": 0
+        }
+       ]
+      },
+      {
        "id": "WZTL5L4D2SPSNQVHWTXHXAG2:QXHPPWX7PPK4JYZQ3JVE2F35",
        "name": "Add Rice",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -4309,17 +4328,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -4332,22 +4351,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -4357,42 +4376,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -4547,7 +4566,7 @@
        "id": "WZTL5L4D2SPSNQVHWTXHXAG2:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -4572,11 +4591,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -4840,23 +4854,18 @@
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -4866,17 +4875,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -4889,22 +4898,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -4914,42 +4923,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -5094,7 +5103,7 @@
        "id": "37UPKNCZMDLXHJHKSLE6ZFXT:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -5119,11 +5128,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -5294,23 +5298,18 @@
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -5320,17 +5319,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -5343,22 +5342,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -5368,42 +5367,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -5578,7 +5577,7 @@
        "id": "3HCKYWG6DVXQDQXHAEBGQRYQ:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -5603,11 +5602,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -5866,23 +5860,18 @@
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -5892,17 +5881,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -5915,22 +5904,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -5940,42 +5929,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -6135,7 +6124,7 @@
        "id": "4WFC6IGWZDUK3DXSZURFWKQ6:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -6160,11 +6149,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -6227,23 +6211,18 @@
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -6253,17 +6232,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -6276,22 +6255,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -6301,42 +6280,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -6511,7 +6490,7 @@
        "id": "5ZO5AROVWBUNCQMVHKMYY5QD:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -6536,11 +6515,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -6711,23 +6685,18 @@
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -6737,17 +6706,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -6760,22 +6729,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -6785,42 +6754,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -6960,7 +6929,7 @@
        "id": "6WZERZJ3BUC35W2UT3LCGKAB:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -6985,11 +6954,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -7248,23 +7212,18 @@
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -7274,17 +7233,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -7297,22 +7256,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -7322,42 +7281,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -7497,7 +7456,7 @@
        "id": "AME5QAZ3FUXLXBU6S5FR55M2:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -7522,11 +7481,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -7785,23 +7739,18 @@
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -7811,17 +7760,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -7834,22 +7783,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -7859,42 +7808,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -8054,7 +8003,7 @@
        "id": "DSDCE4VC6ABFN6EJSTGOJGJH:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -8079,11 +8028,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -8254,23 +8198,18 @@
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -8280,17 +8219,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -8303,22 +8242,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -8328,42 +8267,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -8518,7 +8457,7 @@
        "id": "G5BEO3GVW5VYTS2FU3VMCTZI:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -8543,11 +8482,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -8718,23 +8652,18 @@
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -8744,17 +8673,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -8767,22 +8696,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -8792,42 +8721,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -8972,7 +8901,7 @@
        "id": "I7VTYHYMH6F4WKM5S3AJZZCF:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -8997,11 +8926,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -9260,23 +9184,18 @@
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -9286,17 +9205,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -9309,22 +9228,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -9334,42 +9253,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -9524,7 +9443,7 @@
        "id": "JA5FUSH4OBOQDJRK3XA5X3KI:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -9549,11 +9468,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -9724,23 +9638,18 @@
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -9750,17 +9659,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -9773,22 +9682,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -9798,42 +9707,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -9993,7 +9902,7 @@
        "id": "LIC6UVO7AIBWHWPJMDWDN4PZ:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -10018,11 +9927,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -10281,23 +10185,18 @@
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -10307,17 +10206,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -10330,22 +10229,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -10355,42 +10254,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -10565,7 +10464,7 @@
        "id": "LTUC3I5KEUWAVNQW7V67RMG5:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -10590,11 +10489,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -10765,23 +10659,18 @@
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -10791,17 +10680,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -10814,22 +10703,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -10839,42 +10728,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -11034,7 +10923,7 @@
        "id": "MSH7OKTYCW4DNQI32Y23ECVW:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -11059,11 +10948,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -11234,23 +11118,18 @@
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -11260,17 +11139,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -11283,22 +11162,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -11308,42 +11187,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -11503,7 +11382,7 @@
        "id": "PDWKTTZFKLE3ODCXZCBSESXV:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -11528,11 +11407,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -11703,23 +11577,18 @@
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -11729,17 +11598,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -11752,22 +11621,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -11777,42 +11646,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -11967,7 +11836,7 @@
        "id": "RPFDVB6MPH2YIHCD7HJCLUOF:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -11992,11 +11861,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -12255,23 +12119,18 @@
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -12281,17 +12140,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -12304,22 +12163,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -12329,42 +12188,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -12524,7 +12383,7 @@
        "id": "TUJZLEKDAVIRISTVY7BT737C:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -12549,11 +12408,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -12812,23 +12666,18 @@
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -12838,17 +12687,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -12861,22 +12710,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -12886,42 +12735,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -13076,7 +12925,7 @@
        "id": "W2Z3SUIGZHN5VFMCOE2XV47J:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -13101,11 +12950,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -13168,23 +13012,18 @@
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -13194,17 +13033,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -13217,22 +13056,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -13242,42 +13081,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -13452,7 +13291,7 @@
        "id": "ZAT45QGT2MZWRZFGENYAMIKF:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -13477,11 +13316,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -14711,23 +14545,18 @@
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -14737,17 +14566,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -14760,22 +14589,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -14785,42 +14614,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -14995,7 +14824,7 @@
        "id": "J6LK22EEDUIUELAHWAM2OYEY:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -15020,11 +14849,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -15172,23 +14996,18 @@
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -15198,17 +15017,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -15221,22 +15040,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -15246,42 +15065,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -15456,7 +15275,7 @@
        "id": "KML447AOPM7VXMTSLZ4SK2L5:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -15481,11 +15300,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -15999,22 +15813,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -16024,42 +15838,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -16224,7 +16038,7 @@
        "id": "Z3PJRZ2F6FDRGAND2YLUO5M5:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -16249,11 +16063,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -16341,23 +16150,18 @@
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -16367,17 +16171,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -16390,22 +16194,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -16415,42 +16219,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -16562,7 +16366,7 @@
        "id": "2GXFA6UDZHP6ZAM6CYYFFIRG:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -16587,11 +16391,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -16772,23 +16571,18 @@
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -16798,17 +16592,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -16821,22 +16615,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -16846,42 +16640,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -17056,7 +16850,7 @@
        "id": "5LFTIB4CCJPASYNH2LVYJMBI:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -17081,11 +16875,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -17176,23 +16965,18 @@
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -17202,17 +16986,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -17225,22 +17009,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -17250,42 +17034,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -17317,7 +17101,7 @@
        "id": "HRWDRWYZED467ZOTMS6KYCWZ:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -17342,11 +17126,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -17437,23 +17216,18 @@
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -17463,17 +17237,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -17486,22 +17260,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -17511,42 +17285,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]
@@ -17578,7 +17352,7 @@
        "id": "LLOGGBFKU3UMXM47CTWPIUBN:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -17603,11 +17377,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -17795,7 +17564,7 @@
        "id": "4DVHWQJYBOPKPXGQPMXKJAT4:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -17820,11 +17589,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -18151,7 +17915,7 @@
        "id": "HSJNG7YCOAP5CUEQJKNKD2NL:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -18176,11 +17940,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -18394,7 +18153,7 @@
        "id": "VU42TD3EVPZEHO7X3TU7RQAZ:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -18419,11 +18178,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -18637,7 +18391,7 @@
        "id": "WYB6ZKCUTOXNJFWH7VFMEN6K:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -18662,11 +18416,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -18849,7 +18598,7 @@
        "id": "XWDZU6PBN6CLMDJOG45VCK4I:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -18874,11 +18623,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -19513,7 +19257,7 @@
        "id": "IGK5UT4SGO72VVMUNRSSOZ3L:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -19538,11 +19282,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -19954,7 +19693,7 @@
        "id": "ZH4Z5P477HSZ7FFECGESU6TB:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -19979,11 +19718,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -20160,7 +19894,7 @@
        "id": "4N36SEHRLNHZAQ4TQOLKYIUY:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -20185,11 +19919,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -20225,7 +19954,7 @@
        "id": "66KDGYA4U73TCEITLNHF4HME:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -20250,11 +19979,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -20295,7 +20019,7 @@
        "id": "FNXXBR5YECRYLIXNLFKBN5LR:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -20320,11 +20044,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -20558,7 +20277,7 @@
        "id": "PU77ZCZ6EGOXJX3MISA3JUUY:3CFB6UFBJ7BPSGENF4YJNEQT",
        "name": "Add Salsa",
        "min": 1,
-       "max": 1,
+       "max": 2,
        "options": [
         {
          "id": "TOSBVKQWRX4PPBXTABZT3NC7",
@@ -20583,11 +20302,6 @@
         {
          "id": "5326ANK2QOR36C3KE4BZTGK4",
          "name": "Jalapeno Lime Crema (D,GFI)",
-         "price": 50
-        },
-        {
-         "id": "TOCSIABQHL6ET7CJTG7SMITF",
-         "name": "Spicy Ranch (D,GFI)",
          "price": 50
         },
         {
@@ -20834,6 +20548,31 @@
      "id": "V7NERJEL5E4PBPWHXP4MWCYA",
      "name": "Sides",
      "price": 5
+    }
+   ]
+  },
+  {
+   "name": "Allergy",
+   "items": [
+    {
+     "id": "VUIXYZGLE3PNANCKHKCJMYHD",
+     "name": "Allergy Warning",
+     "price": 0,
+     "optionGroups": [
+      {
+       "id": "VUIXYZGLE3PNANCKHKCJMYHD:CLHTQHQ4WR2MO5ULQ7DVZZOQ",
+       "name": "Gluten Sensitive Bowl?",
+       "min": 0,
+       "max": 1,
+       "options": [
+        {
+         "id": "PTTJIBSBG7GIMC6CXRX2QO7G",
+         "name": "Yes, Gluten Sensative",
+         "price": 0
+        }
+       ]
+      }
+     ]
     }
    ]
   },
@@ -21293,23 +21032,18 @@
        "max": 1,
        "options": [
         {
-         "id": "2T4YNLVLL2QT24B7TL57C57B",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
          "id": "TDEQJSCRIAXEIHANZJIOHM5P",
-         "name": "Mexican Rice (V,GFI)",
+         "name": "Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "4IEVJM4TJAUFDHTT6GN5KLM5",
-         "name": "Cilantro Rice (V,GFI)",
+         "name": "Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "UN7IM6PESUJFXNSU4ONJ2I67",
-         "name": "White Rice (V,GFI)  (all sites)",
+         "name": "White Rice (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -21319,17 +21053,17 @@
         },
         {
          "id": "VQ2DP7E6DIXEUKS3K3UENS5O",
-         "name": "Light Mexican Rice (V,GFI)",
+         "name": "Light Mexican Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "AUVZY3J7LPK75RHID4J3TD7H",
-         "name": "Light Cilantro Rice (V,GFI)",
+         "name": "Light Cilantro Rice (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "PAIR5JJGE5L4S6ZJM3S4WTQI",
-         "name": "Light White Rice (V,GFI)  (all sites)",
+         "name": "Light White Rice (V,GFI,Halal)",
          "price": 0
         }
        ]
@@ -21342,22 +21076,22 @@
        "options": [
         {
          "id": "MJV53PI6QM53J6XMOJKDSVTV",
-         "name": "Black Beans (V,GFI)",
+         "name": "Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OMZHAX56AH24JLEY5CNKOZWS",
-         "name": "Refried Black beans (V,GFI)",
+         "name": "Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "H5VBAXDO3CKI5MA7TU5ELQKR",
-         "name": "Pinto Beans (V,GFI)",
+         "name": "Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OVYD2MH7NMGA6IRLFVIIFPZ4",
-         "name": "Refried Pinto Beans (V,GFI)",
+         "name": "Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
@@ -21367,42 +21101,42 @@
         },
         {
          "id": "63KA3UXH35R3QPH3YI6KMGQB",
-         "name": "Light Black Beans (V,GFI)",
+         "name": "Light Black Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "OCSIL2J2SMLPSTMOYYP2LTMV",
-         "name": "Light Refried Black beans (V,GFI)",
+         "name": "Light Refried Black beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WH7RPNSTIAWYHLVL6EUYMXDC",
-         "name": "Light Pinto Beans (V,GFI)",
+         "name": "Light Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "WKNVPH6C5J2XEKO2QYPDRXNV",
-         "name": "Light Refried Pinto Beans (V,GFI)",
+         "name": "Light Refried Pinto Beans (V,GFI,Halal)",
          "price": 0
         },
         {
          "id": "FSD5GI2L7RASUJQ23UF3P4DQ",
-         "name": "Extra Black Beans (V,GFI)",
+         "name": "Extra Black Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "ABRBQVK6WRQ2OMFDW3ZS2TOR",
-         "name": "Extra Refried Black beans (V,GFI)",
+         "name": "Extra Refried Black beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "NGS2HRC2TKIS56VBCJH4IBUU",
-         "name": "Extra Pinto Beans (V,GFI)",
+         "name": "Extra Pinto Beans (V,GFI,Halal)",
          "price": 100
         },
         {
          "id": "7WM7OGQE5U7JBZ7S2V6VCF4D",
-         "name": "Extra Refried Pinto Beans (V,GFI)",
+         "name": "Extra Refried Pinto Beans (V,GFI,Halal)",
          "price": 100
         }
        ]

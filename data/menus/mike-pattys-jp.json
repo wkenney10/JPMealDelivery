@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "slice",
  "sourceUrl": "https://slicelife.com/restaurants/ma/jamaica-plain/02130/mike-patty-s-jamaica-plain/menu",
- "fetchedAt": "2026-12-10T04:10:29.601Z",
+ "fetchedAt": "2026-12-17T18:27:40.596Z",
  "dinnerAvailable": false,
  "categories": [
   {
@@ -138,11 +138,6 @@
      "id": "slice-29642640",
      "name": "Boston Cream Pie",
      "price": 700
-    },
-    {
-     "id": "slice-29642641",
-     "name": "Basic Spice",
-     "price": 725
     }
    ]
   },
