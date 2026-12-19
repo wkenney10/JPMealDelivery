@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "doordash",
  "sourceUrl": "https://order.online/store/top-mix-bar-&-kitchen-boston-522906/?pickup=true",
- "fetchedAt": "2026-12-17T18:37:54.089Z",
+ "fetchedAt": "2026-12-19T17:51:58.500Z",
  "categories": [
   {
    "name": "Sandwiches/Burgers (Lunch Menu)",
@@ -134,12 +134,6 @@
      "id": "23925645180",
      "name": "Plantian Chips w/ Fried Cheese",
      "description": "Plantain chips typically served with fried cheese.",
-     "price": 1275
-    },
-    {
-     "id": "24057913895",
-     "name": "Steak & Cheese Eggrolls",
-     "description": "Shaved steak, peppers, onions, and American cheese, wrapped in a crispy egg roll. Typically served with a tangy dipping sauce.",
      "price": 1275
     },
     {

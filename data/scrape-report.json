@@ -1,38 +1,48 @@
 {
- "generatedAt": "2026-12-18T18:23:27.855Z",
+ "generatedAt": "2026-12-19T17:53:58.384Z",
  "restaurants": {
   "achilitos-taqueria": {
    "slug": "achilitos-taqueria",
-   "status": "unchanged",
-   "checkedAt": "2026-12-18T18:08:41.487Z",
-   "lastSuccessAt": "2026-12-18T18:08:41.487Z",
-   "itemCount": 98
+   "status": "ok",
+   "checkedAt": "2026-12-19T17:39:17.326Z",
+   "lastSuccessAt": "2026-12-19T17:39:17.326Z",
+   "itemCount": 100,
+   "changes": [
+    "Added Snacker Bowl ($6.00)",
+    "Added Snacker Nacho ($6.00)"
+   ]
   },
   "alexs-chimis": {
    "slug": "alexs-chimis",
    "status": "unchanged",
-   "checkedAt": "2026-12-18T18:08:41.502Z",
-   "lastSuccessAt": "2026-12-18T18:08:41.502Z",
+   "checkedAt": "2026-12-19T17:39:17.340Z",
+   "lastSuccessAt": "2026-12-19T17:39:17.340Z",
    "itemCount": 92
   },
   "bbq-chicken-jp": {
    "slug": "bbq-chicken-jp",
-   "status": "unchanged",
-   "checkedAt": "2026-12-18T18:09:44.033Z",
-   "lastSuccessAt": "2026-12-18T18:09:44.033Z",
-   "itemCount": 68
+   "status": "ok",
+   "checkedAt": "2026-12-19T17:40:17.426Z",
+   "lastSuccessAt": "2026-12-19T17:40:17.426Z",
+   "itemCount": 64,
+   "changes": [
+    "Removed Ramune Strawberry [Bottle]",
+    "Removed Boneless Combo",
+    "Removed Sandwich Combo",
+    "Removed Sandwich Deluxe Combo"
+   ]
   },
   "blue-nile": {
    "slug": "blue-nile",
    "status": "unchanged",
-   "checkedAt": "2026-12-18T18:08:41.498Z",
-   "lastSuccessAt": "2026-12-18T18:08:41.498Z",
+   "checkedAt": "2026-12-19T17:39:17.337Z",
+   "lastSuccessAt": "2026-12-19T17:39:17.337Z",
    "itemCount": 41
   },
   "brassica-kitchen": {
    "slug": "brassica-kitchen",
    "status": "failed",
-   "checkedAt": "2026-12-18T18:10:46.957Z",
+   "checkedAt": "2026-12-19T17:41:20.181Z",
    "lastSuccessAt": "2026-10-23T17:54:38.935Z",
    "itemCount": 5,
    "error": "Blocked by bot protection at https://order.toasttab.com/online/brassica-kitchen-cafe-new-3712-washington-street"
@@ -40,21 +50,21 @@
   "burritos-pizzeria": {
    "slug": "burritos-pizzeria",
    "status": "unchanged",
-   "checkedAt": "2026-12-18T18:08:41.499Z",
-   "lastSuccessAt": "2026-12-18T18:08:41.499Z",
+   "checkedAt": "2026-12-19T17:39:17.338Z",
+   "lastSuccessAt": "2026-12-19T17:39:17.338Z",
    "itemCount": 197
   },
   "cappys-pizza": {
    "slug": "cappys-pizza",
    "status": "unchanged",
-   "checkedAt": "2026-12-18T18:08:41.501Z",
-   "lastSuccessAt": "2026-12-18T18:08:41.501Z",
+   "checkedAt": "2026-12-19T17:39:17.339Z",
+   "lastSuccessAt": "2026-12-19T17:39:17.339Z",
    "itemCount": 268
   },
   "casa-verde": {
    "slug": "casa-verde",
    "status": "failed",
-   "checkedAt": "2026-12-18T18:11:27.128Z",
+   "checkedAt": "2026-12-19T17:42:00.332Z",
    "lastSuccessAt": "2026-11-27T22:00:52.924Z",
    "itemCount": 45,
    "error": "Blocked by bot protection at https://order.toasttab.com/online/casa-verde"
@@ -62,7 +72,7 @@
   "chilacates-amory": {
    "slug": "chilacates-amory",
    "status": "failed",
-   "checkedAt": "2026-12-18T18:12:07.261Z",
+   "checkedAt": "2026-12-19T17:42:40.490Z",
    "lastSuccessAt": "2026-10-05T22:32:13.592Z",
    "itemCount": 407,
    "error": "Blocked by bot protection at https://order.toasttab.com/online/chilacates-amory-street-jamaica-plain-ma-224-amory-st"
@@ -70,7 +80,7 @@
   "costellos-tavern": {
    "slug": "costellos-tavern",
    "status": "failed",
-   "checkedAt": "2026-12-18T18:12:47.413Z",
+   "checkedAt": "2026-12-19T17:43:20.643Z",
    "lastSuccessAt": "2026-12-08T03:03:31.822Z",
    "itemCount": 200,
    "error": "Blocked by bot protection at https://order.toasttab.com/online/costellos-tavern-723-centre-st"
@@ -78,14 +88,14 @@
   "don-tequeno": {
    "slug": "don-tequeno",
    "status": "unchanged",
-   "checkedAt": "2026-12-18T18:08:42.208Z",
-   "lastSuccessAt": "2026-12-18T18:08:42.208Z",
+   "checkedAt": "2026-12-19T17:39:18.006Z",
+   "lastSuccessAt": "2026-12-19T17:39:18.006Z",
    "itemCount": 158
   },
   "evergreen-eatery": {
    "slug": "evergreen-eatery",
    "status": "failed",
-   "checkedAt": "2026-12-18T18:13:27.553Z",
+   "checkedAt": "2026-12-19T17:44:00.780Z",
    "lastSuccessAt": "2026-10-27T18:45:58.109Z",
    "itemCount": 204,
    "error": "Blocked by bot protection at https://order.toasttab.com/online/evergreen-eatery"
@@ -93,7 +103,7 @@
   "gangnam-spice": {
    "slug": "gangnam-spice",
    "status": "failed",
-   "checkedAt": "2026-12-18T18:14:07.707Z",
+   "checkedAt": "2026-12-19T17:44:40.930Z",
    "lastSuccessAt": "2026-12-05T21:22:25.066Z",
    "itemCount": 46,
    "error": "Blocked by bot protection at https://order.toasttab.com/online/gangnam-spice-jackson-square"
@@ -107,28 +117,28 @@
   "italian-pizza-and-subs": {
    "slug": "italian-pizza-and-subs",
    "status": "unchanged",
-   "checkedAt": "2026-12-18T18:08:42.222Z",
-   "lastSuccessAt": "2026-12-18T18:08:42.222Z",
+   "checkedAt": "2026-12-19T17:39:18.047Z",
+   "lastSuccessAt": "2026-12-19T17:39:18.047Z",
    "itemCount": 132
   },
   "joseph-s-sub-shop": {
    "slug": "joseph-s-sub-shop",
    "status": "unchanged",
-   "checkedAt": "2026-12-18T18:08:42.559Z",
-   "lastSuccessAt": "2026-12-18T18:08:42.559Z",
+   "checkedAt": "2026-12-19T17:39:18.418Z",
+   "lastSuccessAt": "2026-12-19T17:39:18.418Z",
    "itemCount": 126
   },
   "jp-house-of-pizza": {
    "slug": "jp-house-of-pizza",
    "status": "unchanged",
-   "checkedAt": "2026-12-18T18:08:43.046Z",
-   "lastSuccessAt": "2026-12-18T18:08:43.046Z",
+   "checkedAt": "2026-12-19T17:39:18.939Z",
+   "lastSuccessAt": "2026-12-19T17:39:18.939Z",
    "itemCount": 130
   },
   "jp-seafood-cafe": {
    "slug": "jp-seafood-cafe",
    "status": "failed",
-   "checkedAt": "2026-12-18T18:14:47.841Z",
+   "checkedAt": "2026-12-19T17:45:21.068Z",
    "lastSuccessAt": "2026-12-04T21:35:10.794Z",
    "itemCount": 248,
    "error": "Blocked by bot protection at https://order.toasttab.com/online/jp-seafood-cafe"
@@ -136,74 +146,71 @@
   "latino-restaurant": {
    "slug": "latino-restaurant",
    "status": "failed",
-   "checkedAt": "2026-12-18T18:15:27.986Z",
+   "checkedAt": "2026-12-19T17:46:01.197Z",
    "lastSuccessAt": "2026-12-05T21:23:36.079Z",
    "itemCount": 180,
    "error": "Blocked by bot protection at https://order.toasttab.com/online/latino-restaurant-302-centre-st"
   },
   "life-alive-jp": {
    "slug": "life-alive-jp",
-   "status": "ok",
-   "checkedAt": "2026-12-18T18:16:08.129Z",
-   "lastSuccessAt": "2026-12-18T18:16:08.129Z",
-   "itemCount": 138,
-   "changes": [
-    "Added Ginger Tamari Gluten Free 8oz ($12.00)"
-   ]
+   "status": "unchanged",
+   "checkedAt": "2026-12-19T17:46:41.341Z",
+   "lastSuccessAt": "2026-12-19T17:46:41.341Z",
+   "itemCount": 138
   },
   "marios-pizza": {
    "slug": "marios-pizza",
    "status": "unchanged",
-   "checkedAt": "2026-12-18T18:16:22.027Z",
-   "lastSuccessAt": "2026-12-18T18:16:22.027Z",
+   "checkedAt": "2026-12-19T17:46:55.462Z",
+   "lastSuccessAt": "2026-12-19T17:46:55.462Z",
    "itemCount": 39
   },
   "mike-pattys-jp": {
    "slug": "mike-pattys-jp",
    "status": "unchanged",
-   "checkedAt": "2026-12-18T18:08:43.953Z",
-   "lastSuccessAt": "2026-12-18T18:08:43.953Z",
+   "checkedAt": "2026-12-19T17:39:19.706Z",
+   "lastSuccessAt": "2026-12-19T17:39:19.706Z",
    "itemCount": 46
   },
   "noodle-barn": {
    "slug": "noodle-barn",
    "status": "unchanged",
-   "checkedAt": "2026-12-18T18:16:42.273Z",
-   "lastSuccessAt": "2026-12-18T18:16:42.273Z",
+   "checkedAt": "2026-12-19T17:47:13.376Z",
+   "lastSuccessAt": "2026-12-19T17:47:13.376Z",
    "itemCount": 118
   },
   "real-deal-jp": {
    "slug": "real-deal-jp",
    "status": "unchanged",
-   "checkedAt": "2026-12-18T18:08:44.340Z",
-   "lastSuccessAt": "2026-12-18T18:08:44.340Z",
+   "checkedAt": "2026-12-19T17:39:20.028Z",
+   "lastSuccessAt": "2026-12-19T17:39:20.028Z",
    "itemCount": 112
   },
   "round-two-pizza": {
    "slug": "round-two-pizza",
    "status": "unchanged",
-   "checkedAt": "2026-12-18T18:08:44.394Z",
-   "lastSuccessAt": "2026-12-18T18:08:44.394Z",
+   "checkedAt": "2026-12-19T17:39:20.107Z",
+   "lastSuccessAt": "2026-12-19T17:39:20.107Z",
    "itemCount": 215
   },
   "same-old-place": {
    "slug": "same-old-place",
    "status": "unchanged",
-   "checkedAt": "2026-12-18T18:08:44.690Z",
-   "lastSuccessAt": "2026-12-18T18:08:44.690Z",
+   "checkedAt": "2026-12-19T17:39:20.373Z",
+   "lastSuccessAt": "2026-12-19T17:39:20.373Z",
    "itemCount": 127
   },
   "soup-shack-jp": {
    "slug": "soup-shack-jp",
    "status": "unchanged",
-   "checkedAt": "2026-12-18T18:17:02.226Z",
-   "lastSuccessAt": "2026-12-18T18:17:02.226Z",
+   "checkedAt": "2026-12-19T17:47:33.421Z",
+   "lastSuccessAt": "2026-12-19T17:47:33.421Z",
    "itemCount": 70
   },
   "sweet-rice-jp": {
    "slug": "sweet-rice-jp",
    "status": "failed",
-   "checkedAt": "2026-12-18T18:18:46.970Z",
+   "checkedAt": "2026-12-19T17:49:17.945Z",
    "lastSuccessAt": "2026-11-27T22:06:53.450Z",
    "itemCount": 248,
    "error": "Blocked by bot protection at https://order.toasttab.com/online/sweet-rice-jp"
@@ -211,7 +218,7 @@
   "the-haven": {
    "slug": "the-haven",
    "status": "failed",
-   "checkedAt": "2026-12-18T18:19:27.126Z",
+   "checkedAt": "2026-12-19T17:49:58.086Z",
    "lastSuccessAt": "2026-12-05T21:26:15.216Z",
    "itemCount": 35,
    "error": "Blocked by bot protection at https://order.toasttab.com/online/the-haven-jp"
@@ -219,7 +226,7 @@
   "the-joint": {
    "slug": "the-joint",
    "status": "failed",
-   "checkedAt": "2026-12-18T18:20:07.260Z",
+   "checkedAt": "2026-12-19T17:50:38.230Z",
    "lastSuccessAt": "2026-11-28T21:07:38.846Z",
    "itemCount": 165,
    "error": "Blocked by bot protection at https://order.toasttab.com/online/the-joint"
@@ -227,35 +234,38 @@
   "tonino": {
    "slug": "tonino",
    "status": "failed",
-   "checkedAt": "2026-12-18T18:20:47.397Z",
+   "checkedAt": "2026-12-19T17:51:18.368Z",
    "lastSuccessAt": "2026-12-04T21:39:48.983Z",
    "itemCount": 16,
    "error": "Blocked by bot protection at https://order.toasttab.com/online/toninojp"
   },
   "top-mix": {
    "slug": "top-mix",
-   "status": "unchanged",
-   "checkedAt": "2026-12-18T18:21:27.542Z",
-   "lastSuccessAt": "2026-12-18T18:21:27.542Z",
-   "itemCount": 79
+   "status": "ok",
+   "checkedAt": "2026-12-19T17:51:58.500Z",
+   "lastSuccessAt": "2026-12-19T17:51:58.500Z",
+   "itemCount": 78,
+   "changes": [
+    "Removed Steak & Cheese Eggrolls"
+   ]
   },
   "tres-gatos": {
    "slug": "tres-gatos",
    "status": "failed",
-   "checkedAt": "2026-12-18T18:21:46.252Z",
+   "checkedAt": "2026-12-19T17:52:16.743Z",
    "error": "Blocked by bot protection at https://order.toasttab.com/online/tres-gatos"
   },
   "young-kong": {
    "slug": "young-kong",
    "status": "failed",
-   "checkedAt": "2026-12-18T18:22:26.412Z",
-   "error": "No menu found in 71 API responses"
+   "checkedAt": "2026-12-19T17:52:56.898Z",
+   "error": "No menu found in 69 API responses"
   },
   "zestos-pizza": {
    "slug": "zestos-pizza",
    "status": "unchanged",
-   "checkedAt": "2026-12-18T18:08:44.846Z",
-   "lastSuccessAt": "2026-12-18T18:08:44.846Z",
+   "checkedAt": "2026-12-19T17:39:20.576Z",
+   "lastSuccessAt": "2026-12-19T17:39:20.576Z",
    "itemCount": 148
   }
  }
