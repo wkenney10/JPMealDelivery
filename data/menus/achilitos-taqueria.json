@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "square",
  "sourceUrl": "https://www.achilitos.com/s/order?location=LDMMH2FDVBG7V",
- "fetchedAt": "2026-12-19T17:39:17.326Z",
+ "fetchedAt": "2026-12-20T17:47:05.140Z",
  "categories": [
   {
    "name": "Bowls",
@@ -13348,13 +13348,13 @@
    "name": "Snackers",
    "items": [
     {
-     "id": "UOHRPEL6U7BMO3M2AR7WQN2Z",
-     "name": "Snacker Bowl",
-     "description": "Bowl served with your choice of chicken, mexican rice, black beans, lettuce, pico de gallo, cheese. Available online only",
-     "price": 600,
+     "id": "4O45NE5QEYBWUPW7R6TOIUBF",
+     "name": "Snacker Quesadilla",
+     "description": "Snacker quesadilla served with sour cream and pico de gallo. Available online only",
+     "price": 700,
      "optionGroups": [
       {
-       "id": "UOHRPEL6U7BMO3M2AR7WQN2Z:TKMI4FMIS6WQKHGYHVIWNGNU",
+       "id": "4O45NE5QEYBWUPW7R6TOIUBF:TKMI4FMIS6WQKHGYHVIWNGNU",
        "name": "Snacker Protein Options",
        "min": 1,
        "max": 1,
@@ -13370,17 +13370,86 @@
          "price": 0
         },
         {
+         "id": "UH43XBDDXODSJYE7ZHLEPXHN",
+         "name": "Chicken Al Pastor  (GFI, Halal)",
+         "price": 0
+        },
+        {
          "id": "XSMX5E7CI3X4PWP5SGAJ3HE7",
          "name": "No Protein",
+         "price": 0
+        },
+        {
+         "id": "3SAFR7ZLUQLV2GRLAJMAMZY6",
+         "name": "Ground Beef (GF)",
          "price": 0
         }
        ]
       },
       {
-       "id": "UOHRPEL6U7BMO3M2AR7WQN2Z:GQ5F3P4XYW7ZT7YLPRHNYIYZ",
+       "id": "4O45NE5QEYBWUPW7R6TOIUBF:NM2NJMS3YOKK4APUEBVDQBJ4",
+       "name": "Snacker Quesadilla Sides",
+       "min": 0,
+       "max": 0,
+       "options": [
+        {
+         "id": "7KZAZRB2YZT44FX7B4ZH5HZ2",
+         "name": "Sour Cream side",
+         "price": 0
+        },
+        {
+         "id": "KV72742C3OMYBYTWTC7HLD2M",
+         "name": "Pico de Gallo side",
+         "price": 0
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "N26YWZECA7OCNLMAA3NW25BN",
+     "name": "Snacker Burrito",
+     "description": "Bowl served with your choice of chicken, mexican rice, black beans, lettuce, pico de gallo, cheese. Available online only",
+     "price": 700,
+     "optionGroups": [
+      {
+       "id": "N26YWZECA7OCNLMAA3NW25BN:TKMI4FMIS6WQKHGYHVIWNGNU",
+       "name": "Snacker Protein Options",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "LIANYVNDVGU2DYHTF75G4ZGF",
+         "name": "Grill Chicken  (GFI, Halal)",
+         "price": 0
+        },
+        {
+         "id": "OFN6FUZQS2YS5P6B6RVPITHI",
+         "name": "Chipotle Chicken  (GFI, Halal)",
+         "price": 0
+        },
+        {
+         "id": "UH43XBDDXODSJYE7ZHLEPXHN",
+         "name": "Chicken Al Pastor  (GFI, Halal)",
+         "price": 0
+        },
+        {
+         "id": "XSMX5E7CI3X4PWP5SGAJ3HE7",
+         "name": "No Protein",
+         "price": 0
+        },
+        {
+         "id": "3SAFR7ZLUQLV2GRLAJMAMZY6",
+         "name": "Ground Beef (GF)",
+         "price": 0
+        }
+       ]
+      },
+      {
+       "id": "N26YWZECA7OCNLMAA3NW25BN:GQ5F3P4XYW7ZT7YLPRHNYIYZ",
        "name": "Snacker Toppings",
        "min": 1,
-       "max": 6,
+       "max": 0,
        "options": [
         {
          "id": "3EOU6HISD32SLZR3M353O2EG",
@@ -13441,109 +13510,198 @@
          "id": "TXXPK5I53GLVM5BZPGXIPMRR",
          "name": "No Sour Cream",
          "price": 0
+        },
+        {
+         "id": "WV3BN3OCY7O4JYGMV32VKCOS",
+         "name": "Guacamole",
+         "price": 200
+        },
+        {
+         "id": "EBCKT5WXEOMRKGVKXBI26Q3S",
+         "name": "Corn Salsa",
+         "price": 100
+        },
+        {
+         "id": "ZFMEBTRDES5HXGP2ATDOWKUY",
+         "name": "Queso",
+         "price": 200
         }
        ]
       },
       {
-       "id": "UOHRPEL6U7BMO3M2AR7WQN2Z:OLE36TE2SANWBSMKHXGNFXQT",
-       "name": "Add Toppings (Optional)",
-       "min": 0,
-       "max": 0,
+       "id": "N26YWZECA7OCNLMAA3NW25BN:3CFB6UFBJ7BPSGENF4YJNEQT",
+       "name": "Add Salsa",
+       "min": 1,
+       "max": 2,
        "options": [
         {
-         "id": "5W6INFYU7CYZEJDZ6JVMEIQO",
-         "name": "None",
+         "id": "TOSBVKQWRX4PPBXTABZT3NC7",
+         "name": "No Salsa",
          "price": 0
         },
         {
-         "id": "G6JGBMFLA2B6667FNDLGBPJT",
-         "name": "Lime Squeezed",
-         "price": 65
+         "id": "7ABUIPVR3RY2F76DZKHKPREV",
+         "name": "Salsa Verde (V,GFI)",
+         "price": 0
         },
         {
-         "id": "26LRHMN3MNHQ3IPD7ZVWOSCE",
-         "name": "Guacamole (V,GFI)",
+         "id": "DSQEJRYSUH3IA53IMVRUYRLF",
+         "name": "Habanero (HOT) (V,GFI)",
+         "price": 0
+        },
+        {
+         "id": "2QERIAJBJ66GLNKOTRVQEJQE",
+         "name": "Cilantro Crema (D,GFI)",
+         "price": 15
+        },
+        {
+         "id": "5326ANK2QOR36C3KE4BZTGK4",
+         "name": "Jalapeno Lime Crema (D,GFI)",
+         "price": 50
+        },
+        {
+         "id": "V3UPJC64UWHP4LX47QOAN6H5",
+         "name": "Sweet Chipotle (V,GFI)",
+         "price": 15
+        },
+        {
+         "id": "VDVQXGQAIGEK4QAHWQCGFMKQ",
+         "name": "Chipotle Mayo (GFI)",
+         "price": 15
+        },
+        {
+         "id": "YZSEJCG6AUJCQFHMED3KCNEB",
+         "name": "Chipotle Vegan Mayo (V,GFI)",
+         "price": 15
+        },
+        {
+         "id": "QWYTA6YBRZLGSNCUFH2ALK6K",
+         "name": "Mole (sesame, peanut) JP ONLY",
+         "price": 75
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "UOHRPEL6U7BMO3M2AR7WQN2Z",
+     "name": "Snacker Bowl",
+     "description": "Bowl served with your choice of chicken, mexican rice, black beans, lettuce, pico de gallo, cheese. Available online only",
+     "price": 700,
+     "optionGroups": [
+      {
+       "id": "UOHRPEL6U7BMO3M2AR7WQN2Z:TKMI4FMIS6WQKHGYHVIWNGNU",
+       "name": "Snacker Protein Options",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "LIANYVNDVGU2DYHTF75G4ZGF",
+         "name": "Grill Chicken  (GFI, Halal)",
+         "price": 0
+        },
+        {
+         "id": "OFN6FUZQS2YS5P6B6RVPITHI",
+         "name": "Chipotle Chicken  (GFI, Halal)",
+         "price": 0
+        },
+        {
+         "id": "UH43XBDDXODSJYE7ZHLEPXHN",
+         "name": "Chicken Al Pastor  (GFI, Halal)",
+         "price": 0
+        },
+        {
+         "id": "XSMX5E7CI3X4PWP5SGAJ3HE7",
+         "name": "No Protein",
+         "price": 0
+        },
+        {
+         "id": "3SAFR7ZLUQLV2GRLAJMAMZY6",
+         "name": "Ground Beef (GF)",
+         "price": 0
+        }
+       ]
+      },
+      {
+       "id": "UOHRPEL6U7BMO3M2AR7WQN2Z:GQ5F3P4XYW7ZT7YLPRHNYIYZ",
+       "name": "Snacker Toppings",
+       "min": 1,
+       "max": 0,
+       "options": [
+        {
+         "id": "3EOU6HISD32SLZR3M353O2EG",
+         "name": "Mexican Rice (V, GFI, Halal)",
+         "price": 0
+        },
+        {
+         "id": "LDOCSISCSX4E2MOYXMOINQ6Q",
+         "name": "Black Beans (V, GFI, Halal)",
+         "price": 0
+        },
+        {
+         "id": "OVEMQXX2EOBT7NVZSWUDT6LL",
+         "name": "Lettuce",
+         "price": 0
+        },
+        {
+         "id": "JHJL3LQQAX4YQ5ZIEEWKNNVF",
+         "name": "Pico De Gallo",
+         "price": 0
+        },
+        {
+         "id": "ETKGESQYVVDSWGTOXQLHE3JZ",
+         "name": "Cheese",
+         "price": 0
+        },
+        {
+         "id": "BP62RF6TSULCIFF2BPAYJUEA",
+         "name": "Sour Cream",
+         "price": 0
+        },
+        {
+         "id": "M65WIMPN5OREBHZ2B43Q3K33",
+         "name": "No Rice",
+         "price": 0
+        },
+        {
+         "id": "OF7RJZ4YXUPGRE6JJRPDT3AW",
+         "name": "No Beans",
+         "price": 0
+        },
+        {
+         "id": "2GJ6WXA7NF5QJKYAPTTH2U35",
+         "name": "No Lettuce",
+         "price": 0
+        },
+        {
+         "id": "XUFA7ELQ7ROMC62UEZKGI3UB",
+         "name": "No Pico de Gallo",
+         "price": 0
+        },
+        {
+         "id": "76JKX6QZ63NWAPVHAFZOCB7R",
+         "name": "No Cheese",
+         "price": 0
+        },
+        {
+         "id": "TXXPK5I53GLVM5BZPGXIPMRR",
+         "name": "No Sour Cream",
+         "price": 0
+        },
+        {
+         "id": "WV3BN3OCY7O4JYGMV32VKCOS",
+         "name": "Guacamole",
          "price": 200
         },
         {
-         "id": "NEU7B6ISFFHUHIOYBSF7KJRI",
-         "name": "Queso (D)",
-         "price": 200
-        },
-        {
-         "id": "46WMRXYGPI77QJX523M2FWC2",
-         "name": "Mango Salsa  (V,GFI)",
+         "id": "EBCKT5WXEOMRKGVKXBI26Q3S",
+         "name": "Corn Salsa",
          "price": 100
         },
         {
-         "id": "XBMM3TQXCNB27K67V7CFTJB6",
-         "name": "Corn Salsa (V,GFI)",
-         "price": 100
-        },
-        {
-         "id": "7BNFEVXCSDEMZRQBC43TBZKZ",
-         "name": "Sour Cream  (D,GFI)",
-         "price": 65
-        },
-        {
-         "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
-         "price": 65
-        },
-        {
-         "id": "Q3TJTYOHT63KVFJZ2POR4POD",
-         "name": "Lettuce (V,GFI)",
-         "price": 65
-        },
-        {
-         "id": "ZBUBQQ3TSFBD5MLX3VZBJ4NL",
-         "name": "Cilantro (V,GFI)",
-         "price": 65
-        },
-        {
-         "id": "HXYCB5IFU5K47GDKPCEJV4LV",
-         "name": "Pickle Onion (V,GFI)",
-         "price": 65
-        },
-        {
-         "id": "HTAZUICWC2WKWSJWWRBC5MLD",
-         "name": "Peppers & Onions  (V,GFI)",
-         "price": 125
-        },
-        {
-         "id": "NDMHU427WPOOEGRRABGX325Z",
-         "name": "Sweet Plantains  (V,GFI)",
-         "price": 125
-        },
-        {
-         "id": "4E5GKHK5M6TLUVUHCUZNWBJC",
-         "name": "Vegan Yellow Cheese (V)",
+         "id": "ZFMEBTRDES5HXGP2ATDOWKUY",
+         "name": "Queso",
          "price": 200
-        },
-        {
-         "id": "L66ZSI6H33K3CZ6BJZE6IFTT",
-         "name": "Shredded Cheese (D,GFI)",
-         "price": 65
-        },
-        {
-         "id": "ONUTZUG2QVJMOE7SAFYI4WUX",
-         "name": "Raw Onion (V,GFI)",
-         "price": 65
-        },
-        {
-         "id": "QSRG5REBQ3VBWDK22LFORNOZ",
-         "name": "Fries  (V,GFI) inside",
-         "price": 200
-        },
-        {
-         "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
-         "name": "Yucca Fries  (V) inside",
-         "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -13606,7 +13764,7 @@
      "id": "XRMGEBR5DMLV7UZJUR2WX2RY",
      "name": "Snacker Nacho",
      "description": "Nacho topped with your choice of chicken, black beans, pico de gallo, cheese, sour cream. Available online only",
-     "price": 600,
+     "price": 700,
      "optionGroups": [
       {
        "id": "XRMGEBR5DMLV7UZJUR2WX2RY:TKMI4FMIS6WQKHGYHVIWNGNU",
@@ -13625,8 +13783,18 @@
          "price": 0
         },
         {
+         "id": "UH43XBDDXODSJYE7ZHLEPXHN",
+         "name": "Chicken Al Pastor  (GFI, Halal)",
+         "price": 0
+        },
+        {
          "id": "XSMX5E7CI3X4PWP5SGAJ3HE7",
          "name": "No Protein",
+         "price": 0
+        },
+        {
+         "id": "3SAFR7ZLUQLV2GRLAJMAMZY6",
+         "name": "Ground Beef (GF)",
          "price": 0
         }
        ]
@@ -13661,109 +13829,21 @@
          "id": "ZDJBTBBKYQ3ONR34YKBXSTYD",
          "name": "Sour Cream",
          "price": 0
-        }
-       ]
-      },
-      {
-       "id": "XRMGEBR5DMLV7UZJUR2WX2RY:OLE36TE2SANWBSMKHXGNFXQT",
-       "name": "Add Toppings (Optional)",
-       "min": 0,
-       "max": 0,
-       "options": [
-        {
-         "id": "5W6INFYU7CYZEJDZ6JVMEIQO",
-         "name": "None",
-         "price": 0
         },
         {
-         "id": "G6JGBMFLA2B6667FNDLGBPJT",
-         "name": "Lime Squeezed",
-         "price": 65
-        },
-        {
-         "id": "26LRHMN3MNHQ3IPD7ZVWOSCE",
-         "name": "Guacamole (V,GFI)",
+         "id": "52TS6MOATAKE5PFV2IVK3MLN",
+         "name": "Guacamole",
          "price": 200
         },
         {
-         "id": "NEU7B6ISFFHUHIOYBSF7KJRI",
-         "name": "Queso (D)",
-         "price": 200
-        },
-        {
-         "id": "46WMRXYGPI77QJX523M2FWC2",
-         "name": "Mango Salsa  (V,GFI)",
+         "id": "7GYP6CVINO55OKXLOVTF43JN",
+         "name": "Corn Salsa",
          "price": 100
         },
         {
-         "id": "XBMM3TQXCNB27K67V7CFTJB6",
-         "name": "Corn Salsa (V,GFI)",
-         "price": 100
-        },
-        {
-         "id": "7BNFEVXCSDEMZRQBC43TBZKZ",
-         "name": "Sour Cream  (D,GFI)",
-         "price": 65
-        },
-        {
-         "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
-         "price": 65
-        },
-        {
-         "id": "Q3TJTYOHT63KVFJZ2POR4POD",
-         "name": "Lettuce (V,GFI)",
-         "price": 65
-        },
-        {
-         "id": "ZBUBQQ3TSFBD5MLX3VZBJ4NL",
-         "name": "Cilantro (V,GFI)",
-         "price": 65
-        },
-        {
-         "id": "HXYCB5IFU5K47GDKPCEJV4LV",
-         "name": "Pickle Onion (V,GFI)",
-         "price": 65
-        },
-        {
-         "id": "HTAZUICWC2WKWSJWWRBC5MLD",
-         "name": "Peppers & Onions  (V,GFI)",
-         "price": 125
-        },
-        {
-         "id": "NDMHU427WPOOEGRRABGX325Z",
-         "name": "Sweet Plantains  (V,GFI)",
-         "price": 125
-        },
-        {
-         "id": "4E5GKHK5M6TLUVUHCUZNWBJC",
-         "name": "Vegan Yellow Cheese (V)",
+         "id": "IBXN6OHEETIX7LO5GXS43A6D",
+         "name": "Queso",
          "price": 200
-        },
-        {
-         "id": "L66ZSI6H33K3CZ6BJZE6IFTT",
-         "name": "Shredded Cheese (D,GFI)",
-         "price": 65
-        },
-        {
-         "id": "ONUTZUG2QVJMOE7SAFYI4WUX",
-         "name": "Raw Onion (V,GFI)",
-         "price": 65
-        },
-        {
-         "id": "QSRG5REBQ3VBWDK22LFORNOZ",
-         "name": "Fries  (V,GFI) inside",
-         "price": 200
-        },
-        {
-         "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
-         "name": "Yucca Fries  (V) inside",
-         "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
