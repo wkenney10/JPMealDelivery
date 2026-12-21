@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "square",
  "sourceUrl": "https://www.achilitos.com/s/order?location=LDMMH2FDVBG7V",
- "fetchedAt": "2026-12-20T17:47:05.140Z",
+ "fetchedAt": "2026-12-21T21:41:53.171Z",
  "categories": [
   {
    "name": "Bowls",
@@ -415,7 +415,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -467,11 +467,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -932,7 +927,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -984,11 +979,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -1288,7 +1278,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -1340,11 +1330,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -1807,7 +1792,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -1859,11 +1844,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -2359,7 +2339,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -2411,11 +2391,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -2896,7 +2871,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -2948,11 +2923,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -3433,7 +3403,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -3485,11 +3455,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -3970,7 +3935,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -4022,11 +3987,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -4502,7 +4462,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -4554,11 +4514,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -5039,7 +4994,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -5091,11 +5046,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -5513,7 +5463,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -5565,11 +5515,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -6060,7 +6005,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -6112,11 +6057,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -6426,7 +6366,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -6478,11 +6418,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -6865,7 +6800,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -6917,11 +6852,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -7392,7 +7322,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -7444,11 +7374,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -7939,7 +7864,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -7991,11 +7916,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -8393,7 +8313,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -8445,11 +8365,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -8837,7 +8752,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -8889,11 +8804,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -9379,7 +9289,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -9431,11 +9341,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -9838,7 +9743,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -9890,11 +9795,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -10400,7 +10300,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -10452,11 +10352,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -10859,7 +10754,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -10911,11 +10806,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -11318,7 +11208,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -11370,11 +11260,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -11772,7 +11657,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -11824,11 +11709,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -12319,7 +12199,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -12371,11 +12251,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -12861,7 +12736,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -12913,11 +12788,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -13227,7 +13097,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -13279,11 +13149,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -14236,7 +14101,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -14288,11 +14153,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -14735,7 +14595,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -14787,11 +14647,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -15320,7 +15175,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -15372,11 +15227,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -15771,7 +15621,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -15823,11 +15673,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -16096,7 +15941,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -16148,11 +15993,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       }
@@ -16534,7 +16374,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -16586,11 +16426,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -16862,7 +16697,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -16914,11 +16749,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -17346,7 +17176,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -17398,11 +17228,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -18060,7 +17885,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -18112,11 +17937,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -18411,7 +18231,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -18463,11 +18283,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -18649,7 +18464,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -18701,11 +18516,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -18887,7 +18697,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -18939,11 +18749,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -19094,7 +18899,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -19146,11 +18951,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -19753,7 +19553,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -19805,11 +19605,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -20189,7 +19984,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -20241,11 +20036,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -20390,7 +20180,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -20442,11 +20232,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -20773,7 +20558,7 @@
         },
         {
          "id": "LJIOGVRA2RPT34F2JI6EV5NS",
-         "name": "Jalapeno Homemade (V,GFI)",
+         "name": "Jalapeno (V,GFI)",
          "price": 65
         },
         {
@@ -20825,11 +20610,6 @@
          "id": "DUAGDTC5AR2ZBSNIT5Q4REFV",
          "name": "Yucca Fries  (V) inside",
          "price": 300
-        },
-        {
-         "id": "ESWGMY46WDUY7QDVUYUZJOJ2",
-         "name": "Jalapeno Slaw/Repollo (V,GFI)",
-         "price": 100
         }
        ]
       },
@@ -22073,212 +21853,6 @@
      "id": "EEVHMCCYD5NCT4K73ACMULXZ",
      "name": "Cilantro Rice - Large Tray",
      "price": 8000
-    },
-    {
-     "id": "J44XEF2FOPX4S4CQN3DQXDNG",
-     "name": "5 Person Catering",
-     "description": "6 person catering package served with: Choice of Protein Choice of Rice Choice of Beans Pico de gallo Lettuce Cheese Sour Cream Salsa verde Spicy Ranch Choice of Corn or Flour Tortilla Chips Churros Plates Napkins Forks Serving Utensils available upon purchase Please place order before 6pm for next day service. If you are placing order for early lunch, please text us to confirm order at 617-987-5465. For same day order you MUST text us to confirm kitchen/driver availability. Please select Pickup when creating order bigger than a 10 person catering, we will send you a separate link with delivery fee. If you select delivery, the order is automatically routed to a doordash driver to deliver, they are unreliable for large orders. Delivery by Achilitos drivers available but require 24 hours notice . Please text us at 617-987-5465 or email us at info@achilito.com to coordinate. Please email us contact name, cell number, address, event time, desired Delivery time, notes about site that are crucial for delivery. To purchase via Purchase Order email us at info@achilito.com to coordinate. Allergen Warning: Shrimp, Gluten, Soy, Peanuts, Sesame Due to the high volume of orders, we cannot accommodate anyone with shrimp allergy. Due to the risk of cross contamination, we cannot accommodate anyone with celiac disease. Due to the risk of cross contamination, we cannot accommodate anyone with Soy, Sesame or Peanut allergy. The horchata and mole contains peanuts. Due to the volume of orders and risk of cross contamination, Achilitos Taqueria does not accommodate any allergies. We try our best to limit but can&#39;t guarantee items are allergen free. Staff has the right to refuse request if they feel uncomfortable, for your safety.",
-     "price": 9000,
-     "optionGroups": [
-      {
-       "id": "J44XEF2FOPX4S4CQN3DQXDNG:GVPCPAJGE6GHEZU2ASIXT2PO",
-       "name": "Catering Protein Choice",
-       "min": 1,
-       "max": 1,
-       "options": [
-        {
-         "id": "PAI5NMIYZ5ILXU65XDGK5IZA",
-         "name": "Grilled Chicken (GFI)",
-         "price": 0
-        },
-        {
-         "id": "LNHFEEV3L5CCHMPVDDD5HPW5",
-         "name": "Chipotle Chicken (GFI)",
-         "price": 0
-        },
-        {
-         "id": "7HBBTR277ABBUCVSHAWRVWWP",
-         "name": "Al Pastor Chicken",
-         "price": 0
-        },
-        {
-         "id": "2JBR3WOZUXGLFRLLGQ5GVO4V",
-         "name": "Carnitas (GFI)",
-         "price": 0
-        }
-       ]
-      },
-      {
-       "id": "J44XEF2FOPX4S4CQN3DQXDNG:GFW4M5N2JYGOBQWEM2HS5JLP",
-       "name": "Choose Rice",
-       "min": 0,
-       "max": 1,
-       "options": [
-        {
-         "id": "SU4EQ5DVYS5YAKACDS3CSGGR",
-         "name": "Allergy Warning: we can NOT accomodate any allergy except Gluten and Tree Nuts.",
-         "price": 0
-        },
-        {
-         "id": "EZGFEC6QGB6Y33QFAV7R7N4F",
-         "name": "Mexican Rice (V,GFI)",
-         "price": 0
-        },
-        {
-         "id": "4EHEXI44WGLEKPF5IYHBPKZV",
-         "name": "Cilantro Rice (V,GFI)",
-         "price": 0
-        }
-       ]
-      },
-      {
-       "id": "J44XEF2FOPX4S4CQN3DQXDNG:2IANJKRRBM2IWXKSORZFVOHK",
-       "name": "Choose Beans",
-       "min": 1,
-       "max": 1,
-       "options": [
-        {
-         "id": "D7FANIV23I4GSUXEJU26XOVH",
-         "name": "Black Beans (V,GFI)",
-         "price": 0
-        },
-        {
-         "id": "RMLYWQ2OZ52PQJGPLMAT6TVC",
-         "name": "Refried Black beans  (V,GFI)",
-         "price": 0
-        },
-        {
-         "id": "UQVSCYUEFQQAFZ2SCWQKK4SO",
-         "name": "Pinro Beans  (V,GFI)",
-         "price": 0
-        },
-        {
-         "id": "SBBTQBV5YFVVKNV5GNUNTDFB",
-         "name": "Refried Pinto Beans  (V,GFI)",
-         "price": 0
-        }
-       ]
-      },
-      {
-       "id": "J44XEF2FOPX4S4CQN3DQXDNG:FRLNJVUV4XI57BNYSNF2TIFR",
-       "name": "Catering Package Toppings (Pick all you want included)",
-       "min": 1,
-       "max": 0,
-       "options": [
-        {
-         "id": "WHAD2CUN4WPHFY6YQZJ24M3T",
-         "name": "Cheese (D,GFI)",
-         "price": 0
-        },
-        {
-         "id": "PRB76SFUU422P6LJLD43QCPM",
-         "name": "Pico De Gallo (V,GFI)",
-         "price": 0
-        },
-        {
-         "id": "HZ7OCHGXFWHRUONPYYAFGZKI",
-         "name": "Lettuce (V,GFI)",
-         "price": 0
-        },
-        {
-         "id": "KYKXXDA6ZRPYAUESAS5LRICT",
-         "name": "Salsa verde (V,GFI)",
-         "price": 0
-        },
-        {
-         "id": "TQRS5HGBLQUFG2QYGATPTPSV",
-         "name": "Sour Cream (D,GFI)",
-         "price": 0
-        },
-        {
-         "id": "62QH6SFIGXKU4WQFWKMEFJQ5",
-         "name": "Chipotle Mayo (GFI)",
-         "price": 0
-        },
-        {
-         "id": "PPSGL7QN4VEHEKXWQHAGR6YH",
-         "name": "Churro (D)",
-         "price": 0
-        },
-        {
-         "id": "M3ICJ7ZU765H4OUOJ7DC7TAM",
-         "name": "Tortilla Chips (V,GFI)",
-         "price": 0
-        },
-        {
-         "id": "LOJIKPW7LXEH2RQLRW7O24ET",
-         "name": "Impossible (V,Soy,GFI) 16oz",
-         "price": 1600
-        }
-       ]
-      },
-      {
-       "id": "J44XEF2FOPX4S4CQN3DQXDNG:SNFCOCATIDNASQ3X6W5VEW54",
-       "name": "Catering Tortilla Choices",
-       "min": 1,
-       "max": 1,
-       "options": [
-        {
-         "id": "BLYM42E45Q3WAGKK7RAROB2Z",
-         "name": "Corn Tortilla (V,GFI)",
-         "price": 0
-        },
-        {
-         "id": "RTQKY3FH5USRK7PAIDKTSUJD",
-         "name": "Flour Tortilla (V)",
-         "price": 0
-        },
-        {
-         "id": "T7NXBFWYDIGJNYPH23P7YTRY",
-         "name": "Corn & Flour Tortilla packaged seperately)",
-         "price": 0
-        },
-        {
-         "id": "W2S5O36R3PCJMV25TTUUY3Y5",
-         "name": "No Corn/Flour Tortilla",
-         "price": 0
-        }
-       ]
-      },
-      {
-       "id": "J44XEF2FOPX4S4CQN3DQXDNG:BJDRVGJIRIMDEQV73B2MFEGY",
-       "name": "Catering Utensils",
-       "min": 1,
-       "max": 0,
-       "options": [
-        {
-         "id": "QRFFKGGONTY3S7FAXT7VVURE",
-         "name": "Forks",
-         "price": 0
-        },
-        {
-         "id": "5UO6P7UAATA3JVR6G2GCAOQH",
-         "name": "Plates",
-         "price": 0
-        },
-        {
-         "id": "2DY52E7EOIKA4DG2UTQIHGT2",
-         "name": "Napkings",
-         "price": 0
-        },
-        {
-         "id": "DIKDELZITLUTUXZ5YF5K6TA6",
-         "name": "Spoons (4)",
-         "price": 0
-        },
-        {
-         "id": "ZJAPGZUSAK5D4OM2RQ2SYHYL",
-         "name": "Serving Spoons",
-         "price": 100
-        },
-        {
-         "id": "QQYV4CXPGJME5QANACCBEDOO",
-         "name": "Serving Tongs",
-         "price": 100
-        }
-       ]
-      }
-     ]
     },
     {
      "id": "SQ5ITQ6X55NCGPXZRIXUEPP3",
