@@ -3,14 +3,14 @@
  "source": "scraped",
  "platform": "slice",
  "sourceUrl": "https://slicelife.com/restaurants/ma/jamaica-plain/02130/burritos-pizzeria-jamaica-plain/menu",
- "fetchedAt": "2026-10-05T17:00:33.895Z",
+ "fetchedAt": "2026-12-22T19:58:57.938Z",
  "dinnerAvailable": true,
  "categories": [
   {
    "name": "Super Specials",
    "items": [
     {
-     "id": "slice-22878448",
+     "id": "slice-1001717587",
      "name": "Any Day Super Special",
      "description": "One large pepperoni pizza, one large chicago sampler & 2 liter soda.",
      "price": 3150
@@ -21,7 +21,7 @@
    "name": "Monday Specials",
    "items": [
     {
-     "id": "slice-8924289",
+     "id": "slice-1001717588",
      "name": "Any Calzone & Can Soda Monday Special",
      "description": "Available Monday only.",
      "price": 1885
@@ -32,7 +32,7 @@
    "name": "Tuesday Specials",
    "items": [
     {
-     "id": "slice-8924290",
+     "id": "slice-1001717589",
      "name": "Large 2-Topping Pizza Tuesday Special",
      "description": "Available Tuesday only.",
      "price": 1970
@@ -43,7 +43,7 @@
    "name": "Wednesday Specials",
    "items": [
     {
-     "id": "slice-8924291",
+     "id": "slice-1001717590",
      "name": "Any 12\" Sub, Small Fries & Can Soda Wednesday Special",
      "description": "Available Wednesday only",
      "price": 1870
@@ -54,7 +54,7 @@
    "name": "Saturday Specials",
    "items": [
     {
-     "id": "slice-8924285",
+     "id": "slice-1001717591",
      "name": "Large Cheese Pizza, 10 Pieces Wings & 2 Liter Soda Saturday Special",
      "description": "Available Saturday only.",
      "price": 2675
@@ -65,24 +65,24 @@
    "name": "Pizza",
    "items": [
     {
-     "id": "slice-8924046",
+     "id": "slice-1001717592",
      "name": "Cheese Pizza",
      "description": "Classic cheese or create your own pizza.",
      "price": 1285,
      "optionGroups": [
       {
-       "id": "slice-8924046-size",
+       "id": "slice-1001717592-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860717",
+         "id": "slice-type-1002552544",
          "name": "Medium 12''",
          "price": 0
         },
         {
-         "id": "slice-type-11860718",
+         "id": "slice-type-1002552543",
          "name": "Large 16''",
          "price": 260
         }
@@ -91,24 +91,24 @@
      ]
     },
     {
-     "id": "slice-8924052",
+     "id": "slice-1001717593",
      "name": "Pepperoni Pizza",
      "description": "Classic cheese and pepperoni.",
      "price": 1370,
      "optionGroups": [
       {
-       "id": "slice-8924052-size",
+       "id": "slice-1001717593-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860729",
+         "id": "slice-type-1002552546",
          "name": "Medium 12''",
          "price": 0
         },
         {
-         "id": "slice-type-11860730",
+         "id": "slice-type-1002552545",
          "name": "Large 16''",
          "price": 310
         }
@@ -117,23 +117,23 @@
      ]
     },
     {
-     "id": "slice-8924047",
+     "id": "slice-1001717594",
      "name": "2-Topping Pizza",
      "price": 1680,
      "optionGroups": [
       {
-       "id": "slice-8924047-size",
+       "id": "slice-1001717594-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860719",
+         "id": "slice-type-1002552548",
          "name": "Medium 12''",
          "price": 0
         },
         {
-         "id": "slice-type-11860720",
+         "id": "slice-type-1002552547",
          "name": "Large 16''",
          "price": 319
         }
@@ -142,23 +142,23 @@
      ]
     },
     {
-     "id": "slice-8924048",
+     "id": "slice-1001717595",
      "name": "3-Topping Pizza",
      "price": 1860,
      "optionGroups": [
       {
-       "id": "slice-8924048-size",
+       "id": "slice-1001717595-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860721",
+         "id": "slice-type-1002552550",
          "name": "Medium 12''",
          "price": 0
         },
         {
-         "id": "slice-type-11860722",
+         "id": "slice-type-1002552549",
          "name": "Large 16''",
          "price": 320
         }
@@ -167,23 +167,23 @@
      ]
     },
     {
-     "id": "slice-8924049",
+     "id": "slice-1001717596",
      "name": "4-Topping Pizza",
      "price": 1999,
      "optionGroups": [
       {
-       "id": "slice-8924049-size",
+       "id": "slice-1001717596-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860723",
+         "id": "slice-type-1002552552",
          "name": "Medium 12''",
          "price": 0
         },
         {
-         "id": "slice-type-11860724",
+         "id": "slice-type-1002552551",
          "name": "Large 16''",
          "price": 391
         }
@@ -192,24 +192,24 @@
      ]
     },
     {
-     "id": "slice-8924050",
+     "id": "slice-1001717597",
      "name": "Buffalo Pizza",
      "description": "Buffalo sauce and classic cheese.",
      "price": 1575,
      "optionGroups": [
       {
-       "id": "slice-8924050-size",
+       "id": "slice-1001717597-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860725",
+         "id": "slice-type-1002552554",
          "name": "Medium 12''",
          "price": 0
         },
         {
-         "id": "slice-type-11860726",
+         "id": "slice-type-1002552553",
          "name": "Large 16''",
          "price": 395
         }
@@ -223,24 +223,24 @@
    "name": "Specialty Pizzas",
    "items": [
     {
-     "id": "slice-8924056",
+     "id": "slice-1001717598",
      "name": "Hawaiian Pizza",
      "description": "Baked ham & sliced pineapple, mozzarella & Romano cheese with our blend of tomato sauce.",
      "price": 1650,
      "optionGroups": [
       {
-       "id": "slice-8924056-size",
+       "id": "slice-1001717598-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860737",
+         "id": "slice-type-1002552556",
          "name": "Medium 12''",
          "price": 0
         },
         {
-         "id": "slice-type-11860738",
+         "id": "slice-type-1002552555",
          "name": "Large 16''",
          "price": 349
         }
@@ -249,23 +249,23 @@
      ]
     },
     {
-     "id": "slice-8924057",
+     "id": "slice-1001717599",
      "name": "Vegetarian Pizza",
      "price": 1870,
      "optionGroups": [
       {
-       "id": "slice-8924057-size",
+       "id": "slice-1001717599-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860739",
+         "id": "slice-type-1002552558",
          "name": "Medium 12''",
          "price": 0
         },
         {
-         "id": "slice-type-11860740",
+         "id": "slice-type-1002552557",
          "name": "Large 16''",
          "price": 329
         }
@@ -274,23 +274,23 @@
      ]
     },
     {
-     "id": "slice-8924068",
+     "id": "slice-1001717600",
      "name": "Grilled Chicken Pizza",
      "price": 1560,
      "optionGroups": [
       {
-       "id": "slice-8924068-size",
+       "id": "slice-1001717600-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860761",
+         "id": "slice-type-1002552560",
          "name": "Medium 12''",
          "price": 0
         },
         {
-         "id": "slice-type-11860762",
+         "id": "slice-type-1002552559",
          "name": "Large 16''",
          "price": 400
         }
@@ -299,24 +299,24 @@
      ]
     },
     {
-     "id": "slice-8924066",
+     "id": "slice-1001717601",
      "name": "Shrimp Scampi Pizza",
      "description": "Shrimp, scallions, mozzarella cheese & diced plum tomatoes.",
      "price": 1670,
      "optionGroups": [
       {
-       "id": "slice-8924066-size",
+       "id": "slice-1001717601-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860757",
+         "id": "slice-type-1002552562",
          "name": "Medium 12''",
          "price": 0
         },
         {
-         "id": "slice-type-11860758",
+         "id": "slice-type-1002552561",
          "name": "Large 16''",
          "price": 365
         }
@@ -325,24 +325,24 @@
      ]
     },
     {
-     "id": "slice-8924055",
+     "id": "slice-1001717602",
      "name": "Margarita Pizza",
      "description": "Sliced tomatoes, fresh mozzarella cheese & tomato sauce.",
      "price": 1595,
      "optionGroups": [
       {
-       "id": "slice-8924055-size",
+       "id": "slice-1001717602-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860735",
+         "id": "slice-type-1002552564",
          "name": "Medium 12''",
          "price": 0
         },
         {
-         "id": "slice-type-11860736",
+         "id": "slice-type-1002552563",
          "name": "Large 16''",
          "price": 420
         }
@@ -351,24 +351,24 @@
      ]
     },
     {
-     "id": "slice-19045406",
+     "id": "slice-1001717603",
      "name": "Griglia Pizza",
      "description": "Caramelized onions, mushrooms, broccoli, fontina cheese.",
      "price": 1415,
      "optionGroups": [
       {
-       "id": "slice-19045406-size",
+       "id": "slice-1001717603-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-22070111",
+         "id": "slice-type-1002552566",
          "name": "Medium 12''",
          "price": 0
         },
         {
-         "id": "slice-type-22070112",
+         "id": "slice-type-1002552565",
          "name": "Large 16''",
          "price": 460
         }
@@ -377,24 +377,24 @@
      ]
     },
     {
-     "id": "slice-8924067",
+     "id": "slice-1001717604",
      "name": "Chicken Bacon Ranch Pizza",
      "description": "Mozzarella cheese and ranch.",
      "price": 1745,
      "optionGroups": [
       {
-       "id": "slice-8924067-size",
+       "id": "slice-1001717604-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860759",
+         "id": "slice-type-1002552568",
          "name": "Medium 12''",
          "price": 0
         },
         {
-         "id": "slice-type-11860760",
+         "id": "slice-type-1002552567",
          "name": "Large 16''",
          "price": 500
         }
@@ -403,24 +403,24 @@
      ]
     },
     {
-     "id": "slice-8924065",
+     "id": "slice-1001717605",
      "name": "Meat Lovers Pizza",
      "description": "Pepperoni, sausage, ham & bacon.",
      "price": 1915,
      "optionGroups": [
       {
-       "id": "slice-8924065-size",
+       "id": "slice-1001717605-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860755",
+         "id": "slice-type-1002552570",
          "name": "Medium 12''",
          "price": 0
         },
         {
-         "id": "slice-type-11860756",
+         "id": "slice-type-1002552569",
          "name": "Large 16''",
          "price": 300
         }
@@ -429,24 +429,24 @@
      ]
     },
     {
-     "id": "slice-8924060",
+     "id": "slice-1001717606",
      "name": "Chicken Broccoli Alfredo Pizza",
      "description": "Made with our homemade creamy alfredo sauce. Topped with classic cheese, chicken, and broccoli.",
      "price": 1745,
      "optionGroups": [
       {
-       "id": "slice-8924060-size",
+       "id": "slice-1001717606-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860745",
+         "id": "slice-type-1002552572",
          "name": "Medium 12''",
          "price": 0
         },
         {
-         "id": "slice-type-11860746",
+         "id": "slice-type-1002552571",
          "name": "Large 16''",
          "price": 490
         }
@@ -455,24 +455,24 @@
      ]
     },
     {
-     "id": "slice-19045411",
+     "id": "slice-1001717607",
      "name": "Supreme Pizza",
      "description": "Pepperoni, sausage, ham, bacon, onions, peppers, mushrooms.",
      "price": 1880,
      "optionGroups": [
       {
-       "id": "slice-19045411-size",
+       "id": "slice-1001717607-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-22070117",
+         "id": "slice-type-1002552574",
          "name": "Medium 12''",
          "price": 0
         },
         {
-         "id": "slice-type-22070118",
+         "id": "slice-type-1002552573",
          "name": "Large 16''",
          "price": 495
         }
@@ -481,23 +481,23 @@
      ]
     },
     {
-     "id": "slice-19045417",
+     "id": "slice-1001717608",
      "name": "Pepperoni & Sausage Pizza",
      "price": 1640,
      "optionGroups": [
       {
-       "id": "slice-19045417-size",
+       "id": "slice-1001717608-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-22070124",
+         "id": "slice-type-1002552576",
          "name": "Medium 12''",
          "price": 0
         },
         {
-         "id": "slice-type-22070125",
+         "id": "slice-type-1002552575",
          "name": "Large 16''",
          "price": 359
         }
@@ -506,23 +506,23 @@
      ]
     },
     {
-     "id": "slice-19045421",
+     "id": "slice-1001717609",
      "name": "Pepperoni & Mushrooms Pizza",
      "price": 1640,
      "optionGroups": [
       {
-       "id": "slice-19045421-size",
+       "id": "slice-1001717609-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-22070129",
+         "id": "slice-type-1002552578",
          "name": "Medium 12''",
          "price": 0
         },
         {
-         "id": "slice-type-22070130",
+         "id": "slice-type-1002552577",
          "name": "Large 16''",
          "price": 359
         }
@@ -531,24 +531,24 @@
      ]
     },
     {
-     "id": "slice-8924061",
+     "id": "slice-1001717610",
      "name": "Greek Delight Pizza",
      "description": "Olives, feta cheese & sliced tomatoes, mozzarella & romano cheese with our blend of tomato sauce.",
      "price": 1740,
      "optionGroups": [
       {
-       "id": "slice-8924061-size",
+       "id": "slice-1001717610-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860747",
+         "id": "slice-type-1002552580",
          "name": "Medium 12''",
          "price": 0
         },
         {
-         "id": "slice-type-11860748",
+         "id": "slice-type-1002552579",
          "name": "Large 16''",
          "price": 480
         }
@@ -557,24 +557,24 @@
      ]
     },
     {
-     "id": "slice-8924062",
+     "id": "slice-1001717611",
      "name": "House Special Pizza",
      "description": "Pepperoni, eggplant, roasted peppers, broccoli, mozzarella & Romano cheese.",
      "price": 1705,
      "optionGroups": [
       {
-       "id": "slice-8924062-size",
+       "id": "slice-1001717611-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860749",
+         "id": "slice-type-1002552582",
          "name": "Medium 12''",
          "price": 0
         },
         {
-         "id": "slice-type-11860750",
+         "id": "slice-type-1002552581",
          "name": "Large 16''",
          "price": 500
         }
@@ -583,24 +583,24 @@
      ]
     },
     {
-     "id": "slice-8924054",
+     "id": "slice-1001717612",
      "name": "La Mexicana Pizza",
      "description": "Marinated chicken, onions, tomatoes, jalapeno peppers, & mozzarella cheese.",
      "price": 1745,
      "optionGroups": [
       {
-       "id": "slice-8924054-size",
+       "id": "slice-1001717612-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860733",
+         "id": "slice-type-1002552584",
          "name": "Medium 12''",
          "price": 0
         },
         {
-         "id": "slice-type-11860734",
+         "id": "slice-type-1002552583",
          "name": "Large 16''",
          "price": 405
         }
@@ -611,15 +611,15 @@
    ]
   },
   {
-   "name": "Pizza by the Slice",
+   "name": "Pizza By The Slice",
    "items": [
     {
-     "id": "slice-8924069",
+     "id": "slice-1001717613",
      "name": "Cheese Pizza Slice",
      "price": 425
     },
     {
-     "id": "slice-8924070",
+     "id": "slice-1001717614",
      "name": "Pepperoni Pizza Slice",
      "price": 425
     }
@@ -629,24 +629,24 @@
    "name": "Appetizers",
    "items": [
     {
-     "id": "slice-8924071",
+     "id": "slice-1001717615",
      "name": "French Fries",
      "description": "Our delicious French fries are deep fried 'till golden brown, with a crunchy exterior and a light fluffy interior. Seasoned to perfection!",
      "price": 470,
      "optionGroups": [
       {
-       "id": "slice-8924071-size",
+       "id": "slice-1001717615-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860765",
+         "id": "slice-type-1002552588",
          "name": "Small",
          "price": 0
         },
         {
-         "id": "slice-type-11860766",
+         "id": "slice-type-1002552587",
          "name": "Large",
          "price": 100
         }
@@ -655,23 +655,23 @@
      ]
     },
     {
-     "id": "slice-8926583",
+     "id": "slice-1001717616",
      "name": "Spicy Fires",
      "price": 470,
      "optionGroups": [
       {
-       "id": "slice-8926583-size",
+       "id": "slice-1001717616-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11863377",
+         "id": "slice-type-1002552590",
          "name": "Small",
          "price": 0
         },
         {
-         "id": "slice-type-11863378",
+         "id": "slice-type-1002552589",
          "name": "Large",
          "price": 100
         }
@@ -680,24 +680,24 @@
      ]
     },
     {
-     "id": "slice-8926586",
+     "id": "slice-1001717617",
      "name": "Onion Rings",
      "description": "Crispy onion slices deep-fried until golden-brown.",
      "price": 470,
      "optionGroups": [
       {
-       "id": "slice-8926586-size",
+       "id": "slice-1001717617-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11863383",
+         "id": "slice-type-1002552592",
          "name": "Small",
          "price": 0
         },
         {
-         "id": "slice-type-11863384",
+         "id": "slice-type-1002552591",
          "name": "Large",
          "price": 100
         }
@@ -706,24 +706,24 @@
      ]
     },
     {
-     "id": "slice-8926589",
+     "id": "slice-1001717618",
      "name": "Mozzarella Sticks",
      "description": "Deep fried cheese sticks. Crispy on the outside, gooey on the inside. Virtually guaranteed to be a table favorite! Served with a side of marinara sauce.",
      "price": 865,
      "optionGroups": [
       {
-       "id": "slice-8926589-size",
+       "id": "slice-1001717618-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11863387",
+         "id": "slice-type-1002552594",
          "name": "Small (6 Pieces)",
          "price": 0
         },
         {
-         "id": "slice-type-11863388",
+         "id": "slice-type-1002552593",
          "name": "Large (13 Pieces)",
          "price": 495
         }
@@ -732,33 +732,33 @@
      ]
     },
     {
-     "id": "slice-8926593",
+     "id": "slice-1001717619",
      "name": "Wing Dings",
      "price": 895,
      "optionGroups": [
       {
-       "id": "slice-8926593-size",
+       "id": "slice-1001717619-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11863394",
+         "id": "slice-type-1002552598",
          "name": "7 Pieces",
          "price": 0
         },
         {
-         "id": "slice-type-11863395",
+         "id": "slice-type-1002552595",
          "name": "10 Pieces",
          "price": 200
         },
         {
-         "id": "slice-type-11863406",
+         "id": "slice-type-1002552596",
          "name": "15 Pieces",
          "price": 685
         },
         {
-         "id": "slice-type-11863407",
+         "id": "slice-type-1002552597",
          "name": "20 Pieces",
          "price": 1155
         }
@@ -767,33 +767,33 @@
      ]
     },
     {
-     "id": "slice-8926604",
+     "id": "slice-1001717620",
      "name": "Buffalo Wings",
      "price": 895,
      "optionGroups": [
       {
-       "id": "slice-8926604-size",
+       "id": "slice-1001717620-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11863410",
+         "id": "slice-type-1002552602",
          "name": "7 Pieces",
          "price": 0
         },
         {
-         "id": "slice-type-11863411",
+         "id": "slice-type-1002552599",
          "name": "10 Pieces",
          "price": 200
         },
         {
-         "id": "slice-type-11863412",
+         "id": "slice-type-1002552600",
          "name": "15 Pieces",
          "price": 700
         },
         {
-         "id": "slice-type-11863413",
+         "id": "slice-type-1002552601",
          "name": "20 Pieces",
          "price": 1195
         }
@@ -802,23 +802,23 @@
      ]
     },
     {
-     "id": "slice-8926615",
+     "id": "slice-1001717621",
      "name": "Buffalo Tenders",
      "price": 1080,
      "optionGroups": [
       {
-       "id": "slice-8926615-size",
+       "id": "slice-1001717621-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11863423",
+         "id": "slice-type-1002552604",
          "name": "Small (5 Pieces)",
          "price": 0
         },
         {
-         "id": "slice-type-22070823",
+         "id": "slice-type-1002552603",
          "name": "Large (10 Pieces)",
          "price": 670
         }
@@ -827,24 +827,24 @@
      ]
     },
     {
-     "id": "slice-8926592",
+     "id": "slice-1001717622",
      "name": "Chicken Fingers",
      "description": "Breaded and fried chicken strips.",
      "price": 1070,
      "optionGroups": [
       {
-       "id": "slice-8926592-size",
+       "id": "slice-1001717622-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11863392",
+         "id": "slice-type-1002552606",
          "name": "Small (5 Pieces)",
          "price": 0
         },
         {
-         "id": "slice-type-11863393",
+         "id": "slice-type-1002552605",
          "name": "Large (10 Pieces)",
          "price": 655
         }
@@ -853,24 +853,24 @@
      ]
     },
     {
-     "id": "slice-8926591",
+     "id": "slice-1001717623",
      "name": "Jalapeno Poppers",
      "description": "Juicy jalapeno poppers breaded and filled with cheese and fried to golden perfection.",
      "price": 950,
      "optionGroups": [
       {
-       "id": "slice-8926591-size",
+       "id": "slice-1001717623-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11863390",
+         "id": "slice-type-1002552608",
          "name": "Small (6 Pieces)",
          "price": 0
         },
         {
-         "id": "slice-type-11863391",
+         "id": "slice-type-1002552607",
          "name": "Large (13 Pieces)",
          "price": 645
         }
@@ -879,23 +879,23 @@
      ]
     },
     {
-     "id": "slice-8926616",
+     "id": "slice-1001717624",
      "name": "Fried Cheese Ravioli",
      "price": 950,
      "optionGroups": [
       {
-       "id": "slice-8926616-size",
+       "id": "slice-1001717624-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11863425",
+         "id": "slice-type-1002552610",
          "name": "Small (6 Pieces)",
          "price": 0
         },
         {
-         "id": "slice-type-22070824",
+         "id": "slice-type-1002552609",
          "name": "Large (13 Pieces)",
          "price": 645
         }
@@ -904,13 +904,13 @@
      ]
     },
     {
-     "id": "slice-8926617",
+     "id": "slice-1001717625",
      "name": "Chicago Sampler",
      "description": "Buffalo wings, chicken wings, chicken tenders, mozzarella sticks, and onion rings.",
      "price": 1660
     },
     {
-     "id": "slice-24310587",
+     "id": "slice-1001717626",
      "name": "Fried Calamari",
      "price": 1200
     }
@@ -920,63 +920,63 @@
    "name": "Super Fresh Salads",
    "items": [
     {
-     "id": "slice-8924085",
+     "id": "slice-1001717627",
      "name": "Garden Salad",
      "price": 1290
     },
     {
-     "id": "slice-8926545",
+     "id": "slice-1001717628",
      "name": "Chef Salad",
      "price": 1595
     },
     {
-     "id": "slice-8926549",
+     "id": "slice-1001717629",
      "name": "Tuna Salad",
      "price": 1595
     },
     {
-     "id": "slice-8926564",
+     "id": "slice-1001717630",
      "name": "Greek Salad",
      "price": 1370
     },
     {
-     "id": "slice-19045630",
+     "id": "slice-1001717631",
      "name": "Grilled Chicken Greek Salad",
      "price": 1670
     },
     {
-     "id": "slice-19045637",
+     "id": "slice-1001717632",
      "name": "Grilled Shrimp Caesar Salad",
      "price": 1675
     },
     {
-     "id": "slice-8926558",
+     "id": "slice-1001717633",
      "name": "Buffalo Chicken Salad",
      "price": 1675
     },
     {
-     "id": "slice-8926562",
+     "id": "slice-1001717634",
      "name": "Antipasto Salad",
      "price": 1605
     },
     {
-     "id": "slice-8926566",
+     "id": "slice-1001717635",
      "name": "Caesar Salad",
      "price": 1290
     },
     {
-     "id": "slice-8926557",
+     "id": "slice-1001717636",
      "name": "Chicken Caesar Salad",
      "price": 1615
     },
     {
-     "id": "slice-19045641",
+     "id": "slice-1001717637",
      "name": "Salmon Salad",
      "description": "On garden or Greek salad.",
      "price": 1775
     },
     {
-     "id": "slice-8926561",
+     "id": "slice-1001717638",
      "name": "Steak Tip Salad",
      "description": "Loaded with a juicy steak, your favorite veggies.",
      "price": 1775
@@ -987,88 +987,88 @@
    "name": "Mexican Sides",
    "items": [
     {
-     "id": "slice-8924088",
+     "id": "slice-1001717639",
      "name": "Beans",
      "price": 545
     },
     {
-     "id": "slice-8924090",
-     "name": "Pico de Gallo",
+     "id": "slice-1001717640",
+     "name": "Pico De Gallo",
      "price": 545
     },
     {
-     "id": "slice-8924091",
+     "id": "slice-1001717641",
      "name": "Chips & Salsa",
      "price": 550
     },
     {
-     "id": "slice-19046463",
+     "id": "slice-1001717642",
      "name": "Chips & Guacamole",
      "price": 610
     },
     {
-     "id": "slice-8934346",
+     "id": "slice-1001717643",
      "name": "Sour Cream",
      "price": 250
     },
     {
-     "id": "slice-19046455",
+     "id": "slice-1001717644",
      "name": "Yellow Rice",
      "price": 550
     },
     {
-     "id": "slice-8924092",
+     "id": "slice-1001717645",
      "name": "White Rice",
      "price": 550
     },
     {
-     "id": "slice-8924093",
+     "id": "slice-1001717646",
      "name": "Cheese Pupusas",
      "price": 495
     },
     {
-     "id": "slice-8924096",
+     "id": "slice-1001717647",
      "name": "Mixed Pupusas",
      "description": "Pork & cheese.",
      "price": 495
     },
     {
-     "id": "slice-8924097",
+     "id": "slice-1001717648",
      "name": "Blue Cheese",
      "price": 150
     },
     {
-     "id": "slice-8924094",
+     "id": "slice-1001717649",
      "name": "BBQ Sauce",
      "price": 150
     },
     {
-     "id": "slice-8924098",
+     "id": "slice-1001717650",
      "name": "Guacamole",
      "price": 100
     },
     {
-     "id": "slice-10982663",
+     "id": "slice-1001717651",
      "name": "Beans & Cheese",
      "price": 420
     },
     {
-     "id": "slice-8924089",
+     "id": "slice-1001717652",
      "name": "Salvadorian Tamales",
      "price": 450
     },
     {
-     "id": "slice-19046459",
+     "id": "slice-1001717653",
      "name": "Ground Beef Pastelitos",
      "price": 175
     },
     {
-     "id": "slice-19046461",
+     "id": "slice-1001717654",
      "name": "Ham & Cheese Pastelitos",
      "price": 175
     },
     {
-     "id": "slice-19046462",
+     "id": "slice-1001717655",
      "name": "Chicken Pastelitos",
      "price": 175
     }
@@ -1078,46 +1078,46 @@
    "name": "Calzones",
    "items": [
     {
-     "id": "slice-8924099",
+     "id": "slice-1001717656",
      "name": "Grilled Chicken Calzone",
      "price": 1775
     },
     {
-     "id": "slice-8924100",
+     "id": "slice-1001717657",
      "name": "Vegetarian Calzone",
      "description": "Onions, mushrooms, green peppers, broccoli, spinach, and olives.",
      "price": 1775
     },
     {
-     "id": "slice-8924101",
+     "id": "slice-1001717658",
      "name": "Meatball Calzone",
      "description": "Meatball, sauce, and cheese.",
      "price": 1775
     },
     {
-     "id": "slice-8924103",
+     "id": "slice-1001717659",
      "name": "Ham & Cheese Calzone",
      "description": "Ham, ricotta, mozzarella & parmesan.",
      "price": 1775
     },
     {
-     "id": "slice-8924106",
+     "id": "slice-1001717660",
      "name": "Steak & Cheese Calzone",
      "description": "Stuffed with mozzarella and sliced steak.",
      "price": 1775
     },
     {
-     "id": "slice-8924107",
+     "id": "slice-1001717661",
      "name": "Hawaiian Style Calzone",
      "price": 1775
     },
     {
-     "id": "slice-8924108",
+     "id": "slice-1001717662",
      "name": "House Special Calzone",
      "price": 1775
     },
     {
-     "id": "slice-19045465",
+     "id": "slice-1001717663",
      "name": "Chicken Broccoli Alfredo Calzone",
      "price": 1775
     }
@@ -1127,23 +1127,23 @@
    "name": "Cold Sandwiches",
    "items": [
     {
-     "id": "slice-8924200",
+     "id": "slice-1001717664",
      "name": "Tuna Sandwich",
      "price": 725
     },
     {
-     "id": "slice-8924201",
+     "id": "slice-1001717665",
      "name": "Turkey Sandwich",
      "price": 725
     },
     {
-     "id": "slice-8924202",
+     "id": "slice-1001717666",
      "name": "Ham & Cheese Sandwich",
      "description": "Classic ham & cheese sandwich.",
      "price": 725
     },
     {
-     "id": "slice-8924203",
+     "id": "slice-1001717667",
      "name": "Turkey Club Sandwich",
      "description": "Freshly made with cheese, bacon, lettuce, tomato, and mayonnaise, layered between toasted bread.",
      "price": 850
@@ -1154,44 +1154,44 @@
    "name": "Hot Sandwiches",
    "items": [
     {
-     "id": "slice-8924194",
+     "id": "slice-1001717668",
      "name": "Chicken Cutlet Sandwich",
      "description": "Breaded cutlet topped with sauce and cheese.",
      "price": 725
     },
     {
-     "id": "slice-8934337",
+     "id": "slice-1001717669",
      "name": "Cheeseburger",
      "price": 725
     },
     {
-     "id": "slice-19045605",
+     "id": "slice-1001717670",
      "name": "Bacon Cheeseburger",
      "price": 825
     },
     {
-     "id": "slice-8924197",
+     "id": "slice-1001717671",
      "name": "Double Cheeseburger",
      "price": 940
     },
     {
-     "id": "slice-8924191",
+     "id": "slice-1001717672",
      "name": "Fish Sandwich",
      "price": 825
     },
     {
-     "id": "slice-8924199",
+     "id": "slice-1001717673",
      "name": "BLT Sandwich",
      "description": "Classic bacon, lettuce and tomato sandwich",
      "price": 675
     },
     {
-     "id": "slice-19045616",
-     "name": "Grilled Chicken Club with Bacon",
+     "id": "slice-1001717674",
+     "name": "Grilled Chicken Club With Bacon",
      "price": 840
     },
     {
-     "id": "slice-8924193",
+     "id": "slice-1001717675",
      "name": "Grilled Chicken Club",
      "price": 940
     }
@@ -1201,24 +1201,24 @@
    "name": "Hot Subs",
    "items": [
     {
-     "id": "slice-8924174",
+     "id": "slice-1001717676",
      "name": "Meatball Sub",
      "description": "Topped with homemade meatballs and classic cheese.",
      "price": 1390,
      "optionGroups": [
       {
-       "id": "slice-8924174-size",
+       "id": "slice-1001717676-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860917",
+         "id": "slice-type-1002552662",
          "name": "12''",
          "price": 0
         },
         {
-         "id": "slice-type-13948803",
+         "id": "slice-type-1002552663",
          "name": "16''",
          "price": 205
         }
@@ -1227,23 +1227,23 @@
      ]
     },
     {
-     "id": "slice-8924165",
+     "id": "slice-1001717677",
      "name": "Italian Sausage, Peppers & Onions Sub",
      "price": 1390,
      "optionGroups": [
       {
-       "id": "slice-8924165-size",
+       "id": "slice-1001717677-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860899",
+         "id": "slice-type-1002552664",
          "name": "12''",
          "price": 0
         },
         {
-         "id": "slice-type-13948911",
+         "id": "slice-type-1002552665",
          "name": "16''",
          "price": 205
         }
@@ -1252,24 +1252,24 @@
      ]
     },
     {
-     "id": "slice-8924169",
+     "id": "slice-1001717678",
      "name": "Chicken Parm Sub",
      "description": "Chicken, parmesan, and classic cheese.",
      "price": 1390,
      "optionGroups": [
       {
-       "id": "slice-8924169-size",
+       "id": "slice-1001717678-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860907",
+         "id": "slice-type-1002552666",
          "name": "12''",
          "price": 0
         },
         {
-         "id": "slice-type-13948913",
+         "id": "slice-type-1002552667",
          "name": "16''",
          "price": 205
         }
@@ -1278,24 +1278,24 @@
      ]
     },
     {
-     "id": "slice-8924161",
+     "id": "slice-1001717679",
      "name": "Chicken Cutlet Sub",
      "description": "Tender chicken breast strips, topped with provolone cheese, fresh tomatoes, and romaine lettuce.",
      "price": 1390,
      "optionGroups": [
       {
-       "id": "slice-8924161-size",
+       "id": "slice-1001717679-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860891",
+         "id": "slice-type-1002552668",
          "name": "12''",
          "price": 0
         },
         {
-         "id": "slice-type-13948914",
+         "id": "slice-type-1002552669",
          "name": "16''",
          "price": 205
         }
@@ -1304,23 +1304,23 @@
      ]
     },
     {
-     "id": "slice-8924162",
+     "id": "slice-1001717680",
      "name": "Grilled Chicken Kabob Sub",
      "price": 1390,
      "optionGroups": [
       {
-       "id": "slice-8924162-size",
+       "id": "slice-1001717680-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860893",
+         "id": "slice-type-1002552670",
          "name": "12''",
          "price": 0
         },
         {
-         "id": "slice-type-13948915",
+         "id": "slice-type-1002552671",
          "name": "16''",
          "price": 205
         }
@@ -1329,23 +1329,23 @@
      ]
     },
     {
-     "id": "slice-8924166",
+     "id": "slice-1001717681",
      "name": "Pastrami & Cheese Sub",
      "price": 1390,
      "optionGroups": [
       {
-       "id": "slice-8924166-size",
+       "id": "slice-1001717681-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860901",
+         "id": "slice-type-1002552672",
          "name": "12''",
          "price": 0
         },
         {
-         "id": "slice-type-13948916",
+         "id": "slice-type-1002552673",
          "name": "16''",
          "price": 205
         }
@@ -1354,24 +1354,24 @@
      ]
     },
     {
-     "id": "slice-8924175",
+     "id": "slice-1001717682",
      "name": "Cheeseburger Sub",
      "description": "The flavors of your favorite cheeseburger, in sub form!",
      "price": 1599,
      "optionGroups": [
       {
-       "id": "slice-8924175-size",
+       "id": "slice-1001717682-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860919",
+         "id": "slice-type-1002552674",
          "name": "12''",
          "price": 0
         },
         {
-         "id": "slice-type-13948917",
+         "id": "slice-type-1002552675",
          "name": "16''",
          "price": 191
         }
@@ -1380,23 +1380,23 @@
      ]
     },
     {
-     "id": "slice-8924170",
-     "name": "Cheeseburger with Bacon",
+     "id": "slice-1001717683",
+     "name": "Cheeseburger With Bacon",
      "price": 1390,
      "optionGroups": [
       {
-       "id": "slice-8924170-size",
+       "id": "slice-1001717683-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860909",
+         "id": "slice-type-1002552676",
          "name": "12''",
          "price": 0
         },
         {
-         "id": "slice-type-13948918",
+         "id": "slice-type-1002552677",
          "name": "16''",
          "price": 205
         }
@@ -1405,24 +1405,24 @@
      ]
     },
     {
-     "id": "slice-8924171",
+     "id": "slice-1001717684",
      "name": "BLT Sub",
      "description": "Classic bacon, lettuce, and tomato.",
      "price": 1390,
      "optionGroups": [
       {
-       "id": "slice-8924171-size",
+       "id": "slice-1001717684-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860911",
+         "id": "slice-type-1002552678",
          "name": "12''",
          "price": 0
         },
         {
-         "id": "slice-type-13948919",
+         "id": "slice-type-1002552679",
          "name": "16''",
          "price": 205
         }
@@ -1431,23 +1431,23 @@
      ]
     },
     {
-     "id": "slice-8924163",
+     "id": "slice-1001717685",
      "name": "Fish Fillet Sub",
      "price": 1390,
      "optionGroups": [
       {
-       "id": "slice-8924163-size",
+       "id": "slice-1001717685-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860895",
+         "id": "slice-type-1002552680",
          "name": "12''",
          "price": 0
         },
         {
-         "id": "slice-type-13948921",
+         "id": "slice-type-1002552681",
          "name": "16''",
          "price": 205
         }
@@ -1456,23 +1456,23 @@
      ]
     },
     {
-     "id": "slice-8924164",
+     "id": "slice-1001717686",
      "name": "Eggplant Sub",
      "price": 1390,
      "optionGroups": [
       {
-       "id": "slice-8924164-size",
+       "id": "slice-1001717686-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860897",
+         "id": "slice-type-1002552682",
          "name": "12''",
          "price": 0
         },
         {
-         "id": "slice-type-13948923",
+         "id": "slice-type-1002552683",
          "name": "16''",
          "price": 205
         }
@@ -1486,24 +1486,24 @@
    "name": "Steak Subs",
    "items": [
     {
-     "id": "slice-8924182",
+     "id": "slice-1001717687",
      "name": "Cheesesteak Sub",
      "description": "Shredded steak topped with classic cheese.",
      "price": 1399,
      "optionGroups": [
       {
-       "id": "slice-8924182-size",
+       "id": "slice-1001717687-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860933",
+         "id": "slice-type-1002552684",
          "name": "12''",
          "price": 0
         },
         {
-         "id": "slice-type-13949000",
+         "id": "slice-type-1002552685",
          "name": "16''",
          "price": 191
         }
@@ -1512,23 +1512,23 @@
      ]
     },
     {
-     "id": "slice-8924183",
-     "name": "Cheesesteak Sub with Peppers",
+     "id": "slice-1001717688",
+     "name": "Cheesesteak Sub With Peppers",
      "price": 1399,
      "optionGroups": [
       {
-       "id": "slice-8924183-size",
+       "id": "slice-1001717688-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860935",
+         "id": "slice-type-1002552686",
          "name": "12''",
          "price": 0
         },
         {
-         "id": "slice-type-13949051",
+         "id": "slice-type-1002552687",
          "name": "16''",
          "price": 191
         }
@@ -1537,23 +1537,23 @@
      ]
     },
     {
-     "id": "slice-8924184",
-     "name": "Cheesesteak Sub with Onions",
+     "id": "slice-1001717689",
+     "name": "Cheesesteak Sub With Onions",
      "price": 1399,
      "optionGroups": [
       {
-       "id": "slice-8924184-size",
+       "id": "slice-1001717689-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860937",
+         "id": "slice-type-1002552688",
          "name": "12''",
          "price": 0
         },
         {
-         "id": "slice-type-13949052",
+         "id": "slice-type-1002552689",
          "name": "16''",
          "price": 191
         }
@@ -1562,23 +1562,23 @@
      ]
     },
     {
-     "id": "slice-8924185",
-     "name": "Cheesesteak Sub with Mushrooms",
+     "id": "slice-1001717690",
+     "name": "Cheesesteak Sub With Mushrooms",
      "price": 1399,
      "optionGroups": [
       {
-       "id": "slice-8924185-size",
+       "id": "slice-1001717690-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860939",
+         "id": "slice-type-1002552690",
          "name": "12''",
          "price": 0
         },
         {
-         "id": "slice-type-13949053",
+         "id": "slice-type-1002552691",
          "name": "16''",
          "price": 191
         }
@@ -1587,23 +1587,23 @@
      ]
     },
     {
-     "id": "slice-8924186",
+     "id": "slice-1001717691",
      "name": "Steak & Egg Sub",
      "price": 1499,
      "optionGroups": [
       {
-       "id": "slice-8924186-size",
+       "id": "slice-1001717691-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860941",
+         "id": "slice-type-1002552692",
          "name": "12''",
          "price": 0
         },
         {
-         "id": "slice-type-13949054",
+         "id": "slice-type-1002552693",
          "name": "16''",
          "price": 231
         }
@@ -1612,23 +1612,23 @@
      ]
     },
     {
-     "id": "slice-8924187",
+     "id": "slice-1001717692",
      "name": "Steak Bomb Sub",
      "price": 1495,
      "optionGroups": [
       {
-       "id": "slice-8924187-size",
+       "id": "slice-1001717692-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860943",
+         "id": "slice-type-1002552694",
          "name": "12''",
          "price": 0
         },
         {
-         "id": "slice-type-13949055",
+         "id": "slice-type-1002552695",
          "name": "16''",
          "price": 200
         }
@@ -1637,23 +1637,23 @@
      ]
     },
     {
-     "id": "slice-8924190",
+     "id": "slice-1001717693",
      "name": "Steak Tips Kabob Sub",
      "price": 1415,
      "optionGroups": [
       {
-       "id": "slice-8924190-size",
+       "id": "slice-1001717693-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860949",
+         "id": "slice-type-1002552696",
          "name": "12''",
          "price": 0
         },
         {
-         "id": "slice-type-13949059",
+         "id": "slice-type-1002552697",
          "name": "16''",
          "price": 200
         }
@@ -1667,24 +1667,24 @@
    "name": "Cold Subs",
    "items": [
     {
-     "id": "slice-8924181",
+     "id": "slice-1001717694",
      "name": "Italian Sub",
      "description": "Ham, salami, capicola, onions, sweet peppers and cheese.",
      "price": 1390,
      "optionGroups": [
       {
-       "id": "slice-8924181-size",
+       "id": "slice-1001717694-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860931",
+         "id": "slice-type-1002552698",
          "name": "12''",
          "price": 0
         },
         {
-         "id": "slice-type-13949065",
+         "id": "slice-type-1002552699",
          "name": "16''",
          "price": 205
         }
@@ -1693,23 +1693,23 @@
      ]
     },
     {
-     "id": "slice-8924178",
+     "id": "slice-1001717695",
      "name": "Ham & Cheese Sub",
      "price": 1390,
      "optionGroups": [
       {
-       "id": "slice-8924178-size",
+       "id": "slice-1001717695-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860925",
+         "id": "slice-type-1002552700",
          "name": "12''",
          "price": 0
         },
         {
-         "id": "slice-type-13949095",
+         "id": "slice-type-1002552701",
          "name": "16''",
          "price": 205
         }
@@ -1718,23 +1718,23 @@
      ]
     },
     {
-     "id": "slice-8924179",
+     "id": "slice-1001717696",
      "name": "Turkey Sub",
      "price": 1390,
      "optionGroups": [
       {
-       "id": "slice-8924179-size",
+       "id": "slice-1001717696-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860927",
+         "id": "slice-type-1002552702",
          "name": "12''",
          "price": 0
         },
         {
-         "id": "slice-type-13949096",
+         "id": "slice-type-1002552703",
          "name": "16''",
          "price": 205
         }
@@ -1743,23 +1743,23 @@
      ]
     },
     {
-     "id": "slice-8924180",
+     "id": "slice-1001717697",
      "name": "Tuna Sub",
      "price": 1390,
      "optionGroups": [
       {
-       "id": "slice-8924180-size",
+       "id": "slice-1001717697-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11860929",
+         "id": "slice-type-1002552704",
          "name": "12''",
          "price": 0
         },
         {
-         "id": "slice-type-13949097",
+         "id": "slice-type-1002552705",
          "name": "16''",
          "price": 205
         }
@@ -1773,37 +1773,37 @@
    "name": "Quesadillas",
    "items": [
     {
-     "id": "slice-8926724",
+     "id": "slice-1001717698",
      "name": "Chicken Quesadilla",
      "price": 1590
     },
     {
-     "id": "slice-8926725",
+     "id": "slice-1001717699",
      "name": "Spicy Chicken Quesadilla",
      "price": 1590
     },
     {
-     "id": "slice-8926726",
+     "id": "slice-1001717700",
      "name": "Steak Quesadilla",
      "price": 1695
     },
     {
-     "id": "slice-8926727",
+     "id": "slice-1001717701",
      "name": "Ground Beef Quesadilla",
      "price": 1590
     },
     {
-     "id": "slice-8926729",
+     "id": "slice-1001717702",
      "name": "Chorizo Quesadilla",
      "price": 1590
     },
     {
-     "id": "slice-8926730",
+     "id": "slice-1001717703",
      "name": "Al Pastor Quesadilla",
      "price": 1590
     },
     {
-     "id": "slice-8926732",
+     "id": "slice-1001717704",
      "name": "Vegetarian Quesadilla",
      "description": "Served with peppers, mushrooms, onions, guacamole, pico de gallo and sour cream.",
      "price": 1505
@@ -1814,43 +1814,43 @@
    "name": "Specialty Wraps",
    "items": [
     {
-     "id": "slice-8924123",
+     "id": "slice-1001717705",
      "name": "Burrito Wrap",
      "description": "Marinated grilled chicken, feta cheese, and broccoli.",
      "price": 1395
     },
     {
-     "id": "slice-8924116",
+     "id": "slice-1001717706",
      "name": "Chicken Fajita Wrap",
      "description": "Marinated chicken with grilled peppers, onions, mozzarella cheese & tomatoes.",
      "price": 1395
     },
     {
-     "id": "slice-8924125",
+     "id": "slice-1001717707",
      "name": "Steaks Tip Fajita Wrap",
      "description": "Marinated steak tips with grilled peppers, onions, mozzarella cheese & tomatoes.",
      "price": 1395
     },
     {
-     "id": "slice-8924117",
+     "id": "slice-1001717708",
      "name": "Tuna Wrap",
      "description": "Lettuce, tomatoes, onions, and melted cheese.",
      "price": 1395
     },
     {
-     "id": "slice-8924121",
+     "id": "slice-1001717709",
      "name": "Chicken Caesar Wrap",
      "description": "Chicken, romaine lettuce, Parmesan cheese, and Caesar dressing.",
      "price": 1395
     },
     {
-     "id": "slice-10980715",
+     "id": "slice-1001717710",
      "name": "Turkey Wrap",
      "description": "Turkey, lettuce, tomatoes and onions",
      "price": 1395
     },
     {
-     "id": "slice-8924124",
+     "id": "slice-1001717711",
      "name": "Ham & Cheese Wrap",
      "price": 1395
     }
@@ -1860,54 +1860,54 @@
    "name": "Burritos",
    "items": [
     {
-     "id": "slice-8924752",
+     "id": "slice-1001717712",
      "name": "Chicken Burrito",
      "price": 1490
     },
     {
-     "id": "slice-8926679",
+     "id": "slice-1001717713",
      "name": "Spicy Chicken Burrito",
      "price": 1490
     },
     {
-     "id": "slice-8926682",
+     "id": "slice-1001717714",
      "name": "Steak Burrito",
      "description": "Steak, sliced onions, bell peppers, chopped tomatoes and black beans.",
      "price": 1595
     },
     {
-     "id": "slice-19046157",
+     "id": "slice-1001717715",
      "name": "Chorizo Burrito",
      "price": 1490
     },
     {
-     "id": "slice-8926683",
+     "id": "slice-1001717716",
      "name": "Ground Beef Burrito",
      "price": 1490
     },
     {
-     "id": "slice-8926685",
+     "id": "slice-1001717717",
      "name": "Shrimp Burrito",
      "price": 1630
     },
     {
-     "id": "slice-8926686",
+     "id": "slice-1001717718",
      "name": "Al Pastor Burrito",
      "price": 1490
     },
     {
-     "id": "slice-8926689",
+     "id": "slice-1001717719",
      "name": "Beans & Cheese Burrito",
      "price": 1205
     },
     {
-     "id": "slice-8926690",
+     "id": "slice-1001717720",
      "name": "Fajita Nortenas Burrito",
      "description": "Chicken & steak.",
      "price": 1599
     },
     {
-     "id": "slice-8926692",
+     "id": "slice-1001717721",
      "name": "Veggie Burrito",
      "price": 1205
     }
@@ -1917,85 +1917,85 @@
    "name": "Tacos",
    "items": [
     {
-     "id": "slice-8924129",
+     "id": "slice-1001717722",
      "name": "Steak Taco",
      "description": "Sliced steak, cheese, lettuce, and tomato. Served with salsa and topped with sour cream.\"",
      "price": 495
     },
     {
-     "id": "slice-8927584",
+     "id": "slice-1001717723",
      "name": "Chorizo Taco",
      "price": 495
     },
     {
-     "id": "slice-8927580",
+     "id": "slice-1001717724",
      "name": "Chicken Taco",
      "price": 495
     },
     {
-     "id": "slice-8927581",
+     "id": "slice-1001717725",
      "name": "Ground Beef Taco",
      "price": 495
     },
     {
-     "id": "slice-8927587",
+     "id": "slice-1001717726",
      "name": "Al Pastor Taco",
      "price": 495
     },
     {
-     "id": "slice-8927663",
+     "id": "slice-1001717727",
      "name": "Beans & Cheese Taco",
      "price": 465
     },
     {
-     "id": "slice-8927668",
+     "id": "slice-1001717728",
      "name": "Chicken Fajita Taco",
      "price": 550
     },
     {
-     "id": "slice-8927683",
+     "id": "slice-1001717729",
      "name": "Steak Fajita Taco",
      "price": 550
     },
     {
-     "id": "slice-8927685",
+     "id": "slice-1001717730",
      "name": "Mixed Fajita Taco",
      "price": 585
     },
     {
-     "id": "slice-8927689",
+     "id": "slice-1001717731",
      "name": "Vegetarian Taco",
      "price": 495
     },
     {
-     "id": "slice-8927690",
+     "id": "slice-1001717732",
      "name": "Spicy Chicken Taco",
      "price": 495
     },
     {
-     "id": "slice-19046434",
+     "id": "slice-1001717733",
      "name": "Salmon Taco",
      "price": 550
     },
     {
-     "id": "slice-19046435",
+     "id": "slice-1001717734",
      "name": "Shrimp Taco",
      "price": 550
     },
     {
-     "id": "slice-8927792",
+     "id": "slice-1001717735",
      "name": "Mexican Taco",
      "description": "Any meat, cilantro and onions.",
      "price": 495
     },
     {
-     "id": "slice-8927808",
+     "id": "slice-1001717736",
      "name": "Taco Plate",
      "description": "With yellow rice & black beans.",
      "price": 1575
     },
     {
-     "id": "slice-8927811",
+     "id": "slice-1001717737",
      "name": "Shrimp Taco Plate",
      "description": "Shrimp tacos with yellow rice & black beans.",
      "price": 1725
@@ -2006,22 +2006,22 @@
    "name": "Mexican Sandwiches",
    "items": [
     {
-     "id": "slice-8927818",
+     "id": "slice-1001717738",
      "name": "Mexican Chicken Sandwich",
      "price": 1375
     },
     {
-     "id": "slice-8927820",
+     "id": "slice-1001717739",
      "name": "Mexican Spicy Chicken Sandwich",
      "price": 1375
     },
     {
-     "id": "slice-8927819",
+     "id": "slice-1001717740",
      "name": "Mexican Steak Sandwich",
      "price": 1480
     },
     {
-     "id": "slice-10982627",
+     "id": "slice-1001717741",
      "name": "Mexican Al Pastor Sandwich",
      "price": 1375
     }
@@ -2031,7 +2031,7 @@
    "name": "Chimichangas",
    "items": [
     {
-     "id": "slice-8927474",
+     "id": "slice-1001717742",
      "name": "Chimichangas Plate",
      "description": "Served with yellow rice & black beans.",
      "price": 1175
@@ -2042,44 +2042,44 @@
    "name": "Nachos",
    "items": [
     {
-     "id": "slice-8924152",
+     "id": "slice-1001717743",
      "name": "Cheese Nacho",
      "price": 1475
     },
     {
-     "id": "slice-8927481",
+     "id": "slice-1001717744",
      "name": "Steak Nacho",
      "price": 1695
     },
     {
-     "id": "slice-8927483",
+     "id": "slice-1001717745",
      "name": "Chicken Nacho",
      "price": 1580
     },
     {
-     "id": "slice-8927561",
+     "id": "slice-1001717746",
      "name": "Ground Beef Nacho",
      "price": 1580
     },
     {
-     "id": "slice-8927562",
+     "id": "slice-1001717747",
      "name": "Super Nacho",
      "description": "Two types of meat.",
      "price": 1750
     },
     {
-     "id": "slice-8927563",
+     "id": "slice-1001717748",
      "name": "Chorizo Nacho",
      "price": 1675
     },
     {
-     "id": "slice-8927565",
+     "id": "slice-1001717749",
      "name": "Al Pastor Nacho",
      "description": "Served with lettuce, pico de gallo, guacamole, and sour cream.",
      "price": 1580
     },
     {
-     "id": "slice-8927564",
+     "id": "slice-1001717750",
      "name": "Vegetarian Nacho",
      "price": 1505
     }
@@ -2089,22 +2089,22 @@
    "name": "Enchiladas",
    "items": [
     {
-     "id": "slice-8927830",
+     "id": "slice-1001717751",
      "name": "Chicken Enchilada",
      "price": 1565
     },
     {
-     "id": "slice-8927831",
+     "id": "slice-1001717752",
      "name": "Ground Beef Enchilada",
      "price": 1565
     },
     {
-     "id": "slice-8927833",
+     "id": "slice-1001717753",
      "name": "Steak Enchilada",
      "price": 1725
     },
     {
-     "id": "slice-19046451",
+     "id": "slice-1001717754",
      "name": "Shrimp Enchilada",
      "price": 1735
     }
@@ -2114,40 +2114,40 @@
    "name": "Pasta",
    "items": [
     {
-     "id": "slice-8924247",
-     "name": "Pasta with Meatballs",
+     "id": "slice-1001717755",
+     "name": "Pasta With Meatballs",
      "description": "Pasta topped in our homemade meatballs.",
      "price": 1685
     },
     {
-     "id": "slice-8924241",
+     "id": "slice-1001717756",
      "name": "Chicken Parmesan Pasta",
      "price": 1685
     },
     {
-     "id": "slice-8924248",
+     "id": "slice-1001717757",
      "name": "Eggplant Parmesan Pasta",
      "price": 1685
     },
     {
-     "id": "slice-8924251",
+     "id": "slice-1001717758",
      "name": "Lobster Ravioli",
      "description": "In a garlic cream sauce with diced plum.",
      "price": 1710
     },
     {
-     "id": "slice-19045591",
+     "id": "slice-1001717759",
      "name": "Chicken Fettuccine Alfredo",
      "price": 1925
     },
     {
-     "id": "slice-8924246",
+     "id": "slice-1001717760",
      "name": "Chicken, Ziti & Broccoli Alfredo",
      "description": "In a white cream sauce.",
      "price": 1715
     },
     {
-     "id": "slice-8924249",
+     "id": "slice-1001717761",
      "name": "Shrimp, Ziti & Broccoli Alfredo",
      "description": "With a choice of sauce: Pesto, pesto cream, pink cream, marinara, or scampi sauce.",
      "price": 1825
@@ -2158,29 +2158,29 @@
    "name": "Fried Chicken",
    "items": [
     {
-     "id": "slice-8924259",
+     "id": "slice-1001717762",
      "name": "Fried Chicken",
      "description": "Legs only.",
      "price": 1000,
      "optionGroups": [
       {
-       "id": "slice-8924259-size",
+       "id": "slice-1001717762-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11861022",
+         "id": "slice-type-1002552772",
          "name": "5 Pieces",
          "price": 0
         },
         {
-         "id": "slice-type-11861023",
+         "id": "slice-type-1002552770",
          "name": "10 Pieces",
          "price": 1000
         },
         {
-         "id": "slice-type-11861024",
+         "id": "slice-type-1002552771",
          "name": "15 Pieces",
          "price": 2000
         }
@@ -2194,19 +2194,19 @@
    "name": "Spanish Food Daily",
    "items": [
     {
-     "id": "slice-8924261",
+     "id": "slice-1001717763",
      "name": "Oven Chicken Dinner",
      "description": "Quarter leg with rice and choice of fries or salad.",
      "price": 1740
     },
     {
-     "id": "slice-8924262",
+     "id": "slice-1001717764",
      "name": "Fried Pork Dinner",
      "description": "With white or yellow rice and beans.",
      "price": 1750
     },
     {
-     "id": "slice-8924263",
+     "id": "slice-1001717765",
      "name": "Chicken Stew Plate",
      "description": "With white or yellow rice.",
      "price": 1750
@@ -2217,54 +2217,54 @@
    "name": "Dinners",
    "items": [
     {
-     "id": "slice-8924276",
+     "id": "slice-1001717766",
      "name": "Chicken Kabob Dinner",
      "description": "With peppers, onions.",
      "price": 1595
     },
     {
-     "id": "slice-8926629",
+     "id": "slice-1001717767",
      "name": "Marinated Steak Tips Kabob Dinner",
      "price": 1795
     },
     {
-     "id": "slice-8926633",
+     "id": "slice-1001717768",
      "name": "Chicken Fingers Dinner",
      "price": 1585
     },
     {
-     "id": "slice-8926637",
+     "id": "slice-1001717769",
      "name": "Chicken Cutlet Basket",
      "price": 1450
     },
     {
-     "id": "slice-8926639",
+     "id": "slice-1001717770",
      "name": "Wing Dings Dinner",
      "price": 1650,
      "optionGroups": [
       {
-       "id": "slice-8926639-size",
+       "id": "slice-1001717770-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11863448",
+         "id": "slice-type-1002552783",
          "name": "8 Pieces",
          "price": 0
         },
         {
-         "id": "slice-type-11863452",
+         "id": "slice-type-1002552780",
          "name": "12 Pieces",
          "price": 340
         },
         {
-         "id": "slice-type-11863453",
+         "id": "slice-type-1002552781",
          "name": "15 Pieces",
          "price": 640
         },
         {
-         "id": "slice-type-16887416",
+         "id": "slice-type-1002552782",
          "name": "20 Pieces",
          "price": 1340
         }
@@ -2273,43 +2273,43 @@
      ]
     },
     {
-     "id": "slice-19046149",
+     "id": "slice-1001717771",
      "name": "BBQ Grilled Chicken Dinner",
      "price": 1650
     },
     {
-     "id": "slice-19046124",
+     "id": "slice-1001717772",
      "name": "Buffalo Grilled Chicken Dinner",
      "price": 1650
     },
     {
-     "id": "slice-8926645",
+     "id": "slice-1001717773",
      "name": "Buffalo Wings Dings Dinner",
      "price": 1670,
      "optionGroups": [
       {
-       "id": "slice-8926645-size",
+       "id": "slice-1001717773-size",
        "name": "Size",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "slice-type-11863454",
+         "id": "slice-type-1002552789",
          "name": "8 Pieces",
          "price": 0
         },
         {
-         "id": "slice-type-22070859",
+         "id": "slice-type-1002552786",
          "name": "12 Pieces",
          "price": 380
         },
         {
-         "id": "slice-type-22070860",
+         "id": "slice-type-1002552787",
          "name": "15 Pieces",
          "price": 665
         },
         {
-         "id": "slice-type-22070861",
+         "id": "slice-type-1002552788",
          "name": "20 Pieces",
          "price": 1335
         }
@@ -2318,55 +2318,55 @@
      ]
     },
     {
-     "id": "slice-8926655",
+     "id": "slice-1001717774",
      "name": "BBQ Ribs Dinner",
      "price": 1650
     },
     {
-     "id": "slice-19046128",
+     "id": "slice-1001717775",
      "name": "Fish Dinner",
      "description": "Flounder.",
      "price": 1675
     },
     {
-     "id": "slice-19046129",
+     "id": "slice-1001717776",
      "name": "Tilapia Dinner",
      "price": 1690
     },
     {
-     "id": "slice-19046137",
+     "id": "slice-1001717777",
      "name": "Salmon Dinner",
      "description": "Flounder.",
      "price": 1795
     },
     {
-     "id": "slice-8926650",
+     "id": "slice-1001717778",
      "name": "Fried Scallops Dinner",
      "price": 1575
     },
     {
-     "id": "slice-8926654",
+     "id": "slice-1001717779",
      "name": "Fisherman's Platter",
      "price": 1975
     },
     {
-     "id": "slice-8926630",
+     "id": "slice-1001717780",
      "name": "Butterfly Shrimp Dinner",
      "price": 1775
     },
     {
-     "id": "slice-8926631",
+     "id": "slice-1001717781",
      "name": "Clams Strips Dinner",
      "price": 1870
     },
     {
-     "id": "slice-8926656",
+     "id": "slice-1001717782",
      "name": "El Montanero Dinner",
      "description": "Served with rice, beans, fried pork, sweet plantain, fried egg, steak, and salad.",
      "price": 1975
     },
     {
-     "id": "slice-24310590",
+     "id": "slice-1001717783",
      "name": "Fried Calamari",
      "description": "Fried, salad.",
      "price": 1700

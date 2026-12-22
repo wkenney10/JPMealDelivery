@@ -3,10 +3,12 @@
  "source": "scraped",
  "platform": "clover",
  "sourceUrl": "https://don-tequeno-y-dona-arepa-boston.cloveronline.com/menu/all",
- "fetchedAt": "2026-12-21T21:41:54.018Z",
+ "fetchedAt": "2026-12-22T19:58:58.784Z",
  "dinnerAvailable": true,
  "closedDays": [
-  2
+  2,
+  4,
+  5
  ],
  "categories": [
   {
@@ -114,7 +116,7 @@
     {
      "id": "KTGJ48N2JJZQG",
      "name": "Vegetarian Venezuelan Traditional Breakfast",
-     "price": 1050,
+     "price": 1200,
      "optionGroups": [
       {
        "id": "KTGJ48N2JJZQG:DZB6717SR9HGM",
@@ -182,7 +184,7 @@
     {
      "id": "EEGTYMB8SQVGG",
      "name": "Sandwich - Grilled Ham and Cheese",
-     "price": 800,
+     "price": 1000,
      "optionGroups": [
       {
        "id": "EEGTYMB8SQVGG:K2WPXTX1S1FV6",
@@ -297,7 +299,7 @@
     {
      "id": "5HABS39RS0N7W",
      "name": "Sandwich - Three Cheese",
-     "price": 800,
+     "price": 1000,
      "optionGroups": [
       {
        "id": "5HABS39RS0N7W:K2WPXTX1S1FV6",
@@ -412,7 +414,7 @@
     {
      "id": "ART581X1CMCHW",
      "name": "Sandwich - Pork Shoulder Roast",
-     "price": 800,
+     "price": 1000,
      "optionGroups": [
       {
        "id": "ART581X1CMCHW:K2WPXTX1S1FV6",
@@ -1285,7 +1287,7 @@
     {
      "id": "DWHD6N0HY93ZG",
      "name": "Rib Steak Soup (Sopa de Costilla de Res)",
-     "price": 1500,
+     "price": 1550,
      "optionGroups": [
       {
        "id": "DWHD6N0HY93ZG:WSZJ3A3PQKGRJ",
@@ -1320,7 +1322,7 @@
     {
      "id": "S8599CJF91QRG",
      "name": "Chicken Soup",
-     "price": 1500,
+     "price": 1550,
      "optionGroups": [
       {
        "id": "S8599CJF91QRG:WSZJ3A3PQKGRJ",
@@ -1638,36 +1640,6 @@
    ]
   },
   {
-   "name": "Venezuelan Hallacas",
-   "items": [
-    {
-     "id": "QC0MXN1MJAW76",
-     "name": "Hallaca",
-     "price": 1200,
-     "optionGroups": [
-      {
-       "id": "QC0MXN1MJAW76:8WJ3310DS0VA6",
-       "name": "Preparation",
-       "min": 1,
-       "max": 1,
-       "options": [
-        {
-         "id": "1FJWBG15VQPMG",
-         "name": "Ready to eat (Hot)",
-         "price": 0
-        },
-        {
-         "id": "WDS5TDP4W4P1R",
-         "name": "Frozen",
-         "price": 0
-        }
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  {
    "name": "Appetizers/Tequeños",
    "items": [
     {
@@ -1692,7 +1664,7 @@
      "id": "4NATB3DRA0GN4",
      "name": "Yucca Croquette (GF) (VG)",
      "description": "1 Unit per order",
-     "price": 150
+     "price": 160
     },
     {
      "id": "MT5Q3Z112ZKXM",
@@ -1921,6 +1893,24 @@
      "price": 800,
      "optionGroups": [
       {
+       "id": "XWS4NEQQYAHJ0:S3YQC4R7GCGG4",
+       "name": "Choice of Cheese (M)",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "J92Q908B5ZA66",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 250
+        },
+        {
+         "id": "WDJGHA13HEXDR",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        }
+       ]
+      },
+      {
        "id": "XWS4NEQQYAHJ0:JK6DG8SQ3VP0W",
        "name": "How do you want the arepa?",
        "min": 1,
@@ -2073,6 +2063,24 @@
      "price": 800,
      "optionGroups": [
       {
+       "id": "M3TAE6G1HM5GE:JK2CACWB688M2",
+       "name": "Choice of Cheese (Y)",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "WXCAKRGQEKMMJ",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 250
+        },
+        {
+         "id": "6J2KAETH543AW",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        }
+       ]
+      },
+      {
        "id": "M3TAE6G1HM5GE:JK6DG8SQ3VP0W",
        "name": "How do you want the arepa?",
        "min": 1,
@@ -2206,6 +2214,24 @@
      "description": "Scrambled eggs with tomatoes, onions, and shredded cheese.",
      "price": 850,
      "optionGroups": [
+      {
+       "id": "K1W02N7BG4YEE:JK2CACWB688M2",
+       "name": "Choice of Cheese (Y)",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "WXCAKRGQEKMMJ",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 250
+        },
+        {
+         "id": "6J2KAETH543AW",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        }
+       ]
+      },
       {
        "id": "K1W02N7BG4YEE:JK6DG8SQ3VP0W",
        "name": "How do you want the arepa?",
@@ -2341,6 +2367,24 @@
      "price": 800,
      "optionGroups": [
       {
+       "id": "1X6JG1VNBV68R:S3YQC4R7GCGG4",
+       "name": "Choice of Cheese (M)",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "J92Q908B5ZA66",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 250
+        },
+        {
+         "id": "WDJGHA13HEXDR",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        }
+       ]
+      },
+      {
        "id": "1X6JG1VNBV68R:JK6DG8SQ3VP0W",
        "name": "How do you want the arepa?",
        "min": 1,
@@ -2474,6 +2518,24 @@
      "description": "Choice of ham, cheese, or ham & cheese.",
      "price": 750,
      "optionGroups": [
+      {
+       "id": "9TK5Z32C0JE40:S3YQC4R7GCGG4",
+       "name": "Choice of Cheese (M)",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "J92Q908B5ZA66",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 250
+        },
+        {
+         "id": "WDJGHA13HEXDR",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        }
+       ]
+      },
       {
        "id": "9TK5Z32C0JE40:JK6DG8SQ3VP0W",
        "name": "How do you want the arepa?",
@@ -2632,6 +2694,24 @@
      "price": 950,
      "optionGroups": [
       {
+       "id": "TGBR8J6E6TVD0:S3YQC4R7GCGG4",
+       "name": "Choice of Cheese (M)",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "J92Q908B5ZA66",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 250
+        },
+        {
+         "id": "WDJGHA13HEXDR",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        }
+       ]
+      },
+      {
        "id": "TGBR8J6E6TVD0:JK6DG8SQ3VP0W",
        "name": "How do you want the arepa?",
        "min": 1,
@@ -2766,6 +2846,24 @@
      "price": 800,
      "optionGroups": [
       {
+       "id": "0KRB7FNSKQZCP:16JWAGPVDBRDJ",
+       "name": "Choice of Cheese (N)",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "7CJD0EJ4BHZST",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        },
+        {
+         "id": "J8AAB8WP109WP",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 250
+        }
+       ]
+      },
+      {
        "id": "0KRB7FNSKQZCP:JK6DG8SQ3VP0W",
        "name": "How do you want the arepa?",
        "min": 1,
@@ -2899,6 +2997,24 @@
      "description": "Avocado, tomatoes, lettuce, cheese, and optional egg, if desired.",
      "price": 850,
      "optionGroups": [
+      {
+       "id": "G1DJ2P1V5DCCG:JK2CACWB688M2",
+       "name": "Choice of Cheese (Y)",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "WXCAKRGQEKMMJ",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 250
+        },
+        {
+         "id": "6J2KAETH543AW",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        }
+       ]
+      },
       {
        "id": "G1DJ2P1V5DCCG:JK6DG8SQ3VP0W",
        "name": "How do you want the arepa?",
@@ -3052,6 +3168,24 @@
      "price": 950,
      "optionGroups": [
       {
+       "id": "JA7TDEN5EAJ84:JK2CACWB688M2",
+       "name": "Choice of Cheese (Y)",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "WXCAKRGQEKMMJ",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 250
+        },
+        {
+         "id": "6J2KAETH543AW",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        }
+       ]
+      },
+      {
        "id": "JA7TDEN5EAJ84:JK6DG8SQ3VP0W",
        "name": "How do you want the arepa?",
        "min": 1,
@@ -3204,6 +3338,24 @@
      "price": 850,
      "optionGroups": [
       {
+       "id": "YJNP4QD4030JA:S3YQC4R7GCGG4",
+       "name": "Choice of Cheese (M)",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "J92Q908B5ZA66",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 250
+        },
+        {
+         "id": "WDJGHA13HEXDR",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        }
+       ]
+      },
+      {
        "id": "YJNP4QD4030JA:JK6DG8SQ3VP0W",
        "name": "How do you want the arepa?",
        "min": 1,
@@ -3337,6 +3489,24 @@
      "description": "Baked pork (pernil) and shredded cheese.",
      "price": 800,
      "optionGroups": [
+      {
+       "id": "XVMRT9RMKW8AR:JK2CACWB688M2",
+       "name": "Choice of Cheese (Y)",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "WXCAKRGQEKMMJ",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 250
+        },
+        {
+         "id": "6J2KAETH543AW",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        }
+       ]
+      },
       {
        "id": "XVMRT9RMKW8AR:JK6DG8SQ3VP0W",
        "name": "How do you want the arepa?",
@@ -3472,6 +3642,24 @@
      "price": 850,
      "optionGroups": [
       {
+       "id": "XC1YB75XKDCWT:16JWAGPVDBRDJ",
+       "name": "Choice of Cheese (N)",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "7CJD0EJ4BHZST",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        },
+        {
+         "id": "J8AAB8WP109WP",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 250
+        }
+       ]
+      },
+      {
        "id": "XC1YB75XKDCWT:JK6DG8SQ3VP0W",
        "name": "How do you want the arepa?",
        "min": 1,
@@ -3606,6 +3794,24 @@
      "price": 800,
      "optionGroups": [
       {
+       "id": "NXFVNA4EANYQE:JK2CACWB688M2",
+       "name": "Choice of Cheese (Y)",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "WXCAKRGQEKMMJ",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 250
+        },
+        {
+         "id": "6J2KAETH543AW",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        }
+       ]
+      },
+      {
        "id": "NXFVNA4EANYQE:JK6DG8SQ3VP0W",
        "name": "How do you want the arepa?",
        "min": 1,
@@ -3739,6 +3945,24 @@
      "description": "Black beans or red beans, sweet plantains, cheese, avocado",
      "price": 950,
      "optionGroups": [
+      {
+       "id": "W8W9SYYQVVWAM:S3YQC4R7GCGG4",
+       "name": "Choice of Cheese (M)",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "J92Q908B5ZA66",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 250
+        },
+        {
+         "id": "WDJGHA13HEXDR",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        }
+       ]
+      },
       {
        "id": "W8W9SYYQVVWAM:JK6DG8SQ3VP0W",
        "name": "How do you want the arepa?",
@@ -3892,6 +4116,24 @@
      "price": 850,
      "optionGroups": [
       {
+       "id": "N2B8CVRZQNE4E:JK2CACWB688M2",
+       "name": "Choice of Cheese (Y)",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "WXCAKRGQEKMMJ",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 250
+        },
+        {
+         "id": "6J2KAETH543AW",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        }
+       ]
+      },
+      {
        "id": "N2B8CVRZQNE4E:JK6DG8SQ3VP0W",
        "name": "How do you want the arepa?",
        "min": 1,
@@ -4025,6 +4267,24 @@
      "description": "Black or red beans, sweet plantains, and pico de gallo.",
      "price": 850,
      "optionGroups": [
+      {
+       "id": "XR974K4TRAEAC:16JWAGPVDBRDJ",
+       "name": "Choice of Cheese (N)",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "7CJD0EJ4BHZST",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        },
+        {
+         "id": "J8AAB8WP109WP",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 250
+        }
+       ]
+      },
       {
        "id": "XR974K4TRAEAC:JK6DG8SQ3VP0W",
        "name": "How do you want the arepa?",
@@ -4178,6 +4438,24 @@
      "price": 850,
      "optionGroups": [
       {
+       "id": "71B7KEE0BBYKM:S3YQC4R7GCGG4",
+       "name": "Choice of Cheese (M)",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "J92Q908B5ZA66",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 250
+        },
+        {
+         "id": "WDJGHA13HEXDR",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        }
+       ]
+      },
+      {
        "id": "71B7KEE0BBYKM:JK6DG8SQ3VP0W",
        "name": "How do you want the arepa?",
        "min": 1,
@@ -4312,6 +4590,24 @@
      "price": 950,
      "optionGroups": [
       {
+       "id": "P39YWAVZDHT8J:S3YQC4R7GCGG4",
+       "name": "Choice of Cheese (M)",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "J92Q908B5ZA66",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 250
+        },
+        {
+         "id": "WDJGHA13HEXDR",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        }
+       ]
+      },
+      {
        "id": "P39YWAVZDHT8J:JK6DG8SQ3VP0W",
        "name": "How do you want the arepa?",
        "min": 1,
@@ -4445,6 +4741,24 @@
      "description": "Pico de gallo, white rice, black beans, avocado, cheese and choice of meat (chicken, beef or pork shoulder)",
      "price": 1000,
      "optionGroups": [
+      {
+       "id": "E3AGXYJX31994:JK2CACWB688M2",
+       "name": "Choice of Cheese (Y)",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "WXCAKRGQEKMMJ",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 250
+        },
+        {
+         "id": "6J2KAETH543AW",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        }
+       ]
+      },
       {
        "id": "E3AGXYJX31994:JK6DG8SQ3VP0W",
        "name": "How do you want the arepa?",
@@ -4608,6 +4922,24 @@
      "price": 950,
      "optionGroups": [
       {
+       "id": "EFVR80XVWEFPC:JK2CACWB688M2",
+       "name": "Choice of Cheese (Y)",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "WXCAKRGQEKMMJ",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 250
+        },
+        {
+         "id": "6J2KAETH543AW",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        }
+       ]
+      },
+      {
        "id": "EFVR80XVWEFPC:JK6DG8SQ3VP0W",
        "name": "How do you want the arepa?",
        "min": 1,
@@ -4742,6 +5074,24 @@
      "price": 850,
      "optionGroups": [
       {
+       "id": "Z1CG5NCG0BT7W:S3YQC4R7GCGG4",
+       "name": "Choice of Cheese (M)",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "J92Q908B5ZA66",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 250
+        },
+        {
+         "id": "WDJGHA13HEXDR",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        }
+       ]
+      },
+      {
        "id": "Z1CG5NCG0BT7W:JK6DG8SQ3VP0W",
        "name": "How do you want the arepa?",
        "min": 1,
@@ -4875,6 +5225,24 @@
      "description": "Choose 2 meats, and cheese",
      "price": 900,
      "optionGroups": [
+      {
+       "id": "PYBGTEY6BJZFG:S3YQC4R7GCGG4",
+       "name": "Choice of Cheese (M)",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "J92Q908B5ZA66",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 250
+        },
+        {
+         "id": "WDJGHA13HEXDR",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        }
+       ]
+      },
       {
        "id": "PYBGTEY6BJZFG:JK6DG8SQ3VP0W",
        "name": "How do you want the arepa?",
@@ -5038,6 +5406,24 @@
      "price": 800,
      "optionGroups": [
       {
+       "id": "GSGYY68BRM1M6:S3YQC4R7GCGG4",
+       "name": "Choice of Cheese (M)",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "J92Q908B5ZA66",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 250
+        },
+        {
+         "id": "WDJGHA13HEXDR",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        }
+       ]
+      },
+      {
        "id": "GSGYY68BRM1M6:JK6DG8SQ3VP0W",
        "name": "How do you want the arepa?",
        "min": 1,
@@ -5171,6 +5557,24 @@
      "description": "Hamburger, Bacon, Lettuce, Tomato, Cheese and traditional sauces",
      "price": 850,
      "optionGroups": [
+      {
+       "id": "0WE31ZC2NKBJM:S3YQC4R7GCGG4",
+       "name": "Choice of Cheese (M)",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "J92Q908B5ZA66",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 250
+        },
+        {
+         "id": "WDJGHA13HEXDR",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        }
+       ]
+      },
       {
        "id": "0WE31ZC2NKBJM:JK6DG8SQ3VP0W",
        "name": "How do you want the arepa?",
@@ -5306,6 +5710,24 @@
      "price": 950,
      "optionGroups": [
       {
+       "id": "WDYG5C721NFM2:S3YQC4R7GCGG4",
+       "name": "Choice of Cheese (M)",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "J92Q908B5ZA66",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 250
+        },
+        {
+         "id": "WDJGHA13HEXDR",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        }
+       ]
+      },
+      {
        "id": "WDYG5C721NFM2:JK6DG8SQ3VP0W",
        "name": "How do you want the arepa?",
        "min": 1,
@@ -5440,6 +5862,24 @@
      "price": 900,
      "optionGroups": [
       {
+       "id": "EY3K9PJ0GRZHW:S3YQC4R7GCGG4",
+       "name": "Choice of Cheese (M)",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "J92Q908B5ZA66",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 250
+        },
+        {
+         "id": "WDJGHA13HEXDR",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        }
+       ]
+      },
+      {
        "id": "EY3K9PJ0GRZHW:JK6DG8SQ3VP0W",
        "name": "How do you want the arepa?",
        "min": 1,
@@ -5573,6 +6013,24 @@
      "description": "Grilled shrimp with a choice of chicken, beef or pork and cheese",
      "price": 900,
      "optionGroups": [
+      {
+       "id": "ENGQRBC5F05VT:S3YQC4R7GCGG4",
+       "name": "Choice of Cheese (M)",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "J92Q908B5ZA66",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 250
+        },
+        {
+         "id": "WDJGHA13HEXDR",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        }
+       ]
+      },
       {
        "id": "ENGQRBC5F05VT:JK6DG8SQ3VP0W",
        "name": "How do you want the arepa?",
@@ -5732,7 +6190,27 @@
     {
      "id": "FGYSRMAJZD2Y8",
      "name": "Ham and Cheese Arepa",
-     "price": 800
+     "price": 800,
+     "optionGroups": [
+      {
+       "id": "FGYSRMAJZD2Y8:S3YQC4R7GCGG4",
+       "name": "Choice of Cheese (M)",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "J92Q908B5ZA66",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 250
+        },
+        {
+         "id": "WDJGHA13HEXDR",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        }
+       ]
+      }
+     ]
     },
     {
      "id": "SDR5409KA0S14",
@@ -5749,6 +6227,24 @@
      "name": "Cheese (Queso) Cachapa",
      "price": 1400,
      "optionGroups": [
+      {
+       "id": "GVPBGMDPFS8HT:YB0HQSGZ92D26",
+       "name": "Cheese of Choice",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "YWACJPJDR44Y0",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        },
+        {
+         "id": "97024JN83VKG0",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 400
+        }
+       ]
+      },
       {
        "id": "GVPBGMDPFS8HT:GPGY64G8H1XD8",
        "name": "Gluten Option",
@@ -5880,8 +6376,26 @@
     {
      "id": "2K1KKK07G6HFJ",
      "name": "Beef & Cheese (Carne Mechada Y Queso) Cachapa",
-     "price": 1450,
+     "price": 1500,
      "optionGroups": [
+      {
+       "id": "2K1KKK07G6HFJ:YB0HQSGZ92D26",
+       "name": "Cheese of Choice",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "YWACJPJDR44Y0",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        },
+        {
+         "id": "97024JN83VKG0",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 400
+        }
+       ]
+      },
       {
        "id": "2K1KKK07G6HFJ:GPGY64G8H1XD8",
        "name": "Gluten Option",
@@ -6031,8 +6545,26 @@
     {
      "id": "TMQT257A0TJ2M",
      "name": "Chicken & Cheese (Pollo Mechado Y Queso) Cachapa",
-     "price": 1450,
+     "price": 1500,
      "optionGroups": [
+      {
+       "id": "TMQT257A0TJ2M:YB0HQSGZ92D26",
+       "name": "Cheese of Choice",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "YWACJPJDR44Y0",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        },
+        {
+         "id": "97024JN83VKG0",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 400
+        }
+       ]
+      },
       {
        "id": "TMQT257A0TJ2M:GPGY64G8H1XD8",
        "name": "Gluten Option",
@@ -6164,8 +6696,26 @@
     {
      "id": "QV22QVGGXF82P",
      "name": "Ham & Cheese (Jamón Y Queso) Cachapa",
-     "price": 1400,
+     "price": 1450,
      "optionGroups": [
+      {
+       "id": "QV22QVGGXF82P:YB0HQSGZ92D26",
+       "name": "Cheese of Choice",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "YWACJPJDR44Y0",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        },
+        {
+         "id": "97024JN83VKG0",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 400
+        }
+       ]
+      },
       {
        "id": "QV22QVGGXF82P:GPGY64G8H1XD8",
        "name": "Gluten Option",
@@ -6297,8 +6847,26 @@
     {
      "id": "T0EPS06V0W0Q0",
      "name": "Pork Shoulder Roast & Cheese (Pernil Horneado Y Queso) Cachapa",
-     "price": 1450,
+     "price": 1500,
      "optionGroups": [
+      {
+       "id": "T0EPS06V0W0Q0:YB0HQSGZ92D26",
+       "name": "Cheese of Choice",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "YWACJPJDR44Y0",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        },
+        {
+         "id": "97024JN83VKG0",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 400
+        }
+       ]
+      },
       {
        "id": "T0EPS06V0W0Q0:GPGY64G8H1XD8",
        "name": "Gluten Option",
@@ -6430,8 +6998,26 @@
     {
      "id": "3XXCAJMXW4G0E",
      "name": "The Mixta Cachapa",
-     "price": 1500,
+     "price": 1600,
      "optionGroups": [
+      {
+       "id": "3XXCAJMXW4G0E:YB0HQSGZ92D26",
+       "name": "Cheese of Choice",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "YWACJPJDR44Y0",
+         "name": "Mozzarella Cheese",
+         "price": 0
+        },
+        {
+         "id": "97024JN83VKG0",
+         "name": "Queso de Mano (Fresh Cheese)",
+         "price": 400
+        }
+       ]
+      },
       {
        "id": "3XXCAJMXW4G0E:87FQEQMNJRNET",
        "name": "Choice Of 2 Proteins",
@@ -8305,7 +8891,7 @@
     {
      "id": "PFTJW763519EJ",
      "name": "Chicken (Pollo Mechado) Patacon",
-     "price": 1250,
+     "price": 1350,
      "optionGroups": [
       {
        "id": "PFTJW763519EJ:KYZT37RRW5JET",
@@ -8443,7 +9029,7 @@
     {
      "id": "JBDJJ1B9122FW",
      "name": "Beef (Carne De Res Mechada) Patacon",
-     "price": 1250,
+     "price": 1350,
      "optionGroups": [
       {
        "id": "JBDJJ1B9122FW:KYZT37RRW5JET",
@@ -8581,7 +9167,7 @@
     {
      "id": "QTJ2SW17P15CC",
      "name": "Mixted Patacon",
-     "price": 1400,
+     "price": 1500,
      "optionGroups": [
       {
        "id": "QTJ2SW17P15CC:87FQEQMNJRNET",
@@ -8747,7 +9333,7 @@
     {
      "id": "ZXV1EDR87XDDM",
      "name": "Pork Shoulder Roast Patacon",
-     "price": 1250,
+     "price": 1350,
      "optionGroups": [
       {
        "id": "ZXV1EDR87XDDM:KYZT37RRW5JET",
@@ -8885,7 +9471,7 @@
     {
      "id": "J4Q8A32EEC3FJ",
      "name": "Vegetariano Patacon",
-     "price": 1250,
+     "price": 1350,
      "optionGroups": [
       {
        "id": "J4Q8A32EEC3FJ:KYZT37RRW5JET",
@@ -9613,7 +10199,7 @@
     {
      "id": "W3Y74VTJNZXSY",
      "name": "Chicken (Pollo) Pepito",
-     "price": 1400,
+     "price": 1450,
      "optionGroups": [
       {
        "id": "W3Y74VTJNZXSY:NN1D2HAJ2E44Y",
@@ -9746,7 +10332,7 @@
     {
      "id": "1TM67DZYC5PR8",
      "name": "Pork (Carnita De Cerdo) Pepito",
-     "price": 1400,
+     "price": 1500,
      "optionGroups": [
       {
        "id": "1TM67DZYC5PR8:NN1D2HAJ2E44Y",
@@ -9879,7 +10465,7 @@
     {
      "id": "1XGT9QGNR10QJ",
      "name": "Mixted Pepito",
-     "price": 1600,
+     "price": 1700,
      "optionGroups": [
       {
        "id": "1XGT9QGNR10QJ:NN1D2HAJ2E44Y",
@@ -10073,7 +10659,7 @@
     {
      "id": "62ZZCSSWE48XG",
      "name": "Beef Pepito",
-     "price": 1400,
+     "price": 1500,
      "optionGroups": [
       {
        "id": "62ZZCSSWE48XG:NN1D2HAJ2E44Y",
@@ -10211,7 +10797,7 @@
     {
      "id": "D8Y4VV9664W44",
      "name": "Sencillo-Club House",
-     "price": 1000,
+     "price": 1200,
      "optionGroups": [
       {
        "id": "D8Y4VV9664W44:K2WPXTX1S1FV6",
@@ -10326,7 +10912,7 @@
     {
      "id": "013GP08F851T0",
      "name": "Bomba-Club House",
-     "price": 1250,
+     "price": 1400,
      "optionGroups": [
       {
        "id": "013GP08F851T0:K2WPXTX1S1FV6",
@@ -10817,7 +11403,7 @@
     {
      "id": "RYSW0QFYR1NDR",
      "name": "Papelón 16 Oz",
-     "price": 550
+     "price": 650
     },
     {
      "id": "99CTXSHPRGQX6",
@@ -10854,7 +11440,7 @@
      "id": "YR9EN02JJZMAA",
      "name": "Orange Juice 24 OZ",
      "description": "Freshly Squeezed",
-     "price": 750
+     "price": 850
     }
    ]
   },
