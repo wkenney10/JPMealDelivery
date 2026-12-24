@@ -3,10 +3,9 @@
  "source": "scraped",
  "platform": "clover",
  "sourceUrl": "https://don-tequeno-y-dona-arepa-boston.cloveronline.com/menu/all",
- "fetchedAt": "2026-12-22T19:58:58.784Z",
+ "fetchedAt": "2026-12-24T19:31:46.679Z",
  "dinnerAvailable": true,
  "closedDays": [
-  2,
   4,
   5
  ],
@@ -1657,12 +1656,6 @@
     {
      "id": "QNAYME94XZA5M",
      "name": "Nutella Tequeño",
-     "description": "1 Unit per order",
-     "price": 160
-    },
-    {
-     "id": "4NATB3DRA0GN4",
-     "name": "Yucca Croquette (GF) (VG)",
      "description": "1 Unit per order",
      "price": 160
     },
