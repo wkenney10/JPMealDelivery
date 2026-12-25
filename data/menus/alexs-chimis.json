@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "chownow",
  "sourceUrl": "https://order.chownow.com/order/23612/locations/34573",
- "fetchedAt": "2026-12-11T06:37:13.401Z",
+ "fetchedAt": "2026-12-25T19:20:56.320Z",
  "categories": [
   {
    "name": "*Postres y Picaderas | Desserts & Appetizers",
@@ -84,18 +84,6 @@
    "name": "*Platos Combinados | Combo Plates",
    "items": [
     {
-     "id": "TOAST+b45a3b4a-a533-497a-8f9e-e405eee12a7a",
-     "name": "Combo La Gran Familia",
-     "description": "Two rotisserie chickens with 2 sides.",
-     "price": 5500
-    },
-    {
-     "id": "TOAST+a68eee67-b3ba-430d-bc86-c5b7e296e9da",
-     "name": "Combo Dominicano",
-     "description": "Half rotisserie chicken with 2 sides.",
-     "price": 1850
-    },
-    {
      "id": "TOAST+b8395f83-0b5e-4030-a156-2defde3eca5a",
      "name": "Combo Capitaleno | Regular",
      "description": "Fried chicken with 2 sides.",
@@ -130,28 +118,12 @@
      "name": "Combo Villa Mella | Large",
      "description": "Pork rind with 2 sides.",
      "price": 1950
-    },
-    {
-     "id": "TOAST+684148c9-1383-48a0-87de-07cbbd9296e6",
-     "name": "Combo Caribeno",
-     "description": "One rotisserie chicken with 2 sides.",
-     "price": 2899
     }
    ]
   },
   {
    "name": "*Carnes | Meat Platters",
    "items": [
-    {
-     "id": "TOAST+5ca7879a-7124-4ac8-bc62-4daabb089db1",
-     "name": "Half Pollo | Half Chicken",
-     "price": 999
-    },
-    {
-     "id": "TOAST+b31adc10-be24-4e9f-870e-aa835b84f474",
-     "name": "Pollo Entero | Whole Chicken",
-     "price": 1999
-    },
     {
      "id": "TOAST+adc4b75b-4224-47be-b2e5-89a0a793489d",
      "name": "Carne Frita | Stripped Fried Pork | Small",
@@ -417,11 +389,6 @@
   {
    "name": "*Catering",
    "items": [
-    {
-     "id": "TOAST+58914c16-8244-434d-9ffa-0103485beb90",
-     "name": "Pollo | Rotisserrie Chicken",
-     "price": 1999
-    },
     {
      "id": "TOAST+4c265a08-37d3-4cec-85c7-bc374ba9fcf7",
      "name": "Moro | Rice with Peas | Small",
