@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "clover",
  "sourceUrl": "https://don-tequeno-y-dona-arepa-boston.cloveronline.com/menu/all",
- "fetchedAt": "2026-12-24T19:31:46.679Z",
+ "fetchedAt": "2026-12-27T18:30:02.634Z",
  "dinnerAvailable": true,
  "closedDays": [
   4,
@@ -8246,7 +8246,7 @@
    "items": [
     {
      "id": "EM7HX8Q65FYZT",
-     "name": "Grilled Chicken with Sauteed Veggies (Pollo)",
+     "name": "Chicken Breast Stir Fry with Sauteed Veggies (Pollo)",
      "price": 1750,
      "optionGroups": [
       {
@@ -8288,6 +8288,16 @@
         {
          "id": "FZNS092RYR00R",
          "name": "Sweet Plantains",
+         "price": 0
+        },
+        {
+         "id": "B7DX3JXZQTXXY",
+         "name": "Grilled Arepa",
+         "price": 0
+        },
+        {
+         "id": "GQ8XC98B1WVB8",
+         "name": "Fried Arepa",
          "price": 0
         }
        ]
@@ -8404,7 +8414,7 @@
     },
     {
      "id": "M2B427YK3QPKC",
-     "name": "Grilled Beef with Sauteed Veggies",
+     "name": "Beef Stir Fry with Sauteed Veggies (Carne)",
      "price": 1850,
      "optionGroups": [
       {
@@ -8446,6 +8456,16 @@
         {
          "id": "FZNS092RYR00R",
          "name": "Sweet Plantains",
+         "price": 0
+        },
+        {
+         "id": "B7DX3JXZQTXXY",
+         "name": "Grilled Arepa",
+         "price": 0
+        },
+        {
+         "id": "GQ8XC98B1WVB8",
+         "name": "Fried Arepa",
          "price": 0
         }
        ]
@@ -8562,7 +8582,7 @@
     },
     {
      "id": "ZRK2KX90DB53E",
-     "name": "Surf and Turf with Sauteed Veggies (Mar Y Tierra)",
+     "name": "Surf and Turf Stir Fry with Sauteed Veggies (Mar Y Tierra)",
      "price": 2200,
      "optionGroups": [
       {
@@ -8604,6 +8624,16 @@
         {
          "id": "FZNS092RYR00R",
          "name": "Sweet Plantains",
+         "price": 0
+        },
+        {
+         "id": "B7DX3JXZQTXXY",
+         "name": "Grilled Arepa",
+         "price": 0
+        },
+        {
+         "id": "GQ8XC98B1WVB8",
+         "name": "Fried Arepa",
          "price": 0
         }
        ]
@@ -8720,7 +8750,7 @@
     },
     {
      "id": "CBG1AQTGVPBDW",
-     "name": "Grilled Shrimp with Sauteed Veggies (Camarones)",
+     "name": "Grilled Shrimp Stir Fry with Sauteed Veggies (Camarones)",
      "price": 1850,
      "optionGroups": [
       {
@@ -8762,6 +8792,16 @@
         {
          "id": "FZNS092RYR00R",
          "name": "Sweet Plantains",
+         "price": 0
+        },
+        {
+         "id": "B7DX3JXZQTXXY",
+         "name": "Grilled Arepa",
+         "price": 0
+        },
+        {
+         "id": "GQ8XC98B1WVB8",
+         "name": "Fried Arepa",
          "price": 0
         }
        ]
