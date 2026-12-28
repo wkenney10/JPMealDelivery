@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "clover",
  "sourceUrl": "https://don-tequeno-y-dona-arepa-boston.cloveronline.com/menu/all",
- "fetchedAt": "2026-12-27T18:30:02.634Z",
+ "fetchedAt": "2026-12-28T23:24:03.099Z",
  "dinnerAvailable": true,
  "closedDays": [
   4,
@@ -1639,6 +1639,36 @@
    ]
   },
   {
+   "name": "Venezuelan Hallacas",
+   "items": [
+    {
+     "id": "QC0MXN1MJAW76",
+     "name": "Hallaca",
+     "price": 1200,
+     "optionGroups": [
+      {
+       "id": "QC0MXN1MJAW76:8WJ3310DS0VA6",
+       "name": "Preparation",
+       "min": 1,
+       "max": 1,
+       "options": [
+        {
+         "id": "1FJWBG15VQPMG",
+         "name": "Ready to eat (Hot)",
+         "price": 0
+        },
+        {
+         "id": "WDS5TDP4W4P1R",
+         "name": "Frozen",
+         "price": 0
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
    "name": "Appetizers/Tequeños",
    "items": [
     {
@@ -2991,18 +3021,18 @@
      "price": 850,
      "optionGroups": [
       {
-       "id": "G1DJ2P1V5DCCG:JK2CACWB688M2",
-       "name": "Choice of Cheese (Y)",
+       "id": "G1DJ2P1V5DCCG:S3YQC4R7GCGG4",
+       "name": "Choice of Cheese (M)",
        "min": 1,
        "max": 1,
        "options": [
         {
-         "id": "WXCAKRGQEKMMJ",
+         "id": "J92Q908B5ZA66",
          "name": "Queso de Mano (Fresh Cheese)",
          "price": 250
         },
         {
-         "id": "6J2KAETH543AW",
+         "id": "WDJGHA13HEXDR",
          "name": "Mozzarella Cheese",
          "price": 0
         }
@@ -11496,6 +11526,11 @@
      "price": 150
     },
     {
+     "id": "1KGPH28VAJ6M6",
+     "name": "Postobon Manzana Bottle",
+     "price": 300
+    },
+    {
      "id": "VAC6B3D8KBH7W",
      "name": "Coke Can",
      "price": 250
@@ -11591,16 +11626,6 @@
      "price": 600
     },
     {
-     "id": "VG6767DEGBZ7Y",
-     "name": "Flan (Quesillo)",
-     "price": 600
-    },
-    {
-     "id": "31MDG2DQNQG02",
-     "name": "Chocoflan",
-     "price": 650
-    },
-    {
      "id": "TYM4K73676DT0",
      "name": "Chicha 10 Oz",
      "price": 450,
@@ -11664,6 +11689,23 @@
      "id": "D9R97RXPKNY3P",
      "name": "Salsa De Ajo 2oz",
      "price": 100
+    }
+   ]
+  },
+  {
+   "name": "Holiday Menu",
+   "items": [
+    {
+     "id": "K0KFAVZS7P6A4",
+     "name": "Plato Navideno con Pernil",
+     "description": "Includes ready to eat Hallaca, Pernil roast, Chicken potato salad, and Pan de Jamon slice",
+     "price": 2000
+    },
+    {
+     "id": "Z8YG8CHYBSVYG",
+     "name": "Plato Navideno sin pernil",
+     "description": "Includes ready to eat Hallaca, Chicken potato salad, and Pan de Jamon slice",
+     "price": 1700
     }
    ]
   }

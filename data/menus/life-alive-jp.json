@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "menuapp",
  "sourceUrl": "https://order.lifealive.com/venue/?id=1691&order-type=6",
- "fetchedAt": "2026-12-27T18:37:24.255Z",
+ "fetchedAt": "2026-12-28T23:30:34.199Z",
  "categories": [
   {
    "name": "New & Seasonal",
@@ -67,12 +67,6 @@
      "name": "Butternut Bisque",
      "description": "Roasted butternut squash, green apple, cinnamon & nutmeg topped with scallions Contains coconut and allium. VG, DF, GF, SF",
      "price": 795
-    },
-    {
-     "id": "c13662c3-2a92-4948-b7e4-60245e0fb3af",
-     "name": "Greek Yogurt Parfait",
-     "description": "Greek yogurt layered with strawberries, blueberries, house granola and housemade strawberry syrup. Contains milk. GF, NF, SF",
-     "price": 895
     },
     {
      "id": "4e368464-07ed-489d-9a7e-e6d79ee2b4d3",
@@ -509,12 +503,6 @@
      "name": "Tropical Sunrise",
      "description": "Mango, pineapple, cold-pressed turmeric, strawberry, dates, watermelon juice. VG, DF, GF, NF, SF",
      "price": 965
-    },
-    {
-     "id": "9c588c2e-7ef3-4a68-a4f3-4ba449456a90",
-     "name": "Sunrise Surge",
-     "description": "An endurance-boosting blend of mango, pineapple, strawberry, carrots, dates and watermelon with hydrating coconut water and a beet ginger swirl. Contains coconut. VG, DF, GF, SF",
-     "price": 1025
     }
    ]
   },
@@ -763,12 +751,6 @@
      "id": "0e454be0-f089-454a-aa53-97a150917f28",
      "name": "Orange Blossom Cold Pressed Juice",
      "description": "Carrot, apple, lemon, turmeric, ginger, orange blossom water. VG, DF, GF, NF, SF",
-     "price": 950
-    },
-    {
-     "id": "447f2f5a-9e4f-4c1a-b6ff-c8f4c76b8544",
-     "name": "Heart Beet Cold Pressed Juice",
-     "description": "Beet, carrot, green apple, lemon, ginger. VG, DF, GF, NF, SF",
      "price": 950
     },
     {
