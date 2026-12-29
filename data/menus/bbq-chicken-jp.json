@@ -3,8 +3,25 @@
  "source": "scraped",
  "platform": "doordash",
  "sourceUrl": "https://bbqchicken.order.online/business/82085/store/bb-q-chicken-jamaica-plain-ma-30177017?pickup=true",
- "fetchedAt": "2026-12-26T18:06:10.823Z",
+ "fetchedAt": "2026-12-29T20:48:46.991Z",
  "categories": [
+  {
+   "name": "Felix Edition",
+   "items": [
+    {
+     "id": "45245963717",
+     "name": "Feel Crunch Wings Combo",
+     "description": "8 pcs of Feel Crunch paired with 8 pcs of your choice of Golden Original, Secret Sauce, or Honey Garlic (16 pcs total). Includes 2 exclusive Felix Lucky Draws and 1 Lucky Photo! While supplies last.",
+     "price": 2800
+    },
+    {
+     "id": "45245963716",
+     "name": "Feel Crunch Boneless Combo",
+     "description": "8 pcs of Feel Crunch paired with 8 pcs of your choice of Golden Original, Secret Sauce, or Honey Garlic (16 pcs total). Includes 2 exclusive Felix Lucky Draws and 1 Lucky Photo! While supplies last.",
+     "price": 2400
+    }
+   ]
+  },
   {
    "name": "Value Meal",
    "items": [

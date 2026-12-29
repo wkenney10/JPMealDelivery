@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "slice",
  "sourceUrl": "https://slicelife.com/restaurants/ma/jamaica-plain/02130/the-real-deal/menu",
- "fetchedAt": "2026-12-28T23:24:05.737Z",
+ "fetchedAt": "2026-12-29T20:48:13.114Z",
  "dinnerAvailable": true,
  "categories": [
   {
@@ -123,6 +123,59 @@
    ]
   },
   {
+   "name": "Salads",
+   "items": [
+    {
+     "id": "slice-30348065",
+     "name": "Asian Sesame Chicken",
+     "description": "Marinated grilled chicken, sesame, mixed greens, shredded carrots, red onions, crispy wontons, honey ginger dressing.",
+     "price": 1727
+    },
+    {
+     "id": "slice-30348066",
+     "name": "Greek Salad",
+     "description": "Vegetarian. Our mixed greens salad with feta cheese and kalamata olives.",
+     "price": 1458
+    },
+    {
+     "id": "slice-30348067",
+     "name": "Caesar",
+     "description": "Vegetarian. Romaine, Parmesan, crouton, caesar.",
+     "price": 1350
+    },
+    {
+     "id": "slice-30348068",
+     "name": "Steak Tip",
+     "description": "Marinated steak tips over our mixed greens salad with white balsamic vinaigrette.",
+     "price": 2267
+    },
+    {
+     "id": "slice-30348069",
+     "name": "Mixed Greens",
+     "description": "Vegetarian. Romaine, baby arugula, pea sprouts, tomato, cucumber, shredded carrots.",
+     "price": 1403
+    },
+    {
+     "id": "slice-30348070",
+     "name": "Buffalo Chicken",
+     "description": "Buffalo chicken tenders over our mixed greens salad with bleu cheese dressing.",
+     "price": 1727
+    },
+    {
+     "id": "slice-30348071",
+     "name": "Corn & Avocado Salad",
+     "description": "roasted corn, avocado, grape tomatoes, fresh basil, crispy onions over our mixed greens w/ house made lemon vinaigrette. add grilled chicken +2",
+     "price": 1566
+    },
+    {
+     "id": "slice-30348072",
+     "name": "Pacific Beach Salad",
+     "description": "Mixed greens, cucumbers, pickled red onions, crumbled goat cheese, dried cranberries, white balsamic vinaigrette.",
+     "price": 1566
+    }
+   ]
+  },
+  {
    "name": "Build Your Own Pizza!",
    "items": [
     {
@@ -177,6 +230,167 @@
      "name": "Al Fresco",
      "description": "Sausage, ricotta, roasted red peppers, mozzarella, red sauce.",
      "price": 2591
+    }
+   ]
+  },
+  {
+   "name": "Signature Sandwiches",
+   "items": [
+    {
+     "id": "slice-30348073",
+     "name": "Steak & Cheese",
+     "description": "Extra lean shaved steak, American cheese on a sub roll.",
+     "price": 1674
+    },
+    {
+     "id": "slice-30348074",
+     "name": "Top Shelf Italian",
+     "description": "Italian meats including sopressata, dry hot capicola, Genoa salami, mortadella, and sharp provolone with lettuce, tomato, pickled red onions, hots, seasoned oil on a braided roll.",
+     "price": 1674
+    },
+    {
+     "id": "slice-30348075",
+     "name": "Sammy the Bull",
+     "description": "Cracked pepper turkey, Muenster cheese, fresh avocado, bacon, lettuce, and tomato on a braided roll.",
+     "price": 1727
+    },
+    {
+     "id": "slice-30348076",
+     "name": "Meatball Sub",
+     "description": "Homemade meatballs, marinara, and sharp provolone cheese on a sub roll.",
+     "price": 1458
+    },
+    {
+     "id": "slice-30348077",
+     "name": "Pesto Chicken Sandwich",
+     "description": "Marinated grilled chicken, sharp provolone cheese, prosciutto, baby arugula, tomato, pesto mayo on a braided roll.",
+     "price": 1619
+    },
+    {
+     "id": "slice-30348078",
+     "name": "Marinated Steak Tip Bomb",
+     "description": "10 oz. of our famous steak tips, peppers, onions, and mushrooms, American cheese on a sub roll.",
+     "price": 2375
+    },
+    {
+     "id": "slice-30348079",
+     "name": "Cherry Bomb",
+     "description": "2/3 lb. lean shaved steak, sopressata, hot cherry peppers, caramelized onions, provolone, and American cheese.",
+     "price": 2051
+    },
+    {
+     "id": "slice-30348080",
+     "name": "Chicken Ranch Sub",
+     "description": "Pan-fried chicken, american cheese, bacon, lettuce, tomato & ranch on a sub roll.",
+     "price": 1566
+    },
+    {
+     "id": "slice-30348081",
+     "name": "Buffalo Chicken Cheese Steak",
+     "description": "chopped chicken, pepper jack cheese, buffalo hot sauce, bleu cheese dressing, lettuce & tomato on a large sub roll",
+     "price": 1674
+    },
+    {
+     "id": "slice-30348082",
+     "name": "Ranch Chicken Cheese Steak",
+     "description": "chopped chicken, bacon, Ranch dressing, lettuce & tomato on a large sub roll",
+     "price": 1674
+    },
+    {
+     "id": "slice-30348083",
+     "name": "Chicken Philly Cheese Steak",
+     "description": "chopped chicken, American cheese, sauteed peppers, onions & mushrooms on a large sub roll",
+     "price": 1782
+    },
+    {
+     "id": "slice-30348084",
+     "name": "Ultimate BLT",
+     "description": "Thick-cut applewood bacon, lettuce, and tomato, garlic aioli on griddled white bread.",
+     "price": 1511
+    },
+    {
+     "id": "slice-30348085",
+     "name": "Buttermilk Fried Chicken Sandwich",
+     "description": "Buttermilk fried chicken breast, pickles, kick n' slaw on grilled seeded roll.",
+     "price": 1511
+    },
+    {
+     "id": "slice-30348086",
+     "name": "Sicilian",
+     "description": "Vegetarian. Fresh mozzarella, tomato, fresh basil, EVOO, and balsamic glaze on a braided roll.",
+     "price": 1403
+    },
+    {
+     "id": "slice-30348087",
+     "name": "Lucy Goosey",
+     "description": "Roasted turkey, swiss cheese, cole slaw, Russian dressing on grilled rye.",
+     "price": 1566
+    },
+    {
+     "id": "slice-30348088",
+     "name": "The Executive",
+     "description": "Black pastrami, swiss cheese, sauerkraut, Dijon mustard on grilled rye.",
+     "price": 1619
+    },
+    {
+     "id": "slice-30348089",
+     "name": "Turkey Terrific",
+     "description": "Roasted turkey, seasoned stuffing, cranberry sauce, and mayo on a sub roll.",
+     "price": 1403
+    },
+    {
+     "id": "slice-30348090",
+     "name": "Darth Vader",
+     "description": "Black pastrami, grilled onions, American cheese, Dijon mustard on a braided roll.",
+     "price": 1674
+    },
+    {
+     "id": "slice-30348091",
+     "name": "Chicken Cheese Steak",
+     "description": "chopped chicken, American cheese on a larger sub roll",
+     "price": 1619
+    },
+    {
+     "id": "slice-30348092",
+     "name": "The Clogger",
+     "description": "2/3 lb. shaved steak, chopped bacon, and salami with extra American cheese on a sub roll.",
+     "price": 2051
+    },
+    {
+     "id": "slice-30348093",
+     "name": "Chicken Parm",
+     "description": "Pan fried chicken cutlet, sharp provolone, marinara on a braided roll.",
+     "price": 1566
+    },
+    {
+     "id": "slice-30348094",
+     "name": "Eggplant Parm",
+     "description": "Vegetarian. Breaded eggplant, sharp provolone, marinara on a braided roll.",
+     "price": 1403
+    },
+    {
+     "id": "slice-30348095",
+     "name": "The Texan",
+     "description": "Pan fried chicken cutlet, three pepper colby cheese, bacon, BBQ sauce, lettuce, and tomato on a sub roll.",
+     "price": 1566
+    },
+    {
+     "id": "slice-30348096",
+     "name": "Leo the Lion",
+     "description": "Housemade chicken salad, bacon, lettuce, and tomato on a seeded roll.",
+     "price": 1458
+    },
+    {
+     "id": "slice-30348097",
+     "name": "The Reuben",
+     "description": "Lean corned beef, swiss cheese, sauerkraut, Russian dressing on grilled rye bread.",
+     "price": 1619
+    },
+    {
+     "id": "slice-30348098",
+     "name": "Crispy Caesar Sammie",
+     "description": "Crispy chicken cutlet, romaine, parmesan cheese, lemony toasted bread crumbs tossed in Caesar dressing on a ciabatta roll",
+     "price": 1619
     }
    ]
   },
