@@ -3,80 +3,80 @@
  "source": "scraped",
  "platform": "slice",
  "sourceUrl": "https://slicelife.com/restaurants/ma/jamaica-plain/02130/mike-patty-s-jamaica-plain/menu",
- "fetchedAt": "2026-12-17T18:27:40.596Z",
+ "fetchedAt": "2026-12-30T23:41:42.545Z",
  "dinnerAvailable": false,
  "categories": [
   {
    "name": "Sandwiches",
    "items": [
     {
-     "id": "slice-16200703",
+     "id": "slice-1002506486",
      "name": "Breakfast Grilled Crack",
      "description": "Vital Farms fried eggs, extra bacon, American, cheddar, Monterey and Gruyère on buttered house-made sourdough",
      "price": 1663
     },
     {
-     "id": "slice-16200704",
+     "id": "slice-1002506487",
      "name": "Carolina Caviar",
      "description": "Vital Farms fried egg, sausage and pimento cheese on our house-made English muffin",
      "price": 1263
     },
     {
-     "id": "slice-16200709",
+     "id": "slice-1002506488",
      "name": "Classic",
      "description": "Vital Farms fried egg and American cheese on our house-made English muffin",
      "price": 864
     },
     {
-     "id": "slice-16200702",
+     "id": "slice-1002506489",
      "name": "Fancy",
      "description": "Vital Farms fried eggs, bacon, cheddar, avocado, red onion and house mayo on toasted house-made multigrain",
      "price": 1596
     },
     {
-     "id": "slice-16200705",
+     "id": "slice-1002506490",
      "name": "Mission Breakfast Burrito",
      "description": "Vital Farms scrambled eggs, sharp cheddar, hash brown, avocado, pico de gallo, salsas and crema in a supersized flour tortilla",
      "price": 1862
     },
     {
-     "id": "slice-17614310",
+     "id": "slice-1002506492",
      "name": "Vegan Breakfast Burrito",
      "description": "vegan scrambled eggs, vegan gouda, golden hash brown, avocado, pico de gallo, roasted poblano, salsa verde, and salsa roja on a supersized flour tortilla",
      "price": 1995
     },
     {
-     "id": "slice-17668377",
+     "id": "slice-1002506493",
      "name": "Vegan Classic",
      "description": "all-vegan egg, cheese, and English muffin ingredients",
      "price": 1396
     },
     {
-     "id": "slice-23270441",
+     "id": "slice-1002506494",
      "name": "McLustin",
      "description": "Vital Farms pasture-raised fried egg, bacon, American cheese, golden hash brown and sriracha ketchup on our Flourhouse English muffin.",
      "price": 1330
     },
     {
-     "id": "slice-23270393",
+     "id": "slice-1002506495",
      "name": "Patz Turkey",
      "description": "Roasted turkey piled high with lettuce, honey mustard and house mayo on our toasted house-made multigrain",
      "price": 2394
     },
     {
-     "id": "slice-23270419",
+     "id": "slice-1002506496",
      "name": "Patz Turkey Jr",
      "description": "4 ounces piled high roasted turkey, lettuce, honey mustard, house mayo, on toasted Flourhouse multigrain",
      "price": 1663
     },
     {
-     "id": "slice-23270303",
+     "id": "slice-1002506497",
      "name": "BLT",
      "description": "Bacon, lettuce, tomato, and house mayo on our griddled house-made sourdough bread",
      "price": 1596
     },
     {
-     "id": "slice-23270840",
+     "id": "slice-1002506498",
      "name": "Grilled Cheese",
      "description": "American, cheddar, Monterey and Gruyère on griddled house-made sourdough",
      "price": 1197
@@ -87,39 +87,39 @@
    "name": "Sides",
    "items": [
     {
-     "id": "slice-23274276",
+     "id": "slice-1002506501",
      "name": "Loaded Hashbrown",
      "description": "ur crispy, golden hash brown topped with melted cheddar, monteray and gruyere cheese, s.drizzled with sour cream drizzled and topped with crispy chooped bacon and fresh scallions",
      "price": 798
     },
     {
-     "id": "slice-16200921",
+     "id": "slice-1002506502",
      "name": "Hash Brown",
      "price": 399
     },
     {
-     "id": "slice-23274278",
+     "id": "slice-1002506503",
      "name": "Side Sriracha Ketchup",
      "price": 133
     },
     {
-     "id": "slice-16200708",
-     "name": "English Muffin solo",
+     "id": "slice-1002506504",
+     "name": "English Muffin Solo",
      "price": 266
     },
     {
-     "id": "slice-23781254",
+     "id": "slice-1002506505",
      "name": "Side House Mayo",
      "price": 133
     },
     {
-     "id": "slice-23781263",
+     "id": "slice-1002506506",
      "name": "Chocolate Chunk Cookie",
      "description": "Local milled flour, butter, Vital Farms eggs, brown sugar, dark and milk chocolate, sea salt",
      "price": 532
     },
     {
-     "id": "slice-23781454",
+     "id": "slice-1002506507",
      "name": "Blueberry Muffin",
      "description": "Local milled flour, butter, Maine blueberries, sugar crumble topping",
      "price": 532
@@ -130,12 +130,12 @@
    "name": "Specialty Coffees",
    "items": [
     {
-     "id": "slice-29642639",
+     "id": "slice-1002506508",
      "name": "Salted Caramel",
      "price": 700
     },
     {
-     "id": "slice-29642640",
+     "id": "slice-1002506509",
      "name": "Boston Cream Pie",
      "price": 700
     }
@@ -145,33 +145,33 @@
    "name": "Drip & Cold Brew",
    "items": [
     {
-     "id": "slice-23274284",
+     "id": "slice-1002506510",
      "name": "Iced Coffee 16oz",
      "price": 465
     },
     {
-     "id": "slice-23274285",
+     "id": "slice-1002506511",
      "name": "Iced Coffee 20oz",
      "price": 532
     },
     {
-     "id": "slice-23274294",
+     "id": "slice-1002506512",
      "name": "Patty Mint Tea Latte 16oz",
      "description": "4oz Moroccan Mint Tea, 6oz milk, 2 pumps of mocha",
      "price": 732
     },
     {
-     "id": "slice-16200717",
+     "id": "slice-1002506513",
      "name": "Hot Coffee",
      "price": 466
     },
     {
-     "id": "slice-16200718",
+     "id": "slice-1002506514",
      "name": "Cold Brew",
      "price": 665
     },
     {
-     "id": "slice-23781881",
+     "id": "slice-1002506515",
      "name": "Maple Cream Cold Brew",
      "description": "12oz",
      "price": 665
@@ -182,78 +182,78 @@
    "name": "Drinks",
    "items": [
     {
-     "id": "slice-16200720",
+     "id": "slice-1002506516",
      "name": "Orange Juice",
      "price": 598
     },
     {
-     "id": "slice-16200723",
+     "id": "slice-1002506517",
      "name": "Strawberry Apple Juice",
      "price": 598
     },
     {
-     "id": "slice-26646702",
+     "id": "slice-1002506518",
      "name": "Grape Apple Juice",
      "description": "Red Jacket Grape Apple Juice",
      "price": 532
     },
     {
-     "id": "slice-23781683",
+     "id": "slice-1002506519",
      "name": "Chocolate Milk",
      "description": "Our Family Farms Chocolate Milk",
      "price": 665
     },
     {
-     "id": "slice-23781491",
+     "id": "slice-1002506520",
      "name": "Strawberry Milk",
      "description": "Our Family Farms Strawberry Milk",
      "price": 665
     },
     {
-     "id": "slice-26646703",
+     "id": "slice-1002506522",
      "name": "Coffee Milk",
      "description": "Our Family Farms Coffee Milk",
      "price": 665
     },
     {
-     "id": "slice-23781875",
-     "name": "Coke can",
+     "id": "slice-1002506523",
+     "name": "Coke Can",
      "price": 399
     },
     {
-     "id": "slice-23781876",
+     "id": "slice-1002506524",
      "name": "Diet Coke Can",
      "price": 399
     },
     {
-     "id": "slice-23781880",
+     "id": "slice-1002506525",
      "name": "Sprite Can",
      "price": 399
     },
     {
-     "id": "slice-16200715",
+     "id": "slice-1002506526",
      "name": "San Pellegrino Lemon",
      "price": 466
     },
     {
-     "id": "slice-16200722",
+     "id": "slice-1002506527",
      "name": "San Pellegrino Orange",
      "price": 466
     },
     {
-     "id": "slice-26646704",
+     "id": "slice-1002506528",
      "name": "Root Beer",
      "description": "Katalyst Root Beer",
      "price": 465
     },
     {
-     "id": "slice-26646701",
+     "id": "slice-1002506529",
      "name": "Sparkling Water",
      "description": "Saratoga Sparkling Water",
      "price": 399
     },
     {
-     "id": "slice-16200716",
+     "id": "slice-1002506531",
      "name": "Hot Tea",
      "price": 399
     }
@@ -263,12 +263,12 @@
    "name": "Kid's Menu",
    "items": [
     {
-     "id": "slice-16200713",
+     "id": "slice-1002506532",
      "name": "Kid's Grilled Cheese",
      "price": 798
     },
     {
-     "id": "slice-16200981",
+     "id": "slice-1002506533",
      "name": "Kid's Happy Meal",
      "description": "A sandwich, drink & Mike and Patty's Adventure Kids Book is included in the Kids Happy Meal!",
      "price": 1729
@@ -279,18 +279,18 @@
    "name": "Retail",
    "items": [
     {
-     "id": "slice-16200711",
+     "id": "slice-1002506534",
      "name": "Homemade English Muffins-4 Pack",
      "price": 865
     },
     {
-     "id": "slice-23782081",
+     "id": "slice-1002506535",
      "name": "Kids Book",
      "description": "this book was inspired by the Mike & Patty's breakfast shop located in Boston, Massachusetts",
      "price": 1330
     },
     {
-     "id": "slice-23782086",
+     "id": "slice-1002506536",
      "name": "Speedwell Colombian Coffee Beans 12oz",
      "description": "12oz bag",
      "price": 2128
