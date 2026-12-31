@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "clover",
  "sourceUrl": "https://don-tequeno-y-dona-arepa-boston.cloveronline.com/menu/all",
- "fetchedAt": "2026-12-28T23:24:03.099Z",
+ "fetchedAt": "2026-12-31T20:33:29.377Z",
  "dinnerAvailable": true,
  "closedDays": [
   4,
@@ -11571,84 +11571,19 @@
    "name": "Desserts",
    "items": [
     {
-     "id": "HQCNY7X5SN56R",
-     "name": "Chicha 16 OZ",
-     "price": 650,
-     "optionGroups": [
-      {
-       "id": "HQCNY7X5SN56R:WBWR4T1DRNJVC",
-       "name": "Powdered Cinnamon?",
-       "min": 1,
-       "max": 1,
-       "options": [
-        {
-         "id": "FXHMDJ7ZPVD4G",
-         "name": "Yes",
-         "price": 0
-        },
-        {
-         "id": "0G6MBRB2V9M7A",
-         "name": "No",
-         "price": 0
-        }
-       ]
-      }
-     ]
-    },
-    {
-     "id": "X2SYRSXBTVTK6",
-     "name": "Chicha 24 OZ",
-     "price": 950,
-     "optionGroups": [
-      {
-       "id": "X2SYRSXBTVTK6:WBWR4T1DRNJVC",
-       "name": "Powdered Cinnamon?",
-       "min": 1,
-       "max": 1,
-       "options": [
-        {
-         "id": "FXHMDJ7ZPVD4G",
-         "name": "Yes",
-         "price": 0
-        },
-        {
-         "id": "0G6MBRB2V9M7A",
-         "name": "No",
-         "price": 0
-        }
-       ]
-      }
-     ]
-    },
-    {
      "id": "RQSYFMEB1HKN0",
      "name": "3 Leches",
      "price": 600
     },
     {
-     "id": "TYM4K73676DT0",
-     "name": "Chicha 10 Oz",
-     "price": 450,
-     "optionGroups": [
-      {
-       "id": "TYM4K73676DT0:WBWR4T1DRNJVC",
-       "name": "Powdered Cinnamon?",
-       "min": 1,
-       "max": 1,
-       "options": [
-        {
-         "id": "FXHMDJ7ZPVD4G",
-         "name": "Yes",
-         "price": 0
-        },
-        {
-         "id": "0G6MBRB2V9M7A",
-         "name": "No",
-         "price": 0
-        }
-       ]
-      }
-     ]
+     "id": "VG6767DEGBZ7Y",
+     "name": "Flan (Quesillo)",
+     "price": 600
+    },
+    {
+     "id": "31MDG2DQNQG02",
+     "name": "Chocoflan",
+     "price": 650
     }
    ]
   },
