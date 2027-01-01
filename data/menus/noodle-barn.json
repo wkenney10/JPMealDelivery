@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "doordash",
  "sourceUrl": "https://order.online/store/-2464/",
- "fetchedAt": "2026-12-27T18:37:56.253Z",
+ "fetchedAt": "2027-01-01T21:00:29.309Z",
  "categories": [
   {
    "name": "Appetizers",
@@ -343,53 +343,6 @@
    ]
   },
   {
-   "name": "Bun (Vermicelli)",
-   "items": [
-    {
-     "id": "110186775",
-     "name": "Bun Fresh Roll",
-     "description": "Dish can be made with tofu and vegetables.",
-     "price": 1800
-    },
-    {
-     "id": "110186774",
-     "name": "Bun Crispy Roll",
-     "description": "Dish can be made with tofu and vegetables.",
-     "price": 1800
-    },
-    {
-     "id": "110186776",
-     "name": "Bun Tofu",
-     "description": "Dish can be made with tofu and vegetables.",
-     "price": 1800
-    },
-    {
-     "id": "110186773",
-     "name": "Bun Pork",
-     "description": "Grilled pork over vermicelli noodles, topped with crushed peanuts, green onions, and served with fresh herbs, bean sprouts, pickled carrots.",
-     "price": 1800
-    },
-    {
-     "id": "110186771",
-     "name": "Bun Chicken",
-     "description": "Grilled chicken with vermicelli noodles, shredded carrots, lettuce, cucumber and served with a side of dipping sauce.",
-     "price": 1800
-    },
-    {
-     "id": "110186772",
-     "name": "Bun Beef",
-     "description": "Tender beef slices, vermicelli noodles, fresh lettuce, cucumber, carrots, bean sprouts, and crushed peanuts.",
-     "price": 1900
-    },
-    {
-     "id": "110186769",
-     "name": "Bun Shrimp",
-     "description": "New.",
-     "price": 1900
-    }
-   ]
-  },
-  {
    "name": "Fried Rice-Dinner",
    "items": [
     {
@@ -510,6 +463,53 @@
      "name": "Panang Crispy Duck",
      "description": "Spicy. Half crispy boneless duck topped with panang curry sauce, bell peppers and shredded lime leaves served with steamed mixed vegetables.",
      "price": 3000
+    }
+   ]
+  },
+  {
+   "name": "Bun (Vermicelli)",
+   "items": [
+    {
+     "id": "110186775",
+     "name": "Bun Fresh Roll",
+     "description": "Dish can be made with tofu and vegetables.",
+     "price": 1800
+    },
+    {
+     "id": "110186774",
+     "name": "Bun Crispy Roll",
+     "description": "Dish can be made with tofu and vegetables.",
+     "price": 1800
+    },
+    {
+     "id": "110186776",
+     "name": "Bun Tofu",
+     "description": "Dish can be made with tofu and vegetables.",
+     "price": 1800
+    },
+    {
+     "id": "110186773",
+     "name": "Bun Pork",
+     "description": "Grilled pork over vermicelli noodles, topped with crushed peanuts, green onions, and served with fresh herbs, bean sprouts, pickled carrots.",
+     "price": 1800
+    },
+    {
+     "id": "110186771",
+     "name": "Bun Chicken",
+     "description": "Grilled chicken with vermicelli noodles, shredded carrots, lettuce, cucumber and served with a side of dipping sauce.",
+     "price": 1800
+    },
+    {
+     "id": "110186772",
+     "name": "Bun Beef",
+     "description": "Tender beef slices, vermicelli noodles, fresh lettuce, cucumber, carrots, bean sprouts, and crushed peanuts.",
+     "price": 1900
+    },
+    {
+     "id": "110186769",
+     "name": "Bun Shrimp",
+     "description": "New.",
+     "price": 1900
     }
    ]
   },

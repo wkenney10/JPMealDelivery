@@ -3,7 +3,7 @@
  "source": "scraped",
  "platform": "doordash",
  "sourceUrl": "https://order.online/store/top-mix-bar-&-kitchen-boston-522906/?pickup=true",
- "fetchedAt": "2026-12-27T18:42:41.141Z",
+ "fetchedAt": "2027-01-01T21:03:36.848Z",
  "categories": [
   {
    "name": "Starters",
@@ -42,12 +42,6 @@
      "id": "23925645180",
      "name": "Plantian Chips w/ Fried Cheese",
      "description": "Plantain chips typically served with fried cheese.",
-     "price": 1275
-    },
-    {
-     "id": "24057913895",
-     "name": "Steak & Cheese Eggrolls",
-     "description": "Shaved steak, peppers, onions, and American cheese, wrapped in a crispy egg roll. Typically served with a tangy dipping sauce.",
      "price": 1275
     },
     {
@@ -325,12 +319,6 @@
      "id": "23925667284",
      "name": "Sofrito Aioli",
      "description": "Creamy aioli typically includes a blend of garlic, olive oil, and sofrito—a mix of aromatic ingredients like onions, peppers, and tomatoes.",
-     "price": 45
-    },
-    {
-     "id": "23925667285",
-     "name": "Top Mix Sauce",
-     "description": "A versatile house-made sauce that typically includes a blend of savory and tangy ingredients for an all-purpose flavor enhancer.",
      "price": 45
     },
     {
